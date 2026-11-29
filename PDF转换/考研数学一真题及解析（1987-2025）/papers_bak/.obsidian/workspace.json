@@ -1,0 +1,206 @@
+{
+  "main": {
+    "id": "fbe47e0ad0402cf8",
+    "type": "split",
+    "children": [
+      {
+        "id": "e86bf296d0ac04fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02973ede3d68c3b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2025年数学一真题.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025年数学一真题"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "15012ab99671a055",
+    "type": "split",
+    "children": [
+      {
+        "id": "316300a5f910f38e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d542637423448d2e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "062b288f2faa19f1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "a3c132076ea5458b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f984f9ea7bff399f",
+    "type": "split",
+    "children": [
+      {
+        "id": "64645770d23c3340",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a0012a7416bda228",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2014年考研数学(一)真题.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "a4ebbffc734e1aa5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2014年考研数学(一)真题.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "c7b3e04b45211a22",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "05c6a5f645ac53a9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "47c5362aa9474174",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2014年考研数学(一)真题.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "d542637423448d2e",
+  "lastOpenFiles": [
+    "2024年数学(一)真题及参考答案.md",
+    "2024考研数学一真题+答案.md",
+    "2020年考研数学(一)真题.md",
+    "2019年考研数学(一)真题.md",
+    "2023年考研数学(一)真题.md",
+    "2022年考研数学(一)真题.md",
+    "2018年考研数学(一)真题.md",
+    "2017年考研数学(一)真题.md",
+    "2016年考研数学(一)真题.md",
+    "2014年考研数学(一)真题.md",
+    "2015年考研数学(一)真题.md",
+    "README.md"
+  ]
+}
