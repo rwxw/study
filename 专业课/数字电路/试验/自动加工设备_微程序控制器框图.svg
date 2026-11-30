@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1390" viewBox="0 0 1700 1390">
+<title>自动加工设备微程序控制器框图</title>
+<desc>四选一数据选择器产生下一微地址最低位。单稳态输出反馈至选择器。</desc>
+<rect width="1700" height="1390" fill="white"/>
+<text x="850" y="42" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="600" fill="#182939" text-anchor="middle" dominant-baseline="central">自动加工设备 · 微程序控制器框图</text>
+<rect x="500" y="190" width="550" height="210" rx="12" fill="#f3f7fb" stroke="#182939" stroke-width="3"/>
+<rect x="500" y="520" width="550" height="190" rx="12" fill="#f3f7fb" stroke="#182939" stroke-width="3"/>
+<rect x="500" y="840" width="550" height="240" rx="12" fill="#f3f7fb" stroke="#182939" stroke-width="3"/>
+<rect x="1300" y="950" width="290" height="125" rx="12" fill="#fff6e9" stroke="#182939" stroke-width="3"/>
+<text x="560" y="215" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">I0</text>
+<text x="560" y="248" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">NA0</text>
+<text x="700" y="215" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">I1</text>
+<text x="700" y="248" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">X</text>
+<text x="850" y="215" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">I2</text>
+<text x="850" y="248" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">Q</text>
+<text x="990" y="215" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">I3</text>
+<text x="990" y="248" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">0</text>
+<text x="775" y="300" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="600" fill="#182939" text-anchor="middle" dominant-baseline="central">4 选 1 数据选择器</text>
+<text x="775" y="340" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#506275" text-anchor="middle" dominant-baseline="central">MUX</text>
+<text x="520" y="302" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#182939" text-anchor="start" dominant-baseline="central">P1, P0</text>
+<text x="920" y="377" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">Y</text>
+<text x="660" y="546" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">D2, D1</text>
+<text x="920" y="546" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">D0</text>
+<text x="775" y="600" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="31" font-weight="600" fill="#182939" text-anchor="middle" dominant-baseline="central">微地址寄存器</text>
+<text x="775" y="645" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#506275" text-anchor="middle" dominant-baseline="central">3 位 D 触发器</text>
+<text x="775" y="687" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">MA2, MA1, MA0</text>
+<text x="520" y="600" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#182939" text-anchor="start" dominant-baseline="central">CP</text>
+<text x="1030" y="600" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#182939" text-anchor="end" dominant-baseline="central">Reset</text>
+<text x="775" y="865" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#506275" text-anchor="middle" dominant-baseline="central">地址输入</text>
+<text x="775" y="923" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="600" fill="#182939" text-anchor="middle" dominant-baseline="central">控制存储器</text>
+<text x="775" y="975" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">ROM  ·  8 × 8 位</text>
+<text x="540" y="1055" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">P1, P0</text>
+<text x="670" y="1055" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">NA0</text>
+<text x="820" y="1055" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">NA2, NA1</text>
+<text x="1026" y="880" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="end" dominant-baseline="central">A</text>
+<text x="1026" y="920" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="end" dominant-baseline="central">B</text>
+<text x="1026" y="1000" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#182939" text-anchor="end" dominant-baseline="central">C</text>
+<polyline points="670,1080 670,1170 140,1170 140,130 560,130 560,190" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="560,190 565.0,177.0 555.0,177.0" fill="#182939"/>
+<text x="330" y="108" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#245a84" text-anchor="middle" dominant-baseline="central">NA0 → I0</text>
+<polyline points="700,110 700,190" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="700,190 705.0,177.0 695.0,177.0" fill="#182939"/>
+<text x="700" y="88" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">外部输入 X</text>
+<polyline points="990,145 990,190" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="990,190 995.0,177.0 985.0,177.0" fill="#182939"/>
+<text x="990" y="123" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">逻辑 0</text>
+<polyline points="540,1080 540,1140 200,1140 200,300 500,300" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,300 487.0,295.0 487.0,305.0" fill="#182939"/>
+<text x="300" y="750" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#245a84" text-anchor="start" dominant-baseline="central">P1, P0</text>
+<text x="300" y="784" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#506275" text-anchor="start" dominant-baseline="central">选择端 · 2 位</text>
+<polyline points="355,1127 368,1153" fill="none" stroke="#182939" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="820,1080 820,1200 260,1200 260,460 660,460 660,520" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="660,520 665.0,507.0 655.0,507.0" fill="#182939"/>
+<text x="420" y="437" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#245a84" text-anchor="middle" dominant-baseline="central">NA2, NA1 → D2, D1</text>
+<polyline points="397,447 410,473" fill="none" stroke="#182939" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="260" cy="1140" rx="10" ry="11" fill="white"/>
+<polyline points="260.0,1130 258.5920898146379,1131 257.21884705062547,1132 255.91408550234408,1133 254.70993272936775,1134 253.63603896932108,1135 252.71884705062547,1136 251.98094128230468,1137 251.44049135334362,1138 251.11080493464377,1139 251.0,1140 251.11080493464377,1141 251.44049135334362,1142 251.98094128230468,1143 252.71884705062547,1144 253.63603896932108,1145 254.70993272936775,1146 255.91408550234408,1147 257.21884705062547,1148 258.5920898146379,1149 260.0,1150" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="260" cy="1170" rx="10" ry="11" fill="white"/>
+<polyline points="260.0,1160 258.5920898146379,1161 257.21884705062547,1162 255.91408550234408,1163 254.70993272936775,1164 253.63603896932108,1165 252.71884705062547,1166 251.98094128230468,1167 251.44049135334362,1168 251.11080493464377,1169 251.0,1170 251.11080493464377,1171 251.44049135334362,1172 251.98094128230468,1173 252.71884705062547,1174 253.63603896932108,1175 254.70993272936775,1176 255.91408550234408,1177 257.21884705062547,1178 258.5920898146379,1179 260.0,1180" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="920,400 920,520" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="920,520 925.0,507.0 915.0,507.0" fill="#182939"/>
+<text x="947" y="459" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#245a84" text-anchor="start" dominant-baseline="central">Y → D0</text>
+<polyline points="775,710 775,840" fill="none" stroke="#182939" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="775,840 780.0,827.0 770.0,827.0" fill="#182939"/>
+<text x="798" y="764" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#245a84" text-anchor="start" dominant-baseline="central">MA2, MA1, MA0</text>
+<text x="798" y="797" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#506275" text-anchor="start" dominant-baseline="central">当前微地址 · 3 位</text>
+<polyline points="763,759 787,775" fill="none" stroke="#182939" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="350,600 500,600" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="500,600 487.0,595.0 487.0,605.0" fill="#182939"/>
+<text x="425" y="569" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">时钟 CP</text>
+<polyline points="1210,600 1050,600" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1050,600 1063.0,605.0 1063.0,595.0" fill="#182939"/>
+<text x="1198" y="558" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">开机清零</text>
+<text x="1198" y="636" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#506275" text-anchor="middle" dominant-baseline="central">MA = 000</text>
+<polyline points="1050,880 1440,880" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1440,880 1427.0,875.0 1427.0,885.0" fill="#182939"/>
+<text x="1245" y="858" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">A → 加工设备</text>
+<polyline points="1050,920 1440,920" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1440,920 1427.0,915.0 1427.0,925.0" fill="#182939"/>
+<text x="1245" y="900" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">B → 送料机构</text>
+<polyline points="1050,1000 1300,1000" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1300,1000 1287.0,995.0 1287.0,1005.0" fill="#182939"/>
+<text x="1170" y="976" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#182939" text-anchor="middle" dominant-baseline="central">C · 触发控制</text>
+<text x="1445" y="992" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="600" fill="#182939" text-anchor="middle" dominant-baseline="central">3 s 单稳态模块</text>
+<text x="1445" y="1035" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#506275" text-anchor="middle" dominant-baseline="central">触发输入             输出 Q</text>
+<polyline points="1590,1010 1640,1010 1640,80 850,80 850,190" fill="none" stroke="#182939" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="850,190 855.0,177.0 845.0,177.0" fill="#182939"/>
+<text x="1340" y="106" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#245a84" text-anchor="middle" dominant-baseline="central">Q → I2  ·  延时反馈</text>
+<polyline points="100,1245 1600,1245" fill="none" stroke="#c7d0db" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="1285" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#182939" text-anchor="start" dominant-baseline="central">微指令字段：A、B、C（3 位）｜P1、P0（2 位）｜NA2、NA1、NA0（3 位）＝ 8 位</text>
+<text x="100" y="1324" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" fill="#182939" text-anchor="start" dominant-baseline="central">选择关系：P1P0 = 00 → NA0；01 → X；10 → Q；11 → 0</text>
+<text x="100" y="1361" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#506275" text-anchor="start" dominant-baseline="central">下一微地址：D2D1D0 = NA2 NA1 Y     ·     跨线弧表示导线交叉但不相连</text>
+</svg>

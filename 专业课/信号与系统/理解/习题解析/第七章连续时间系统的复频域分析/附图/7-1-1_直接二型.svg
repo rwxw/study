@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="495" viewBox="0 0 1020 495"><rect width="100%" height="100%" fill="white"/><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#334155"/></marker></defs>
+<text x="510.0" y="28" font-family="Microsoft YaHei,Arial,sans-serif" font-size="20" text-anchor="middle" fill="#172554">7-1-1 直接二型（3 个积分器）</text>
+<text x="35" y="170" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">x(t)</text>
+<path d="M60,165 L132,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="132,165 123.0,161.5 123.0,168.5" fill="#334155"/>
+<circle cx="150" cy="165" r="17" fill="#fff" stroke="#334155" stroke-width="1.7"/>
+<text x="150" y="170" font-family="Microsoft YaHei,Arial,sans-serif" font-size="18" text-anchor="middle" fill="#172554">Σ</text>
+<path d="M167,165 L220,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="220,165 211.0,161.5 211.0,168.5" fill="#334155"/>
+<circle cx="220" cy="165" r="3" fill="#334155"/>
+<text x="220" y="150" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">q0</text>
+<path d="M220,165 L300,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="300,165 291.0,161.5 291.0,168.5" fill="#334155"/>
+<rect x="300.0" y="145.0" width="70" height="40" rx="3" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+<text x="335" y="170" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">1/s</text>
+<path d="M370,165 L410,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="410,165 401.0,161.5 401.0,168.5" fill="#334155"/>
+<circle cx="410" cy="165" r="3" fill="#334155"/>
+<text x="410" y="150" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">q1</text>
+<path d="M410,165 L475,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="475,165 466.0,161.5 466.0,168.5" fill="#334155"/>
+<rect x="475.0" y="145.0" width="70" height="40" rx="3" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+<text x="510" y="170" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">1/s</text>
+<path d="M545,165 L585,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="585,165 576.0,161.5 576.0,168.5" fill="#334155"/>
+<circle cx="585" cy="165" r="3" fill="#334155"/>
+<text x="585" y="150" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">q2</text>
+<path d="M585,165 L650,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="650,165 641.0,161.5 641.0,168.5" fill="#334155"/>
+<rect x="650.0" y="145.0" width="70" height="40" rx="3" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+<text x="685" y="170" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">1/s</text>
+<path d="M720,165 L760,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="760,165 751.0,161.5 751.0,168.5" fill="#334155"/>
+<circle cx="760" cy="165" r="3" fill="#334155"/>
+<text x="760" y="150" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">q3</text>
+<circle cx="885" cy="165" r="17" fill="#fff" stroke="#334155" stroke-width="1.7"/>
+<text x="885" y="170" font-family="Microsoft YaHei,Arial,sans-serif" font-size="18" text-anchor="middle" fill="#172554">Σ</text>
+<path d="M902,165 L970,165" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="970,165 961.0,161.5 961.0,168.5" fill="#334155"/>
+<text x="985" y="170" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">y(t)</text>
+<path d="M410,165 L410,255 L95,255 L95,207 L146,183" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="146,183 136.36634205303648,183.66530786926546 139.3469213073456,189.9990387846724" fill="#334155"/>
+<text x="280.0" y="248" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#9f1239">-2</text>
+<path d="M585,165 L585,305 L79,305 L79,207 L146,183" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="146,183 136.3468953993855,182.740054679605 138.70747993054013,189.33001982907837" fill="#334155"/>
+<text x="367.5" y="298" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#9f1239">1</text>
+<path d="M760,165 L760,355 L63,355 L63,207 L146,183" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="146,183 136.38197021287965,182.13773379164806 138.32640944782094,188.86225281248673" fill="#334155"/>
+<text x="455.0" y="348" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#9f1239">2</text>
+<path d="M585,165 L585,60 L857,60 L857,130 L885,147" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="885,147 879.1233358328507,139.33744048854808 875.4904888931583,145.32095309510018" fill="#334155"/>
+<text x="735.0" y="54" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#1d4ed8">-6</text>
+<text x="510" y="471" font-family="Microsoft YaHei,Arial,sans-serif" font-size="14" text-anchor="middle" fill="#172554">各支路标注带符号增益；积分器为零初始状态时，传递函数为 1/s。</text>
+</svg>

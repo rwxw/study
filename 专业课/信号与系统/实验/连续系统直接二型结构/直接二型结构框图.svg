@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="700" viewBox="0 0 1460 700">
+<rect width="100%" height="100%" fill="white"/>
+<text x="730" y="42" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172b3a">直接二型结构框图（连续时间）</text>
+<text x="730" y="89" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#155e8a">两个积分器共用状态链；Σ 将各输入相加，反馈支路已包含负增益。</text>
+<text x="95" y="246" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">x(t)</text>
+<polyline points="85,280 232,280" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="232,280 218.0,274.0 218.0,286.0" fill="#172b3a"/>
+<circle cx="260" cy="280" r="28" fill="white" stroke="#172b3a" stroke-width="2.5"/>
+<text x="260" y="280" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">Σ</text>
+<polyline points="288,280 480,280" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="480,280 466.0,274.0 466.0,286.0" fill="#172b3a"/>
+<text x="397" y="247" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">q(t)</text>
+<rect x="480" y="242" width="120" height="76" fill="white" stroke="#172b3a" stroke-width="2.5"/>
+<text x="540.0" y="280.0" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">1/s</text>
+<polyline points="600,280 750,280" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="750,280 736.0,274.0 736.0,286.0" fill="#172b3a"/>
+<rect x="750" y="242" width="120" height="76" fill="white" stroke="#172b3a" stroke-width="2.5"/>
+<text x="810.0" y="280.0" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">1/s</text>
+<polyline points="870,280 1020,280" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1020,280 1006.0,274.0 1006.0,286.0" fill="#172b3a"/>
+<text x="695" y="344" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#172b3a">w1(t)</text>
+<text x="953" y="344" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#172b3a">w2(t)</text>
+<polyline points="680,280 680,160 900,160" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="900,160 886.0,154.0 886.0,166.0" fill="#172b3a"/>
+<rect x="900" y="130" width="120" height="60" fill="white" stroke="#172b3a" stroke-width="2.5"/>
+<text x="960.0" y="160.0" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">1</text>
+<polyline points="1020,160 1190,160 1190,252" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1190,252 1196.0,238.0 1184.0,238.0" fill="#172b3a"/>
+<rect x="1020" y="250" width="120" height="60" fill="white" stroke="#172b3a" stroke-width="2.5"/>
+<text x="1080.0" y="280.0" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">3</text>
+<polyline points="1140,280 1162,280" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1162,280 1148.0,274.0 1148.0,286.0" fill="#172b3a"/>
+<circle cx="1190" cy="280" r="28" fill="white" stroke="#172b3a" stroke-width="2.5"/>
+<text x="1190" y="280" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">Σ</text>
+<polyline points="1218,280 1370,280" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1370,280 1356.0,274.0 1356.0,286.0" fill="#172b3a"/>
+<text x="1340" y="246" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">y(t)</text>
+<polyline points="680,280 680,410 570,410" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="570,410 584.0,416.0 584.0,404.0" fill="#172b3a"/>
+<rect x="450" y="380" width="120" height="60" fill="white" stroke="#172b3a" stroke-width="2.5"/>
+<text x="510.0" y="410.0" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">−3</text>
+<polyline points="450,410 260,410 260,308" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="260,308 254.0,322.0 266.0,322.0" fill="#172b3a"/>
+<polyline points="940,280 940,510 570,510" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="570,510 584.0,516.0 584.0,504.0" fill="#172b3a"/>
+<rect x="450" y="480" width="120" height="60" fill="white" stroke="#172b3a" stroke-width="2.5"/>
+<text x="510.0" y="510.0" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">−2</text>
+<polyline points="450,510 180,510 180,350 240,300" fill="none" stroke="#172b3a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="240,300 225.40379568764985,304.35325391771846 233.08600848362363,313.57190927288696" fill="#172b3a"/>
+<circle cx="680" cy="280" r="5" fill="#172b3a" stroke="#172b3a" stroke-width="2.5"/>
+<circle cx="940" cy="280" r="5" fill="#172b3a" stroke="#172b3a" stroke-width="2.5"/>
+<text x="730" y="592" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">q = x − 3w1 − 2w2；  w1 = ∫ q dt；  w2 = ∫ w1 dt</text>
+<text x="730" y="635" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172b3a">y = w1 + 3w2；  初始状态 w1(0) = w2(0) = 0</text>
+<text x="730" y="677" font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#155e8a">1/s 表示积分器；实心点表示分支；无输入到输出的直通支路。</text>
+</svg>
