@@ -1,0 +1,25 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\usepackage[european resistors]{circuitikz}
+\begin{document}
+\begin{circuitikz}[line width=.65pt,font=\small]
+\coordinate (vip) at (2,1.7);
+\coordinate (B) at (6.7,1.7);
+\coordinate (D) at (9.1,1.7);
+\draw (0,1.7) node[circ]{} node[left]{$V_i$} to[C,l_={$C_i$}] (vip) node[circ]{} --(3.1,1.7);
+\draw (vip) to[R,l={$R_1$}] (2,3.6) node[circ]{} node[above]{$V_{DD}$};
+\node at (2.55,1.2) {$V'_i$};
+\draw (3.1,1.35) rectangle (3.9,2.65);
+\node at (3.5,2) {$\&$};
+\node at (3.5,2.95) {G1};
+\draw (4,2) circle (.1) (4.1,2)--(4.65,2) node[above]{$A$} to[C,l_={$C=0.47\,\mathrm{\mu F}$}] (6.1,2)--(6.7,2)--(B) node[circ]{} --(7.6,1.7);
+\draw[->] (5.1,2.65)--(5.85,2.65) node[midway,above]{$V_C$};
+\node[above] at (6.7,2) {$B$};
+\draw (B) to[R,l={$R=510\,\mathrm{k\Omega}$}] (6.7,0) node[ground]{};
+\draw (7.6,1.15) rectangle (8.4,2.25);
+\node at (8,1.7) {1};
+\node at (8,2.55) {G2};
+\draw (8.5,1.7) circle (.1) (8.6,1.7)--(D) node[circ]{} --(9.5,1.7) node[right]{$D$};
+\draw (D)--(9.1,3.65)--(2.65,3.65)--(2.65,2.32)--(3.1,2.32);
+\end{circuitikz}
+\end{document}

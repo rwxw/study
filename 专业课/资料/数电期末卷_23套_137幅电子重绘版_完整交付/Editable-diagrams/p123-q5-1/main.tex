@@ -1,0 +1,18 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\foreach\y/\l in{3/V_1,0/V_2}{\draw[->](0,\y-.5)--(0,\y+1.9)node[above]{$\l$};\draw(0,\y)--(11,\y)node[right]{$t$};\draw[dashed](0,\y+1.4)--(11,\y+1.4);\node[left]at(0,\y+1.4){5V};}
+\draw(0,4.4)--(.5,4.4)--(.5,3)--(1.75,3)--(1.75,4.4)--(5.5,4.4)--(5.5,3)--(6.75,3)--(6.75,4.4)--(10.5,4.4)--(10.5,3);
+\draw(0,0)--(.5,0)--(.5,1.4)--(2.75,1.4)--(2.75,0)--(5.5,0)--(5.5,1.4)--(7.75,1.4)--(7.75,0)--(10.5,0)--(10.5,1.4)--(11,1.4);
+\foreach\x in{.5,5.5,10.5}{\draw[dashed](\x,0)--(\x,3);}
+\draw[<->](.5,2.6)--(1.75,2.6)node[midway,below]{25ms};\draw[<->](1.75,2.6)--(5.5,2.6)node[midway,below]{75ms};
+\draw[<->](.5,-.5)--(2.75,-.5)node[midway,below]{45ms};\draw[<->](2.75,-.9)--(5.5,-.9)node[midway,below]{55ms};\draw[<->](5.5,-.5)--(7.75,-.5)node[midway,below]{45ms};
+
+\end{tikzpicture}
+\end{document}

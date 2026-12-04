@@ -1,0 +1,60 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\usepackage[european resistors]{circuitikz}
+\begin{document}
+\begin{circuitikz}[line width=.65pt,font=\small]
+\ctikzset{bipoles/length=.8cm}
+\draw[dashed] (.1,.4) rectangle (10.3,7.3);
+\draw[dashed] (1.95,.4)--(1.95,7.3) (4.08,.4)--(4.08,7.3) (7.45,.4)--(7.45,7.3) (7.45,4.25)--(10.3,4.25);
+\coordinate (refh) at (1.0,6.15);
+\coordinate (refl) at (1.0,3.25);
+\draw (1,7.9) node[circ]{} node[above]{$+V_{CC}$} to[R,l={$5\,\mathrm{k\Omega}$}] (refh) node[circ]{} to[R,l={$5\,\mathrm{k\Omega}$}] (refl) node[circ]{} to[R,l={$5\,\mathrm{k\Omega}$}] (1,.1) node[ground]{};
+\node[left] at (.88,7.35) {8};
+\node[left] at (.88,.62) {1};
+\draw (-.7,6.15) node[left]{CO} --(refh)--(2.4,6.15);
+\node[below] at (.4,6.15) {5};
+\draw (-.7,5.45) node[left]{TH} --(.8,5.45) to[crossing] (1.2,5.45)--(1.7,5.45)--(1.7,5.35)--(2.4,5.35);
+\node[below] at (.4,5.45) {6};
+\draw (-.7,4.1) node[left]{$\overline{\mathrm{TR}}$} --(.8,4.1) to[crossing] (1.2,4.1)--(1.65,4.1)--(1.65,4.15)--(2.4,4.15);
+\node[below] at (.4,4.1) {2};
+\draw (refl)--(1.65,3.25)--(1.65,3.35)--(2.4,3.35);
+\draw (2.4,5.05)--(2.4,6.45)--(3.95,5.75)--cycle;
+\node at (3,5.75) {$C_1$};
+\node[anchor=west] at (2.4,6.15) {$+$};
+\node[anchor=west] at (2.4,5.35) {$-$};
+\draw (2.4,3.05)--(2.4,4.45)--(3.95,3.75)--cycle;
+\node at (3,3.75) {$C_2$};
+\node[anchor=west] at (2.4,4.15) {$+$};
+\node[anchor=west] at (2.4,3.35) {$-$};
+% Source upper latch gate has three distinct inputs.
+\draw (4.65,5.05) rectangle (5.45,6.45);
+\node at (5.05,5.75) {$\&$};
+\draw (3.95,5.75)--(4.65,5.75);
+\draw (4.2,7.85) node[above]{$\overline R$} --(4.2,6.15)--(4.65,6.15);
+\node[left] at (4.2,7.1) {4};
+\draw (5.55,5.75) circle (.1);
+\coordinate (qb) at (6.2,5.75);
+\draw (5.65,5.75)--(qb) node[circ]{} node[above]{$\overline Q$} --(6.85,5.75);
+\draw (4.65,3.05) rectangle (5.45,4.45);
+\node at (5.05,3.75) {$\&$};
+\draw (3.95,3.75)--(4.65,3.75);
+\draw (5.55,3.75) circle (.1);
+\coordinate (q) at (6.2,3.75);
+\draw (5.65,3.75)--(q) node[circ]{} node[below]{$Q$} --(7.2,3.75)--(7.2,5.75)--(10.9,5.75) node[right]{$u_O$};
+\node[above] at (10.55,5.75) {3};
+\draw (qb)--(6.2,5.0)--(4.25,4.55)--(4.25,4.15)--(4.65,4.15);
+\draw (q)--(6.2,4.5)--(5.7,4.73) to[crossing] (5.2,4.96)--(4.25,5.4)--(4.65,5.4);
+% Q, not Qbar, drives the source's independent inverter G3.
+\draw (q)--(6.2,2.85)--(4.45,2.85)--(4.45,1.8)--(4.9,1.8);
+\draw (4.9,1.2) rectangle (5.7,2.4);
+\node at (5.3,1.8) {1};
+\node[below] at (5.3,1.2) {$G_3$};
+\draw (5.8,1.8) circle (.1);
+\node[npn] (TD) at (8.8,1.8) {};
+\draw (5.9,1.8) to[R] (TD.B);
+\node[above right] at (9.05,2.2) {$T_D$};
+\draw (TD.E)--(TD.E |- 0,.75) node[ground]{};
+\draw (TD.C)--(TD.C |- 0,3.1)--(10.9,3.1) node[right]{$u_D$};
+\node[above] at (10.55,3.1) {7};
+\end{circuitikz}
+\end{document}

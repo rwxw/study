@@ -1,0 +1,24 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\foreach\p/\sx in{A/0,B/8,C/16}{\begin{scope}[shift={(\sx,0)}]\draw[blue!45](0,-.5)rectangle(7.7,4.7);\node at(.5,0){\p};\end{scope}}
+\foreach\sx in{0,8}{\begin{scope}[shift={(\sx,0)}]
+\foreach\x/\y in{1.3/3.5,6/3.5,6/.9}{\draw(\x-.35,\y-1)rectangle(\x+.35,\y+1);\draw(\x-.2,\y-1)--(\x,\y-.8)--(\x+.2,\y-1);}
+\draw(.3,3.5)node[above]{a}--(.95,3.5);\draw(1.65,3.5)--(3.1,3.5)node[midway,above]{b};\draw(3.1,3.1)rectangle(4.2,3.9);\node at(3.65,3.5){+1};\draw(4.2,3.5)--(5.65,3.5);\draw(6.35,3.5)--(7.2,3.5)node[above]{c};
+\draw(4, .5)rectangle(5.1,1.3);\node at(4.55,.9){+2};\draw(5.1,.9)--(5.65,.9);\draw(6.35,.9)--(7.2,.9)node[above]{d};
+\end{scope}}
+\draw(5,3.5)node[circ]{}--(5,2.2)--(3.4,2.2)--(3.4,.9)--(4,.9);
+\draw(10.5,3.5)node[circ]{}--(10.5,.9)--(12,.9);
+\begin{scope}[shift={(16,0)}]
+\foreach\x/\y in{1.3/3.5,3.8/.9,6.7/.9}{\draw(\x-.35,\y-1)rectangle(\x+.35,\y+1);\draw(\x-.2,\y-1)--(\x,\y-.8)--(\x+.2,\y-1);}
+\draw(.3,3.5)node[above]{a}--(.95,3.5);\draw(1.65,3.5)--(2.4,3.5)node[above]{b};\draw(.65,3.5)node[circ]{}--(.65,.9)--(1.6,.9);\draw(1.6,.5)rectangle(2.7,1.3);\node at(2.15,.9){+1};\draw(2.7,.9)--(3.45,.9);\draw(4.15,.9)--(4.9,.9)node[midway,above]{c};\draw(4.9,.5)rectangle(6,1.3);\node at(5.45,.9){+2};\draw(6,.9)--(6.35,.9);\draw(7.05,.9)--(7.5,.9)node[above]{d};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,25 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\node at (0,5){排列：$Q_2Q_1Q_0$};
+\foreach \n/\x/\y in {001/3/4,100/0/2,011/6/2,010/3/0,000/3/-2}{\node[circle,draw,minimum size=1cm] (s\n) at (\x,\y){\n};}
+\draw[->] (s001) to[out=130,in=50,looseness=5] node[above]{$0/0$}(s001);
+\draw[->] (s001)--node[above,sloped]{$1/1$}(s100);
+\draw[->] (s100)--node[above]{$1/0$}(s011);
+\draw[->] (s011)--node[above,sloped]{$0/0$}(s001);
+\draw[->] (s100) to[bend right=12] node[below,sloped]{$0/0$}(s010);
+\draw[->] (s011) to[bend left=12] node[below,sloped]{$1/1$}(s010);
+\draw[->] (s010) to[out=130,in=50,looseness=5] node[above]{$0/0$}(s010);
+\draw[->] (s010)--node[right]{$1/1$}(s000);
+\draw[->] (s000) to[out=150,in=255] node[below,sloped]{$1/1$}(s100);
+\draw[->] (s000) to[out=25,in=285] node[below,sloped]{$0/0$}(s011);
+\node at (6,-1.7){$m/y$};\node at (3,-3){题3图 状态转换图};
+
+\end{tikzpicture}
+\end{document}
+

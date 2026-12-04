@@ -1,0 +1,29 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{tikz}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.72pt,font=\sffamily\large]
+  % Array outlines.
+  \draw (3.15,4.10) rectangle (10.35,8.35);
+  \draw (3.15,.55) rectangle (10.35,3.55);
+  \node[align=center] at (9.85,6.20) {与\\逻辑\\阵列};
+  \node at (6.75,.95) {或逻辑阵列};
+
+  % A true/complement rails.
+  \draw (.35,7.35)--(1.35,7.35); \node[anchor=east] at (.25,7.35) {$A$}; \fill (1.05,7.35) circle(1.7pt);
+  \draw (1.05,7.35)--(1.05,8.05)--(8.85,8.05);
+  \draw (1.35,6.80) rectangle (2.30,7.75); \node at (1.82,7.27) {1}; \draw (2.38,7.27) circle(.08); \draw (2.46,7.27)--(8.85,7.27);
+
+  % B true/complement rails.
+  \draw (.35,5.35)--(1.35,5.35); \node[anchor=east] at (.25,5.35) {$B$}; \fill (1.05,5.35) circle(1.7pt);
+  \draw (1.05,5.35)--(1.05,6.05)--(8.85,6.05);
+  \draw (1.35,4.80) rectangle (2.30,5.75); \node at (1.82,5.27) {1}; \draw (2.38,5.27) circle(.08); \draw (2.46,5.27)--(8.85,5.27);
+
+  % Four product-term columns; crossings intentionally have no dots.
+  \foreach \x in {4.05,5.35,6.65,7.95} {\draw (\x,8.65)--(\x,1.20);}
+
+  % Two OR-plane outputs.
+  \draw (3.15,2.85)--(11.10,2.85); \node[anchor=west] at (11.22,2.85) {$S_i$};
+  \draw (3.15,1.72)--(11.10,1.72); \node[anchor=west] at (11.22,1.72) {$C_i$};
+\end{tikzpicture}
+\end{document}

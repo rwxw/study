@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="720" viewBox="0 0 1160 720">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#20344a"/></marker></defs>
+<rect width="1160" height="720" fill="white"/>
+<g font-family="Microsoft YaHei,SimHei,Arial,sans-serif" font-size="18" fill="#20344a">
+<text x="24" y="32" font-size="23" text-anchor="start" fill="#20344a" font-weight="700">第十题（2）：微程序控制器硬件结构</text>
+<rect x="75" y="130" width="160" height="105" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="155.0" y="177.0" font-size="18" text-anchor="middle" fill="#20344a">微地址寄存器</text>
+<text x="155.0" y="200.0" font-size="18" text-anchor="middle" fill="#20344a">μAR（2 位）</text>
+<rect x="345" y="105" width="240" height="180" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="465.0" y="189.5" font-size="18" text-anchor="middle" fill="#20344a">控制存储器</text>
+<text x="465.0" y="212.5" font-size="18" text-anchor="middle" fill="#20344a">ROM：4 × 9 位</text>
+<polyline points="235,182 345,182" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="290" y="165" font-size="16" text-anchor="middle" fill="#20344a">地址 2 位</text>
+<polyline points="585,139 795,139" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="700" y="123" font-size="16" text-anchor="middle" fill="#20344a">输出控制位 3 位</text>
+<rect x="795" y="110" width="290" height="58" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="940.0" y="145.0" font-size="18" text-anchor="middle" fill="#20344a">LD / CHK / DONE</text>
+<polyline points="585,211 665,211 665,372 585,372" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="685" y="296" font-size="16" text-anchor="middle" fill="#20344a">C₁C₀</text>
+<rect x="345" y="335" width="240" height="105" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="465.0" y="382.0" font-size="18" text-anchor="middle" fill="#20344a">条件选择器</text>
+<text x="465.0" y="405.0" font-size="18" text-anchor="middle" fill="#20344a">4 → 1</text>
+<text x="24" y="363" font-size="17" text-anchor="start" fill="#20344a">0 / START / OK / 1</text>
+<polyline points="195,356 345,356" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="350" y="476" font-size="16" text-anchor="start" fill="#20344a">00→0   01→START   10→OK   11→1</text>
+<rect x="835" y="340" width="245" height="125" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="957.5" y="397.0" font-size="18" text-anchor="middle" fill="#20344a">下一地址选择器</text>
+<text x="957.5" y="420.0" font-size="18" text-anchor="middle" fill="#20344a">2 位宽，2 → 1</text>
+<polyline points="585,246 740,246 740,366 835,366" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="770" y="327" font-size="16" text-anchor="middle" fill="#20344a">A₀（2 位）</text>
+<polyline points="585,267 715,267 715,437 835,437" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="770" y="462" font-size="16" text-anchor="middle" fill="#20344a">A₁（2 位）</text>
+<polyline points="585,413 795,413 795,403 835,403" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="685" y="399" font-size="18" text-anchor="middle" fill="#20344a" font-weight="700">P</text>
+<polyline points="1080,402 1120,402 1120,555 155,555 155,235" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="655" y="584" font-size="18" text-anchor="middle" fill="#20344a">P=0 选择 A₀；P=1 选择 A₁</text>
+<text x="24" y="628" font-size="18" text-anchor="start" fill="#20344a">CP</text>
+<polyline points="70,622 105,622 105,235" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="24" y="671" font-size="18" text-anchor="start" fill="#20344a">RESET</text>
+<polyline points="110,665 200,665 200,235" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="290" y="671" font-size="17" text-anchor="start" fill="#20344a">复位地址为 00；每个有效时钟沿装入下一微地址。</text>
+</g></svg>

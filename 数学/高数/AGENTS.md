@@ -29,6 +29,13 @@
 - 默认根据当次题目的结构、考点和关键条件，在 `D:\考研\PDF转换` 下的贾基八十五套卷、数学一真题与李林880中检索；不单独检索“25超越 24超越”目录。
 - 结果直接保存到 `D:\考研\数学\高数\题目归类`；无需用户每次重复说明这些范围与路径。
 
+## Codex CLI（GPT）协作分工规则
+- 本机 Codex CLI 位于 Microsoft Store 应用目录（当前路径：`C:\Program Files\WindowsApps\OpenAI.Codex_26.1123.12889.0_x64__2p2nqsd0c76g0\app\resources\codex.exe`；若版本更新可用 `(Get-ChildItem "C:\Program Files\WindowsApps\OpenAI.Codex_*\app\resources\codex.exe" | Select-Object -Last 1).FullName` 动态获取；勿误用 `.codex\.sandbox-bin\codex.exe`，其缺少 `codex-code-mode-host.exe`）。
+- 涉及大批量题目筛选、归类与初稿整理任务时，优先通过非交互模式调用 Codex CLI 执行初筛与落盘：
+  - 示例命令：`& $codex exec -C "D:\考研\数学\高数" --add-dir "D:\考研\PDF转换" -s workspace-write "<明确的任务与格式规范>"`
+  - 需要打回修改时，可使用 `& $codex exec resume --last "<具体修改清单>"` 或再次调用 `exec` 要求其按审阅意见修正。
+- 协作闭环：Codex CLI 完成筛选与落盘后，由主代理进行逐项审阅（核查题型范围、分类归属、去重口径、原文定位、LaTeX 与 Obsidian 点击括号看答案格式、答案一致性）；若存在分类不准确或格式问题，必须列出具体问题清单交回 Codex CLI 修改，直至复核通过。
+
 ## 笔记版本与备份
 - 用户指定的 GitHub 备份仓库：`https://github.com/rwxw/study`，已按用户要求设为公共仓库；本仓库根目录为 `D:\考研\数学\高数`。
 - 后续常规笔记整理优先使用 Git 提交保留修改前后版本，完成验证后推送到既有 `origin/main`，替代每次额外生成独立备份副本。首次修改前先检查工作区，保留用户尚未提交的内容。

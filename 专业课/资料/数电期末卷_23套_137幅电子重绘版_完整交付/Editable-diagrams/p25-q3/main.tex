@@ -1,0 +1,18 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\begin{document}
+\begin{circuitikz}[line width=.65pt,font=\small]
+\draw (0,0) rectangle (6,3.2);
+\node at (3,1.65) {74LS138};
+\foreach \xx/\lab in {.65/A_0,1.5/A_1,2.35/A_2,3.65/S_1}{
+ \draw (\xx,3.2)--(\xx,3.85);\node[below] at (\xx,3.08) {$\lab$};}
+\foreach \xx/\i in {4.5/2,5.35/3}{
+ \draw (\xx,3.3) circle(.1) (\xx,3.4)--(\xx,3.85);
+ \node[below] at (\xx,3.08) {$\overline S_\i$};}
+\foreach \i in {0,...,7}{
+ \pgfmathsetmacro{\xx}{.45+.73*\i}
+ \draw (\xx,-.1) circle(.1) (\xx,-.2)--(\xx,-.85);
+ \node[above] at (\xx,.12) {$\overline Y_\i$};}
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,307 @@
+{
+  "task_status": "complete",
+  "requested_papers": 23,
+  "requested_figures": 137,
+  "completed_papers": [
+    {
+      "paper": 1,
+      "title": "2005–2006 秋冬 数字系统设计基础 期末",
+      "docx": "01_2005–2006 秋冬 数字系统设计基础 期末.docx",
+      "sha256": "f1e4bb9fb626c8b1921d7250c5ae56660707effecf5f66dc49e6a499b2b408a0",
+      "pages": 5,
+      "figures": 6,
+      "equations": 32,
+      "tables": 2
+    },
+    {
+      "paper": 2,
+      "title": "2006–2007 秋冬 数字电路 期末 A卷",
+      "docx": "02_2006–2007 秋冬 数字电路 期末 A卷.docx",
+      "sha256": "541a6f9f11a54ac3f80f257d86c0842c352647e4a10d904436e593f3a5a886fd",
+      "pages": 6,
+      "figures": 9,
+      "equations": 43,
+      "tables": 4
+    },
+    {
+      "paper": 3,
+      "title": "2007–2008 秋冬 数字电路 期末 A卷",
+      "docx": "03_2007–2008 秋冬 数字电路 期末 A卷.docx",
+      "sha256": "c8ce437c24add0792863e038b20bb8fb13454e2ae13c7c60a1e747f4f32970fe",
+      "pages": 6,
+      "figures": 11,
+      "equations": 40,
+      "tables": 3
+    },
+    {
+      "paper": 4,
+      "title": "2007–2008 夏季 数字电路 期末",
+      "docx": "04_2007–2008 夏季 数字电路 期末.docx",
+      "sha256": "89becd7df284cd5152e945d68588b1a0acc1c3882f916163b06438a7f6a1789c",
+      "pages": 5,
+      "figures": 7,
+      "equations": 21,
+      "tables": 1
+    },
+    {
+      "paper": 5,
+      "title": "2008–2009 冬季 数字电路 期末",
+      "docx": "05_2008–2009 冬季 数字电路 期末.docx",
+      "sha256": "1f4d6fd7b99e23708bb9e298b1249198e3e85f426ca5d0d8b09bc3079615cd5a",
+      "pages": 5,
+      "figures": 5,
+      "equations": 40,
+      "tables": 4
+    },
+    {
+      "paper": 6,
+      "title": "2008–2009 秋冬 数字电路 期中",
+      "docx": "06_2008–2009 秋冬 数字电路 期中.docx",
+      "sha256": "160e9c504315f43ae69a0cd8aa8b70be696701ffa937ca3786c3c6833abca61e",
+      "pages": 4,
+      "figures": 5,
+      "equations": 35,
+      "tables": 1
+    },
+    {
+      "paper": 7,
+      "title": "2009–2010 秋冬 数字电路 期末 A卷",
+      "docx": "07_2009–2010 秋冬 数字电路 期末 A卷.docx",
+      "sha256": "e050078594d6162f66ad2b6d54b3e00c87bb292ca5ee017d4aedc0deaed706cc",
+      "pages": 6,
+      "figures": 6,
+      "equations": 65,
+      "tables": 5
+    },
+    {
+      "paper": 8,
+      "title": "2010–2011 春夏 数字系统设计 I 期末",
+      "docx": "08_2010–2011 春夏 数字系统设计 I 期末.docx",
+      "sha256": "48c82451656410074a622acb0c3fc179233f0f61af3eb24531a917efa5358125",
+      "pages": 6,
+      "figures": 5,
+      "equations": 55,
+      "tables": 5
+    },
+    {
+      "paper": 9,
+      "title": "2011–2012 春夏 数字系统设计 I 期末 版本一",
+      "docx": "09_2011–2012 春夏 数字系统设计 I 期末 版本一.docx",
+      "sha256": "eea91eff1300f0222f7c3fe1ccb094707c64d7084f8b06390186f2d59fe1ba97",
+      "pages": 7,
+      "figures": 9,
+      "equations": 62,
+      "tables": 5
+    },
+    {
+      "paper": 10,
+      "title": "2011–2012 春夏 数字系统设计 I 期末 版本二",
+      "docx": "10_2011–2012 春夏 数字系统设计 I 期末 版本二.docx",
+      "sha256": "a50de9e328fea6af2d8cf4dd69558f5e0be265f7e4efb97d30848bcb6f75c22b",
+      "pages": 6,
+      "figures": 7,
+      "equations": 37,
+      "tables": 4
+    },
+    {
+      "paper": 11,
+      "title": "2012–2013 春夏 数字系统设计 I 期末 A卷",
+      "docx": "11_2012–2013 春夏 数字系统设计 I 期末 A卷.docx",
+      "sha256": "68ad792d45ab1511981d1a5824142731ae5a5ff602e1aae0db650fc89a7ec50b",
+      "pages": 4,
+      "figures": 5,
+      "equations": 24,
+      "tables": 2
+    },
+    {
+      "paper": 12,
+      "title": "2013–2014 春夏 数字系统设计 I 期末",
+      "docx": "12_2013–2014 春夏 数字系统设计 I 期末.docx",
+      "sha256": "12d199d638d194522198bb6a8a95eedd53d6306c0b28de312d58cedb09751d64",
+      "pages": 7,
+      "figures": 7,
+      "equations": 33,
+      "tables": 5
+    },
+    {
+      "paper": 13,
+      "title": "2014–2015 春夏 数字系统设计 期末 A卷",
+      "docx": "13_2014–2015 春夏 数字系统设计 期末 A卷.docx",
+      "sha256": "c12052bafd0796d5857e0d2d5a3a531ad08f4246698dc99977e785901cf354e1",
+      "pages": 6,
+      "figures": 6,
+      "equations": 33,
+      "tables": 6
+    },
+    {
+      "paper": 14,
+      "title": "2015–2016 春夏 数字系统设计 期末",
+      "docx": "14_2015–2016 春夏 数字系统设计 期末.docx",
+      "sha256": "f78474b2e809e57c4654a9f945c516b00f89aae731391106d0b53a30a0e02c76",
+      "pages": 6,
+      "figures": 5,
+      "equations": 31,
+      "tables": 4
+    },
+    {
+      "paper": 15,
+      "title": "2016–2017 春夏 数字系统设计 期末 B卷",
+      "docx": "15_2016–2017 春夏 数字系统设计 期末 B卷.docx",
+      "sha256": "b9738ef0eeb42fc1a99418ec125950b67e6cef7da23d4dc5e8c91e987ff7be61",
+      "pages": 6,
+      "figures": 7,
+      "equations": 68,
+      "tables": 8
+    },
+    {
+      "paper": 16,
+      "title": "2017–2018 春夏 数字系统设计 期末",
+      "docx": "16_2017–2018 春夏 数字系统设计 期末.docx",
+      "sha256": "459eec2bac47511a184ff31ccf86df8ad103f067a7f4dc6134220ae16e38df08",
+      "pages": 5,
+      "figures": 5,
+      "equations": 15,
+      "tables": 3
+    },
+    {
+      "paper": 17,
+      "title": "2018–2019 春夏 数字系统设计 期末",
+      "docx": "17_2018–2019 春夏 数字系统设计 期末.docx",
+      "sha256": "08ea4c0539d510fe6029381a1ea71faeb8b734aab9d757364d62f8ec488117a1",
+      "pages": 6,
+      "figures": 7,
+      "equations": 26,
+      "tables": 6
+    },
+    {
+      "paper": 18,
+      "title": "2019–2020 春夏 数字系统设计 期末",
+      "docx": "18_2019–2020 春夏 数字系统设计 期末.docx",
+      "sha256": "6544533b759640cab60b361d64bf97ba178f9a4a16ab123f6c756e9f78346a7f",
+      "pages": 6,
+      "figures": 6,
+      "equations": 13,
+      "tables": 3
+    },
+    {
+      "paper": 19,
+      "title": "2020–2021 春夏 数字系统设计 期末",
+      "docx": "19_2020–2021 春夏 数字系统设计 期末.docx",
+      "sha256": "ffa34a03fc95b17c20d2460b5bf1aeb5196b7bad9fd90a439f1c32dda57b598b",
+      "pages": 5,
+      "figures": 5,
+      "equations": 26,
+      "tables": 2
+    },
+    {
+      "paper": 20,
+      "title": "2021–2022 春夏 数字系统设计 期末",
+      "docx": "20_2021–2022 春夏 数字系统设计 期末.docx",
+      "sha256": "b2b86595a3f53742161ef42047ede064ffd17d5e74378d268f7a0779d6c2bae0",
+      "pages": 5,
+      "figures": 5,
+      "equations": 20,
+      "tables": 3
+    },
+    {
+      "paper": 21,
+      "title": "2022–2023 春夏 数字系统设计 期末",
+      "docx": "21_2022–2023 春夏 数字系统设计 期末.docx",
+      "sha256": "aacdc27b4c80a4028bb8bcecf822179bef14694abab7e1e68d4a1e5288e0aebb",
+      "pages": 5,
+      "figures": 5,
+      "equations": 17,
+      "tables": 2
+    },
+    {
+      "paper": 22,
+      "title": "2013–2014 秋冬 数字系统设计 II 期末 A卷 英文",
+      "docx": "22_2013–2014 秋冬 数字系统设计 II 期末 A卷 英文.docx",
+      "sha256": "ee8edf2f3a71c900b317852e29cd39c2f7361ade9fe143fc91ba1ca117406210",
+      "pages": 7,
+      "figures": 2,
+      "equations": 8,
+      "tables": 9
+    },
+    {
+      "paper": 23,
+      "title": "2014–2015 秋冬 数字系统设计 II 期末 A卷 英文",
+      "docx": "23_2014–2015 秋冬 数字系统设计 II 期末 A卷 英文.docx",
+      "sha256": "50c09d1e352644691dcb285d906a1135caf20446891d15965f8d6f068cf2e023",
+      "pages": 8,
+      "figures": 2,
+      "equations": 4,
+      "tables": 7
+    }
+  ],
+  "completed_figures": 137,
+  "completed_pages": 132,
+  "native_equations": 748,
+  "tables": 94,
+  "current_batch_papers": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "current_batch_figures": 44,
+  "current_batch_pages": 53,
+  "current_batch_native_equations": 197,
+  "current_batch_tables": 43,
+  "remaining_paper_ids": [],
+  "remaining_figures": 0,
+  "original_deliverables_verified_unchanged": 25,
+  "previous_stage_archives_verified_unchanged": 4,
+  "previous_stage_14_word_and_diagram_members_verified_unchanged": 386,
+  "display_enlargements_this_batch": 8,
+  "production_note_updates_this_batch": {
+    "17": 2,
+    "18": 2,
+    "19": 1
+  },
+  "source_limitations": [
+    "p31-q3-4：原状态圆圈上沿缺失，仅闭合无电气意义的圆圈轮廓，不补状态边或答案。",
+    "p41-q5：原图边标印刷粗糙，按放大后可辨字符重绘，既有低置信提醒保留，不凭状态关系猜写。",
+    "p52-q5-a：源整页右侧已截断；只重绘可见74LS194端口/控制，不补缺失右框或引线。",
+    "p52-q5-b：源整页右侧已截断；仅有可见五个状态S0/S1/S2/S3/S5，开放边与无标记回边照源，不从另一版本借S4。",
+    "p74-q8：原图上方47kΩ电阻顶端为开路；保留开端，滑臂跨线不添结点，不擅接Vcc。",
+    "前批第3套74LS194A原功能表异常行及74161原输出气泡继续照源保留。",
+    "p90-q3-1：MUX三选择端中间标签原不可见，保留空白，不补写1。",
+    "p98-q5：最下方输入C门形轮廓在源整页边缘有缺损，仅闭合可辨非电气外轮廓，不新增端口。",
+    "p103-q4：源整页左侧返回线已截断，保留开放线端，不推测将Q0/Q2接回ROM地址端；Word末尾核对说明注明。",
+    "p104-q6：01→00返回边标签在源图中遮失，保留空白，不按状态逻辑推断；Word末尾核对说明注明。",
+    "p104-q7/p111-q7：孤立残笔不补成元件或状态边，保留原文核对说明。",
+    "p110-q6-wave：rst底部在源整页已截断，只重绘可见高电平与下降片段，不补后续低电平/答案；Word末尾核对说明注明。",
+    "p111-q8-2：源PDF左缘及顶部已缺部分端口文字/引脚标注，只画可见部分，不从p104或其他卷补齐；Word说明保留。",
+    "p114-q3-2：P1/P2/N1—N4蓝色原手写标注以蓝色重绘，顶端原开路不擅加VDD；不把手写内容混作印刷题干。",
+    "p123-q5-2：源图蓝色外框保留，非新增审阅标记。",
+    "英文卷原文拼写、IEEE745、@bits等既有源文疑点按原Word核对说明保留，不借重绘任务擅自纠正原试题。"
+  ],
+  "website_and_v3_modified": false,
+  "electrical_simulation": "not performed",
+  "renderer": "Tectonic/CircuiTikZ; canonical Word renderer with user-approved isolated D: LibreOffice",
+  "earlier_agent_history": {
+    "name": "vision_library_curator_redraw_20261023",
+    "model": "gpt-5.6-sol",
+    "effort": "high",
+    "current_batch": "Serialized 17 source pages, 23 draft diagrams; root authored remaining 37 and corrected drafts as needed.",
+    "failed_scope": "Later five-figure QA assignment hit usage limit without QA results; no retry or model switching. Earlier paper4 failure remains recorded in prior release.",
+    "final_acceptance": "Main agent reviewed all 60 final diagrams and all 57 final Word pages.",
+    "recharge_or_reset_card_used": false
+  },
+  "current_batch_agents": {
+    "new_or_retried_subagents": [],
+    "acceptance": "Main agent authored, source-compared and visually reviewed all 44 drawings and all 53 final Word pages.",
+    "recharge_or_reset_card_used": false
+  },
+  "external_audit": {
+    "prompt_provided": true,
+    "performed_on_this_machine": false,
+    "transfer_original_pdf_separately": true
+  }
+}

@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><rect width="1600" height="1000" fill="white"/>
+<text x="65" y="76" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="38" font-weight="700" fill="#15243A">Q₁、Q₂、Z 与时钟对齐波形</text>
+<text x="68" y="125" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#526176">D₁ = Q₂ 的反相    ·    D₂ = Q₁    ·    Z = NOT(CLK AND Q₁)</text>
+<text x="68" y="167" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#526176">初态 Q₁Q₂ = 00；D 触发器在公共时钟 CLK 的上升沿更新。</text>
+<line x1="243" y1="230" x2="243" y2="690" stroke="#C8D3E4" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="229" y="213" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="19" font-weight="400" fill="#526176">↑1</text>
+<line x1="331" y1="230" x2="331" y2="690" stroke="#E8ECF2" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="419" y1="230" x2="419" y2="690" stroke="#C8D3E4" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="405" y="213" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="19" font-weight="400" fill="#526176">↑2</text>
+<line x1="507" y1="230" x2="507" y2="690" stroke="#E8ECF2" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="595" y1="230" x2="595" y2="690" stroke="#C8D3E4" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="581" y="213" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="19" font-weight="400" fill="#526176">↑3</text>
+<line x1="683" y1="230" x2="683" y2="690" stroke="#E8ECF2" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="771" y1="230" x2="771" y2="690" stroke="#C8D3E4" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="757" y="213" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="19" font-weight="400" fill="#526176">↑4</text>
+<line x1="859" y1="230" x2="859" y2="690" stroke="#E8ECF2" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="947" y1="230" x2="947" y2="690" stroke="#C8D3E4" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="933" y="213" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="19" font-weight="400" fill="#526176">↑5</text>
+<line x1="1035" y1="230" x2="1035" y2="690" stroke="#E8ECF2" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="1123" y1="230" x2="1123" y2="690" stroke="#C8D3E4" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="1109" y="213" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="19" font-weight="400" fill="#526176">↑6</text>
+<line x1="1211" y1="230" x2="1211" y2="690" stroke="#E8ECF2" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="1299" y1="230" x2="1299" y2="690" stroke="#C8D3E4" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="1285" y="213" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="19" font-weight="400" fill="#526176">↑7</text>
+<line x1="1387" y1="230" x2="1387" y2="690" stroke="#E8ECF2" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="53" y="287" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="29" font-weight="700" fill="#2563EB">CLK</text>
+<text x="119" y="255" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="18" font-weight="400" fill="#8390A1">1</text>
+<text x="119" y="305" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="18" font-weight="400" fill="#8390A1">0</text>
+<line x1="155" y1="300" x2="1475" y2="300" stroke="#DEE4EE" stroke-width="1"/>
+<line x1="155" y1="300" x2="243" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="243" y1="300" x2="243" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="243" y1="250" x2="331" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="331" y1="250" x2="331" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="331" y1="300" x2="419" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="419" y1="300" x2="419" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="419" y1="250" x2="507" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="507" y1="250" x2="507" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="507" y1="300" x2="595" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="595" y1="300" x2="595" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="595" y1="250" x2="683" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="683" y1="250" x2="683" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="683" y1="300" x2="771" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="771" y1="300" x2="771" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="771" y1="250" x2="859" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="859" y1="250" x2="859" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="859" y1="300" x2="947" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="947" y1="300" x2="947" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="947" y1="250" x2="1035" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="1035" y1="250" x2="1035" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="1035" y1="300" x2="1123" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="1123" y1="300" x2="1123" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="1123" y1="250" x2="1211" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="1211" y1="250" x2="1211" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="1211" y1="300" x2="1299" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="1299" y1="300" x2="1299" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="1299" y1="250" x2="1387" y2="250" stroke="#2563EB" stroke-width="3"/>
+<line x1="1387" y1="250" x2="1387" y2="300" stroke="#2563EB" stroke-width="3"/>
+<line x1="1387" y1="300" x2="1475" y2="300" stroke="#2563EB" stroke-width="3"/>
+<text x="53" y="407" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="29" font-weight="700" fill="#7C3AED">Q₁</text>
+<text x="119" y="375" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="18" font-weight="400" fill="#8390A1">1</text>
+<text x="119" y="425" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="18" font-weight="400" fill="#8390A1">0</text>
+<line x1="155" y1="420" x2="1475" y2="420" stroke="#DEE4EE" stroke-width="1"/>
+<line x1="155" y1="420" x2="243" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<line x1="243" y1="420" x2="243" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="243" y1="370" x2="331" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="331" y1="370" x2="419" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="419" y1="370" x2="507" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="507" y1="370" x2="595" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="595" y1="370" x2="595" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<line x1="595" y1="420" x2="683" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<line x1="683" y1="420" x2="771" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<line x1="771" y1="420" x2="859" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<line x1="859" y1="420" x2="947" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<line x1="947" y1="420" x2="947" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="947" y1="370" x2="1035" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="1035" y1="370" x2="1123" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="1123" y1="370" x2="1211" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="1211" y1="370" x2="1299" y2="370" stroke="#7C3AED" stroke-width="3"/>
+<line x1="1299" y1="370" x2="1299" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<line x1="1299" y1="420" x2="1387" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<line x1="1387" y1="420" x2="1475" y2="420" stroke="#7C3AED" stroke-width="3"/>
+<text x="53" y="527" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="29" font-weight="700" fill="#008577">Q₂</text>
+<text x="119" y="495" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="18" font-weight="400" fill="#8390A1">1</text>
+<text x="119" y="545" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="18" font-weight="400" fill="#8390A1">0</text>
+<line x1="155" y1="540" x2="1475" y2="540" stroke="#DEE4EE" stroke-width="1"/>
+<line x1="155" y1="540" x2="243" y2="540" stroke="#008577" stroke-width="3"/>
+<line x1="243" y1="540" x2="331" y2="540" stroke="#008577" stroke-width="3"/>
+<line x1="331" y1="540" x2="419" y2="540" stroke="#008577" stroke-width="3"/>
+<line x1="419" y1="540" x2="419" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="419" y1="490" x2="507" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="507" y1="490" x2="595" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="595" y1="490" x2="683" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="683" y1="490" x2="771" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="771" y1="490" x2="771" y2="540" stroke="#008577" stroke-width="3"/>
+<line x1="771" y1="540" x2="859" y2="540" stroke="#008577" stroke-width="3"/>
+<line x1="859" y1="540" x2="947" y2="540" stroke="#008577" stroke-width="3"/>
+<line x1="947" y1="540" x2="1035" y2="540" stroke="#008577" stroke-width="3"/>
+<line x1="1035" y1="540" x2="1123" y2="540" stroke="#008577" stroke-width="3"/>
+<line x1="1123" y1="540" x2="1123" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="1123" y1="490" x2="1211" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="1211" y1="490" x2="1299" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="1299" y1="490" x2="1387" y2="490" stroke="#008577" stroke-width="3"/>
+<line x1="1387" y1="490" x2="1475" y2="490" stroke="#008577" stroke-width="3"/>
+<text x="53" y="647" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="29" font-weight="700" fill="#C66A15">Z</text>
+<text x="119" y="615" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="18" font-weight="400" fill="#8390A1">1</text>
+<text x="119" y="665" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="18" font-weight="400" fill="#8390A1">0</text>
+<line x1="155" y1="660" x2="1475" y2="660" stroke="#DEE4EE" stroke-width="1"/>
+<line x1="155" y1="610" x2="243" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="243" y1="610" x2="243" y2="660" stroke="#C66A15" stroke-width="3"/>
+<line x1="243" y1="660" x2="331" y2="660" stroke="#C66A15" stroke-width="3"/>
+<line x1="331" y1="660" x2="331" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="331" y1="610" x2="419" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="419" y1="610" x2="419" y2="660" stroke="#C66A15" stroke-width="3"/>
+<line x1="419" y1="660" x2="507" y2="660" stroke="#C66A15" stroke-width="3"/>
+<line x1="507" y1="660" x2="507" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="507" y1="610" x2="595" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="595" y1="610" x2="683" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="683" y1="610" x2="771" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="771" y1="610" x2="859" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="859" y1="610" x2="947" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="947" y1="610" x2="947" y2="660" stroke="#C66A15" stroke-width="3"/>
+<line x1="947" y1="660" x2="1035" y2="660" stroke="#C66A15" stroke-width="3"/>
+<line x1="1035" y1="660" x2="1035" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="1035" y1="610" x2="1123" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="1123" y1="610" x2="1123" y2="660" stroke="#C66A15" stroke-width="3"/>
+<line x1="1123" y1="660" x2="1211" y2="660" stroke="#C66A15" stroke-width="3"/>
+<line x1="1211" y1="660" x2="1211" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="1211" y1="610" x2="1299" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="1299" y1="610" x2="1387" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="1387" y1="610" x2="1475" y2="610" stroke="#C66A15" stroke-width="3"/>
+<line x1="155" y1="710" x2="1475" y2="710" stroke="#64748B" stroke-width="1.4"/>
+<line x1="155" y1="706" x2="155" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="136" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">0</text>
+<line x1="243" y1="706" x2="243" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="224" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">0.5T</text>
+<line x1="331" y1="706" x2="331" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="312" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">1T</text>
+<line x1="419" y1="706" x2="419" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="400" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">1.5T</text>
+<line x1="507" y1="706" x2="507" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="488" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">2T</text>
+<line x1="595" y1="706" x2="595" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="576" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">2.5T</text>
+<line x1="683" y1="706" x2="683" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="664" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">3T</text>
+<line x1="771" y1="706" x2="771" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="752" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">3.5T</text>
+<line x1="859" y1="706" x2="859" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="840" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">4T</text>
+<line x1="947" y1="706" x2="947" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="928" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">4.5T</text>
+<line x1="1035" y1="706" x2="1035" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="1016" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">5T</text>
+<line x1="1123" y1="706" x2="1123" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="1104" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">5.5T</text>
+<line x1="1211" y1="706" x2="1211" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="1192" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">6T</text>
+<line x1="1299" y1="706" x2="1299" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="1280" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">6.5T</text>
+<line x1="1387" y1="706" x2="1387" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="1368" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">7T</text>
+<line x1="1475" y1="706" x2="1475" y2="716" stroke="#64748B" stroke-width="1"/>
+<text x="1456" y="742" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="17" font-weight="400" fill="#526176">7.5T</text>
+<text x="1517" y="721" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="23" font-weight="400" fill="#526176">t</text>
+<text x="48" y="794" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="23" font-weight="700" fill="#B93D4B">LED亮</text>
+<rect x="243" y="780" width="88" height="15" fill="#DF5B68"/>
+<rect x="419" y="780" width="88" height="15" fill="#DF5B68"/>
+<rect x="947" y="780" width="88" height="15" fill="#DF5B68"/>
+<rect x="1123" y="780" width="88" height="15" fill="#DF5B68"/>
+<text x="68" y="864" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#263449">上升沿后的状态：00 → 10 → 11 → 01 → 00 → 10 → 11 → 01 …</text>
+<text x="68" y="915" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="20" font-weight="400" fill="#64748B">绘图约定：CLK 取反相器后、两个触发器的公共时钟端；忽略门与触发器的传播延时。</text>
+<text x="68" y="950" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="20" font-weight="400" fill="#64748B">Z = 0 时 LED 亮；红色短条标出了发光区间。T 为 CLK 的一个周期。</text>
+</svg>

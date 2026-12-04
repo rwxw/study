@@ -1,0 +1,20 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.75pt,font=\sffamily\large,>=Latex]
+  \foreach \name/\x/\y in {S0/1.0/4.4,S1/4.0/4.4,S2/7.0/4.4,S3/10.0/4.4,S7/1.0/1.2,S6/4.0/1.2,S5/7.0/1.2,S4/10.0/1.2}{\draw (\x,\y) circle(.68);\node at (\x,\y) {$\name$};}
+  \draw[->] (1.68,4.4)--(3.32,4.4); \node[align=center] at (2.50,5.05) {0/0\\1/1};
+  \draw[->] (4.68,4.4)--(6.32,4.4); \node at (5.50,4.85) {1/0};
+  \draw[->] (7.68,4.4)--(9.32,4.4); \node at (8.50,4.85) {X/1};
+  \draw[->] (10.0,3.72)--(10.0,1.88); \node[anchor=west] at (10.15,2.80) {X/0};
+  \draw[->] (9.32,1.2)--(7.68,1.2); \node at (8.50,.78) {X/1};
+  \draw[->] (6.32,1.2)--(4.68,1.2); \node[align=center] at (5.50,.52) {0/1\\1/0};
+  \draw[->] (3.32,1.2)--(1.68,1.2); \node at (2.50,.78) {0/0};
+  \draw[->] (1.0,1.88)--(1.0,3.72); \node[anchor=east] at (.85,2.80) {X/1};
+  \draw[->] (3.55,1.72) .. controls (2.65,2.55) and (2.05,3.25) .. (1.45,3.90); \node at (2.85,2.85) {1/0};
+  \draw[->] (4.50,3.88) .. controls (6.55,2.95) and (8.30,2.45) .. (9.55,1.70); \node at (6.75,2.4) {0/0};
+  \node[anchor=west] at (11.25,2.05) {输入 $m$/输出 $y$};
+\end{tikzpicture}
+\end{document}

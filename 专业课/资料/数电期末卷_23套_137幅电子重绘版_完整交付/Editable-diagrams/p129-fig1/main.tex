@@ -1,0 +1,55 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\begin{scope}[font=\normalsize]
+\draw(0,6)rectangle(.7,7.8);\node at(.35,6.9){PC};
+\draw(1.8,4.9)rectangle(4.2,7.6);\node[align=left]at(3,6.25){Read\\address\\[8pt]Instruction\\$[31-0]$};\node[below,align=center]at(3,4.9){Instruction\\memory};
+\draw[->](.7,6.9)--(1.8,6.9);\draw(1.1,6.9)node[circ]{}--(1.1,14)--(2.1,14);
+\draw(2.1,12.7)--(2.1,13.4)--(2.45,13.7)--(2.1,14)--(2.1,14.6)--(3.3,14.1)--(3.3,13.2)--cycle;\node at(2.8,13.7){Add};\draw[->](1.5,13.1)node[left]{4}--(2.1,13.1);
+\draw(5.4,10.7)ellipse(.85 and 2.4);\node at(5.4,10.7){Control};\draw[->](4.2,6)--(4.3,6)node[circ]{}--(4.3,11.5)--(4.6,11.5);\node[left,align=left]at(4.3,11.5){Instruction\\$[31-26]$};
+\draw(7,4.3)rectangle(10.2,8.4);\node[below]at(8.6,4.3){Registers};
+\node[right,align=left]at(7,7.7){Read\\register 1};\node[right,align=left]at(7,6.7){Read\\register 2};\node[right,align=left]at(7,5.65){Write\\register};\node[right,align=left]at(7,4.7){Write\\data};
+\node[left,align=right]at(10.2,7.6){Read\\data 1};\node[left,align=right]at(10.2,6.5){Read\\data 2};
+\draw(4.3,6)--(4.6,6);\draw[->](4.6,7.7)node[circ]{}--(7,7.7);\node[above,font=\scriptsize]at(5.5,7.75){Instruction [25-21]};
+\draw[->](4.6,6.7)node[circ]{}--(7,6.7);\node[above,font=\scriptsize]at(5.5,6.7){Instruction [20-16]};\draw(4.6,5.5)--(4.6,7.7);
+\draw(5.8,5.25)rectangle(6.6,6.3);\node[align=center,font=\footnotesize]at(6.35,5.78){M\\U\\X};\node[right,font=\footnotesize]at(5.8,6.1){0};\node[right,font=\footnotesize]at(5.8,5.5){1};
+\draw[->](5.25,6.7)node[circ]{}--(5.25,6.1)--(5.8,6.1);\draw[->](4.6,5.5)node[circ]{}--(5.8,5.5);\node[below,font=\scriptsize]at(5.5,5.3){Instruction [15-11]};\draw[->](6.6,5.65)--(7,5.65);
+\draw(11.5,5.5)rectangle(12.3,7.1);\node[align=center,font=\footnotesize]at(12.05,6.3){M\\U\\X};\node[right,font=\footnotesize]at(11.5,6.8){0};\node[right,font=\footnotesize]at(11.5,5.8){1};
+\draw(13,6.1)--(13,6.8)--(13.35,7.1)--(13,7.4)--(13,8.1)--(14.2,7.5)--(14.2,6.7)--cycle;\node[align=center]at(13.7,7.1){ALU};\node[above right]at(14.2,7.6){Zero};\node[below right]at(14.2,6.7){result};
+\draw[->](10.2,7.6)--(13,7.6);\draw[->](10.2,6.5)--(10.8,6.5)--(10.8,6.8)--(11.5,6.8);\draw[->](12.3,6.3)--(13,6.3);
+\draw(8.65,2.9)ellipse(.65 and .65);\node[align=center]at(8.65,2.9){Sign-\\extend};\draw[->](4.6,6)--(4.6,2.9)--(8,2.9);\node[below]at(6.2,2.9){Instruction [15-0]};\node[above]at(7.7,2.9){16};
+\draw[->](9.3,2.9)--(10.9,2.9)node[circ]{}--(10.9,5.8)--(11.5,5.8);\node[above]at(9.65,2.9){32};
+\draw(12.6,2.9)ellipse(.6 and .65);\node[align=center]at(12.6,2.9){ALU\\control};\draw[->](13.2,2.9)--(13.55,2.9)--(13.55,6.35);
+\draw[->](7.6,2.9)node[circ]{}--(7.6,1.3)--(11.7,1.3)--(11.7,2.9)--(12,2.9);\node[above]at(9.4,1.3){Instruction [5-0]};
+\draw(15.7,4.1)rectangle(18.3,8.2);\node[right]at(15.7,7){Address};\node[right,align=left]at(15.7,5.6){Write\\data};\node[left,align=right]at(18.3,7.4){Read\\data};\node[align=center]at(17,4.65){Data\\memory};
+\draw[->](14.2,7)--(15.7,7);\draw[->](10.8,6.5)node[circ]{}--(10.8,5.6)--(15.7,5.6);
+\draw(19.4,6.1)rectangle(20.2,7.8);\node[align=center,font=\footnotesize]at(19.95,6.95){M\\U\\X};\node[right,font=\footnotesize]at(19.4,7.4){1};\node[right,font=\footnotesize]at(19.4,6.5){0};\draw[->](18.3,7.4)--(19.4,7.4);
+\draw[->](14.9,7)node[circ]{}--(14.9,3.7)--(19,3.7)--(19,6.5)--(19.4,6.5);
+\draw[->](20.2,6.95)--(20.7,6.95)--(20.7,.5)--(6.7,.5)--(6.7,4.7)--(7,4.7);
+\draw(14.2,12.9)ellipse(.6 and .6);\node[align=center]at(14.2,12.9){Shift\\Left 2};\draw[->](10.9,2.9)--(11.2,2.9)--(11.2,12.9)--(13.6,12.9);
+\draw(15.6,12.4)--(15.6,13.1)--(15.95,13.5)--(15.6,13.9)--(15.6,14.6)--(16.7,14.1)--(16.7,12.9)--cycle;\node at(16.1,13.5){Add};\draw[->](14.8,12.9)--(15.6,12.9);
+\draw[->](3.3,13.7)--(15.6,13.7);\draw[->](14.7,13.7)node[circ]{}--(14.7,14.7)--(18.6,14.7);
+\draw(18.6,13)rectangle(19.4,15.2);\node[align=center,font=\footnotesize]at(19.15,14.1){M\\U\\X};\node[right,font=\footnotesize]at(18.6,14.7){0};\node[right,font=\footnotesize]at(18.6,13.5){1};\draw[->](16.7,13.5)--(18.6,13.5);
+\draw[->](19.4,14.1)--(20,14.1)--(20,16)--(-.7,16)--(-.7,6.9)--(0,6.9);
+\node[and port](br)at(17.6,11.8){};\draw[->](14.2,7.5)--(15.1,7.5)--(15.1,11.65)--(br.in 2);\draw[->](br.out)--(18.9,11.8)--(18.9,13);
+% Control nets deliberately distinct from crossing data buses.
+\foreach\y/\l in{12.1/RegDst,11.6/Branch,11.1/MemRead,10.6/MemtoReg,10.1/ALUOp,9.6/MemWrite,9.1/ALUSrc,8.6/RegWrite}{\pgfmathsetmacro{\px}{5.4+.85*sqrt(1-((\y-10.7)/2.4)^2)}\draw(\px,\y)--(6.25,\y);\node[above right,font=\footnotesize]at(7.05,\y){\l};}
+\draw[->](6.1,12.1)--(6.6,12.1)--(6.6,6.9)--(6.07,6.9)--(6.07,6.3);
+\draw[->](6.25,11.6)--(16.4,11.6)--(16.4,11.95)--(br.in 1);
+\draw[->](6.25,11.1)--(21.4,11.1)--(21.4,3.1)--(17,3.1)--(17,4.1);
+\draw[->](6.25,10.6)--(19.7,10.6)--(19.7,7.8);
+\draw[->](6.25,10.1)--(10.5,10.1)--(10.5,.95)--(12.6,.95)--(12.6,2.25);
+\draw[->](6.25,9.6)--(17,9.6)--(17,8.2);
+\draw[->](6.25,9.1)--(11.8,9.1)--(11.8,7.1);
+\draw[->](6.25,8.6)--(8.6,8.6)--(8.6,8.4);
+\node at(10,-.4){Figure 1 The datapath of a processor};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

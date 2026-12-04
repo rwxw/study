@@ -1,0 +1,66 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,line width=.75pt,font=\sffamily]
+  \tikzset{trans/.style={-{Latex[length=3mm,width=2mm]},rounded corners=8pt}}
+
+  % Side legends from the source.
+  \draw (-6.6,4.85) rectangle (-4.75,6.55);
+  \node[anchor=west,font=\bfseries\large] at (-6.42,6.20) {Inputs:};
+  \draw (-6.43,6.00)--(-5.12,6.00);
+  \node[anchor=west,font=\large] at (-6.42,5.57) {reset};
+  \node[anchor=west,font=\large] at (-6.42,5.12) {nw};
+
+  \draw (5.00,4.45) rectangle (7.35,6.55);
+  \node[anchor=west,font=\bfseries\large] at (5.18,6.20) {Outputs:};
+  \draw (5.18,6.00)--(6.92,6.00);
+  \node[anchor=west,font=\large] at (5.18,5.58) {select};
+  \node[anchor=west,font=\large] at (5.18,5.13) {first};
+  \node[anchor=west,font=\large] at (5.18,4.68) {nxt};
+
+  % State ellipses with the source's horizontal dividers.
+  \draw (0,4.75) ellipse (1.15 and .82);
+  \draw (-1.03,4.96)--(1.03,4.96);
+  \node[font=\bfseries\Large] at (0,5.24) {Idle};
+  \node at (0,4.76) {nxt = 0};
+  \node at (0,4.43) {first = 0};
+
+  \draw (3.45,3.35) ellipse (1.05 and .82);
+  \draw (2.52,3.52)--(4.38,3.52);
+  \node[font=\bfseries\Large] at (3.45,3.77) {Tap1};
+  \node at (3.45,3.24) {select = 0};
+  \node at (3.45,2.92) {first = 1};
+
+  \draw (2.55,.75) ellipse (1.08 and .82);
+  \draw (1.59,.92)--(3.51,.92);
+  \node[font=\bfseries\Large] at (2.55,1.17) {Tap2};
+  \node at (2.55,.64) {select = 1};
+  \node at (2.55,.32) {first = 0};
+
+  \draw (-.55,-.35) ellipse (1.10 and .78);
+  \draw (-1.53,-.19)--(.43,-.19);
+  \node[font=\bfseries\Large] at (-.55,.05) {Tap3};
+  \node at (-.55,-.53) {select = 2};
+
+  \draw (-3.95,1.25) ellipse (1.08 and .83);
+  \draw (-4.92,1.49)--(-2.98,1.49);
+  \node[font=\bfseries\Large] at (-3.95,1.76) {Tap4};
+  \node at (-3.95,1.27) {select = 3};
+  \node at (-3.95,.92) {nxt = 1};
+
+  % Reset and state transitions.
+  \draw[trans] (0,6.55)--(0,5.57);
+  \node[font=\bfseries\large] at (0,6.85) {RESET};
+  \draw[trans] (1.042,4.403) .. controls (1.74,4.25) and (2.24,4.02) .. (2.541,3.760);
+  \node[fill=white,inner sep=2pt] at (1.82,4.72) {nw = 1};
+  \draw[trans] (4.310,2.880) .. controls (4.60,2.15) and (4.05,1.53) .. (3.435,1.220);
+  \draw[trans] (1.665,.280) .. controls (.92,-.04) and (.65,-.03) .. (.484,-.083);
+  \draw[trans] (-1.633,-.215) .. controls (-2.78,-.05) and (-3.45,.25) .. (-3.670,.448);
+  \draw[trans] (-4.714,1.837) .. controls (-4.55,3.50) and (-2.55,4.56) .. (-1.150,4.750);
+  \node[fill=white,inner sep=2pt] at (-4.63,3.55) {nw = 0};
+  \draw[trans] (-2.907,1.465) .. controls (-1.20,2.05) and (1.15,2.78) .. (2.400,3.350);
+  \node[fill=white,inner sep=2pt] at (-.25,2.72) {nw = 1};
+\end{tikzpicture}
+\end{document}

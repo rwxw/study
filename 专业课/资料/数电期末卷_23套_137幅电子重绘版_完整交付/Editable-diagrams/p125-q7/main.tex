@@ -1,0 +1,21 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\node[or port](o1)at(2,4){};\node[or port](o2)at(2,0){};\node[and port](a1)at(4.5,4){};\node[and port](a2)at(4.5,0){};\node[or port](f)at(10,2.8){};
+\foreach\x/\y/\i in{6/3/1,6.5/-1/2}{\draw(\x,\y)rectangle(\x+1.3,\y+2.5);\node[right]at(\x,\y+1.95){D};\node[left]at(\x+1.3,\y+1.95){Q};\node[left]at(\x+1.3,\y+.6){Q};\draw(\x+1.4,\y+.6)circle(.1);\draw(\x,\y+.35)--(\x+.3,\y+.6)--(\x,\y+.85);}
+\draw(0,6)node[left]{X}--(3.2,6)--(3.2,4.15)node[circ]{}--(a1.in 1);\draw(3.2,4.15)--(3.2,.15)--(a2.in 1);
+\draw(o1.out)--(a1.in 2);\draw(o2.out)--(a2.in 2);\draw(a1.out)--(5.5,4)--(5.5,4.95)--(6,4.95)node[midway,above]{D1};\draw(a2.out)--(5.8,0)node[circ]{}--(6.1,0)--(6.1,.95)--(6.5,.95)node[midway,above]{D2};
+\draw(7.3,4.95)--(8,4.95)node[above]{Q1}--(8,1.8)--(.8,1.8)--(.8,3.85)--(o1.in 2);\draw(.8,1.8)node[circ]{}--(.8,.15)--(o2.in 1);
+\draw(7.8,.95)--(8.5,.95)node[above]{Q2}--(8.5,2.3)--(.3,2.3)--(.3,4.15)--(o1.in 1);
+\draw(8,-.4)--(8.5,-.4)--(8.5,-2)--(.8,-2)--(.8,-.15)--(o2.in 2);
+\draw(7.5,3.6)--(8.9,3.6)-|(f.in 1);\draw(5.8,0)--(5.8,1.55)--(8.9,1.55)-|(f.in 2);\draw(f.out)--(11,2.8);
+\draw(0,-2.7)node[left]{clock}--(5.3,-2.7)--(5.3,3.6)--(6,3.6);\draw(5.3,-.4)node[circ]{}--(6.5,-.4);
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,25 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\draw (0,0) rectangle (5,2.8);\node at (2.5,1.35){74LS161};
+\foreach \x/\i in {1.2/0,2.1/1,3/2,3.9/3}{\draw (\x,2.8)--(\x,3.1);\node[below] at (\x,2.8){$D_\i$};\draw (\x,0)--(\x,-.3);\node[above] at (\x,0){$Q_\i$};}
+\foreach \y/\l in {2.2/EP,1.5/ET,.65/CP}{\draw (-.4,\y)--(0,\y) node[right]{\l};}
+\draw (5,2.2)--(5.6,2.2);\node[left] at (5,2.2){C};
+\foreach \y/\l in {1.4/LD,.65/R_D}{\draw (5.1,\y) circle(.1) (5.2,\y)--(5.6,\y);\node[left] at (5,\y){$\overline{\l}$};}
+\begin{scope}[shift={(8,-1)}]
+\draw (0,0) rectangle (2.6,5.8);\node[below] at (1.3,5.8){MUX};
+\draw (-.5,5.35)--(-.2,5.35) ( -.1,5.35) circle(.1);\node[right] at (0,5.35){EN};
+\foreach \y/\l in {4.9/0,4.5/{},4.1/2,3.6/0,3.15/1,2.7/2,2.25/3,1.8/4,1.35/5,.9/6,.45/7}{\draw(-.5,\y)--(0,\y);\node[right] at (0,\y){\l};}
+\node at (.8,4.5){$\left\}\frac{0}{7}\right.$};
+\draw (2.6,2.15)--(3.2,2.15);\node[left] at (2.6,2.15){14};
+\draw (2.7,1.25) circle(.1) (2.8,1.25)--(3.2,1.25);\node[left] at (2.6,1.25){15};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,21 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\node[nand port] (a) at (2,2){};
+\node[xnor port] (b) at (2,0){};
+\node[and port] (c) at (5,1){};
+\foreach \g/\n/\l in {a/1/A,a/2/B,b/1/C,b/2/D}{\draw (-.5,0 |- \g.in \n) node[left]{$\l$}--(\g.in \n);}
+\draw (a.out)--(3.5,2)|-(c.in 1);
+\draw (b.out)--(3.5,0)|-(c.in 2);
+\draw (c.out)--++(.5,0) node[below]{$E$};
+\draw[->] (6.5,2.2) node[above]{$SA0$}--(5.95,1.1);
+\node at (2.8,-1){题6图 被测试电路};
+
+\end{tikzpicture}
+\end{document}
+

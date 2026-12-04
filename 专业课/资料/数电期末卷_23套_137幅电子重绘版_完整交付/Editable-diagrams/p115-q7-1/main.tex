@@ -1,0 +1,18 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\foreach\x/\g/\l in{0/1/{\&},2.4/2/1,8/3/1}{\draw(\x,1)rectangle(\x+1,2.2);\node at(\x+.5,1.6){$\l$};\node[below]at(\x+.5,1){$G_\g$};\draw(\x+1.1,1.6)circle(.1);}
+\draw(-.6,1.85)node[circ]{}--(0,1.85);\draw(-.6,1.85)--(-.6,1.35)--(0,1.35);\node[left]at(-.6,1.35){$v_{I1}$};
+\draw(1.2,1.6)--(1.8,1.6)node[circ]{}node[above]{$v_{I2}$}--(2.4,1.6);
+\draw(3.6,1.6)to[R,l_=$R$](5.3,1.6)node[circ]{}node[above]{$v_{I3}$}to[R,l_=$R_S$](7.5,1.6)--(8,1.6);
+\draw(1.8,1.6)--(1.8,0)to[C,l_=$C$](5.3,0)--(5.3,1.6);
+\draw(9.2,1.6)--(10,1.6)node[right]{$v_O$};\draw(9.7,1.6)node[circ]{}--(9.7,3.1)--(-.6,3.1)--(-.6,1.85);
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,28 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\begin{document}
+\begin{circuitikz}[line width=.65pt,font=\small]
+\foreach \xx in {0,5.6}{\begin{scope}[xshift=\xx cm]
+\draw (0,2.1) rectangle (3.35,5.4);
+\node at (1.67,5.14) {CTR DIV 10};
+\foreach \yy/\lab in {4.7/{CT=0},4.18/{M1}}{
+  \draw (-.1,\yy) circle (.1) (-.65,\yy)--(-.2,\yy);
+  \node[anchor=west] at (.13,\yy) {$\lab$};}
+\draw (-.5,4.18) node[circ]{} --(-.5,3.77)--(0,3.77);
+\node[anchor=west] at (.13,3.77) {M2};
+\foreach \yy/\lab in {3.34/G3,2.91/G4}{\draw (-.65,\yy)--(0,\yy);\node[anchor=west] at (.13,\yy) {\lab};}
+\draw (-.65,2.43)--(0,2.43)--(.18,2.55)--(0,2.67);
+\node[anchor=west] at (.25,2.43) {$C5/2,3,4+$};
+\draw (3.35,3.5)--(3.95,3.5);
+\node[anchor=east] at (3.22,3.5) {$3CT=9$};
+\draw (.35,2.1)--(.35,1.75) (3,2.1)--(3,1.75);
+\draw (0,0) rectangle (3.35,1.75);
+\foreach \yy/\w in {1.53/1,1.09/2,.65/4,.21/8}{
+  \draw (-.65,\yy)--(0,\yy) (3.35,\yy)--(3.95,\yy);
+  \node at (2,\yy) {$[\w]$};}
+\node[anchor=west] at (.12,1.53) {$1,5D$};
+\foreach \yy in {.44,.88,1.32}{\draw (0,\yy)--(3.35,\yy);}
+\end{scope}}
+\end{circuitikz}
+\end{document}

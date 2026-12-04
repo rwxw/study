@@ -1,0 +1,17 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (0,0) rectangle (6,3.2); \node at (3,1.65){74LS194};
+\foreach \i in {0,...,3}{\pgfmathsetmacro{\x}{1.5+.9*\i}\draw (\x,3.2) node[below]{$Q_\i$}--(\x,3.8); \draw (\x,0) node[above]{$D_\i$}--(\x,-.6);}
+\foreach \y/\l in {2.65/DR,1.6/DL}{\draw (-.7,\y)--(0,\y) node[right]{$\l$};}
+\draw (.55,0)--(.75,.22)--(.95,0); \draw (.75,0)--(.75,-.6); \node[above] at (.5,.15){$CP$};
+\foreach \y/\l in {2.65/M0,1.6/M1,.4/\overline{CR}}{\draw (6,\y) node[left]{$\l$}--(6.7,\y);}
+
+\end{tikzpicture}
+\end{document}
+

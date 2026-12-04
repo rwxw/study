@@ -1,0 +1,16 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\node[xnor port](x)at(3,0){};\node[nand port](n)at(6,1){};
+\draw(0,2)node[left]{$w_1\ A$}--(4,2)-|(n.in 1);
+\draw(0,.28)node[left]{$w_2\ B$}--(x.in 1);\draw(0,-.28)node[left]{$w_3\ C$}--(x.in 2);
+\draw(x.out)--(4.5,0)node[midway,above]{D}-|(n.in 2);\draw(n.out)--(7,1)node[right]{E};
+
+\end{tikzpicture}
+\end{document}

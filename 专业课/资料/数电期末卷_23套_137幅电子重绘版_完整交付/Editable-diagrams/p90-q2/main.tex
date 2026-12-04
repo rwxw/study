@@ -1,0 +1,17 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\draw (0,0) rectangle (4,2.5);\node at (2,1.2){MUX};
+\draw (-1.5,1.8)--(0,1.8) node[right]{$A_0$};
+\draw (-1.5,.7)--(0,.7) node[right]{$A_1$};
+\draw (2,2.5)--(2,3.6);\node[below] at (2,2.5){Y};
+\foreach \x/\i in {.6/0,1.5/1,2.4/2,3.3/3}{\draw (\x,0)--(\x,-1);\node[above] at (\x,0){$D_\i$};}
+
+\end{tikzpicture}
+\end{document}

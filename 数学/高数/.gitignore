@@ -1,0 +1,14 @@
+# Obsidian local settings, plugin files and runtime state
+.obsidian/
+.trash/
+
+# Editor and operating-system state
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp
+
+# Generated validation record; notes and attachments are tracked
+本次归档校验.json

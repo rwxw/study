@@ -1,0 +1,16 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\foreach\y/\i in{3.6/1,0/2}{\node[nand port](g\i)at(1.5,\y){};\node at(1.65,\y){$\diamond$};\node[above]at(1.5,\y+.55){$G_\i$};\draw(-.3,\y+.15)--(g\i.in 1);\draw(-.3,\y-.15)--(g\i.in 2);\draw(g\i.out)--(4,\y);}
+\draw(4,0)--(4,3.6)node[circ]{}to[R,l_=$R_L$](4,7)node[above]{$V_{CC1}$};
+\node[npn](t)at(7.5,3.6){};\node[above left]at(t){T};\draw(4,3.6)--(t.B)node[midway,above]{$i_B$};\draw(t.C)to[R,l=$R_C$](7.5,7)node[above]{$V_{CC2}$};\draw(t.E)--(7.5,1.6)node[ground]{};\node[left]at(7.5,2.8){$V_{BE}$};
+\draw[dashed](5.3,7.5)--(5.3,-.8)--(9,-.8);\node[align=center]at(8.8,3.6){负\\载\\电\\路};
+
+\end{tikzpicture}
+\end{document}

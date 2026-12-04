@@ -1,0 +1,52 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage[european resistors]{circuitikz}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.72pt,font=\sffamily\large]
+  % Crystal oscillator network.
+  \fill (.45,6.20) circle(1.8pt); \draw (.45,6.20)--(1.15,6.20);
+  \draw (1.15,5.75) rectangle (2.05,6.65); \node at (1.60,6.20) {1}; \draw (2.13,6.20) circle(.08); \draw (2.21,6.20)--(3.05,6.20); \fill (3.05,6.20) circle(1.8pt);
+  \draw (.45,6.20)--(.45,4.95)--(1.25,4.95); \draw (1.25,4.70) rectangle (2.25,5.20);\draw (2.25,4.95)--(3.05,4.95)--(3.05,6.2); \node at (1.75,4.55) {$1\,\mathrm{k}\Omega$};
+  \draw (3.05,6.20)--(3.55,6.20); \draw (3.55,5.78)--(3.55,6.62); \draw (3.85,5.78)--(3.85,6.62); \draw (3.85,6.20)--(4.55,6.20); \node[anchor=north] at (3.70,5.68) {$C_2$}; \fill (4.55,6.20) circle(1.8pt);
+  \draw (4.55,5.75) rectangle (5.45,6.65); \node at (5.00,6.20) {1}; \draw (5.53,6.20) circle(.08); \draw (5.61,6.20)--(6.35,6.20); \fill (6.35,6.20) circle(1.8pt);
+  \draw (4.55,6.20)--(4.55,4.95)--(5.05,4.95); \draw (5.05,4.70) rectangle (6.05,5.20);\draw (6.05,4.95)--(6.35,4.95)--(6.35,6.2); \node at (5.55,4.55) {$1\,\mathrm{k}\Omega$};
+  \draw (.45,6.20)--(.45,8.15)--(2.20,8.15); \draw (2.20,7.70)--(2.20,8.60);\draw (2.4,7.8) rectangle (2.7,8.5); \draw (2.90,7.70)--(2.90,8.60); \draw (2.90,8.15)--(4.65,8.15); \draw (4.65,7.70)--(4.65,8.60); \draw (4.95,7.70)--(4.95,8.60); \draw (4.95,8.15)--(6.35,8.15)--(6.35,6.20); \node at (2.55,8.85) {$f_0=200\,\mathrm{kHz}$}; \node at (4.80,8.85) {$C_1$};
+  \draw (6.35,5.75) rectangle (7.25,6.65); \node at (6.80,6.20) {1}; \draw (7.33,6.20) circle(.08); \draw (7.41,6.20)--(7.90,6.20); \fill (7.90,6.20) circle(1.8pt); \node[anchor=north] at (7.90,5.98) {CP};
+
+  % Two D flip-flops.
+  \draw (8.45,4.90) rectangle (10.30,7.55); \node at (9.38,6.95) {1D}; \node at (9.38,6.25) {FF1};
+  \draw (8.45,5.35)--(8.72,5.62)--(8.45,5.89); \node[anchor=west] at (8.78,5.62) {C1};
+  \draw (8.45,6.95)--(7.95,6.95); \draw (10.30,6.95)--(11.20,6.95); \fill (11.00,6.95) circle(1.8pt); \node[anchor=south] at (10.70,7.10) {$Q_1$};
+  \draw (11.00,6.95)--(11.00,8.35); \draw (11.00,8.43) circle(.08); \node[anchor=west] at (11.15,8.43) {$Q_1$};
+  \draw (10.38,5.45) circle(.08); \draw (10.46,5.45)--(10.85,5.45); \node[anchor=east,font=\small] at (10.1,5.15) {$\overline Q_1$};
+  \draw (9.38,4.82) circle(.08); \draw (9.38,4.74)--(9.38,4.35); \node[anchor=east] at (9.20,4.55) {1};
+  \draw (12.00,4.90) rectangle (13.85,7.55); \node at (12.92,6.95) {1D}; \node at (12.92,6.25) {FF2};
+  \draw (12.00,5.35)--(12.27,5.62)--(12.00,5.89); \node[anchor=west] at (12.33,5.62) {C1};
+  \draw (11.00,6.95)--(12.00,6.95); \draw (13.85,6.95)--(14.30,6.95); \fill (14.30,6.95) circle(1.8pt); \node[anchor=south] at (14.10,7.10) {$Q_2$};
+  \draw (14.30,6.95)--(14.30,8.35); \draw (14.30,8.43) circle(.08); \node[anchor=west] at (14.45,8.43) {$Q_2$};
+  \draw (13.93,5.45) circle(.08); \draw (14.01,5.45)--(14.55,5.45);
+  % Q2bar outer feedback to D1.
+  \draw (14.55,5.45)--(14.55,8.00)--(7.95,8.00)--(7.95,6.95);
+  % Common CP clocks.
+  \draw (7.90,6.20)--(7.90,4.15)--(11.55,4.15)--(11.55,5.62)--(12.00,5.62); \draw (8.10,4.15)--(8.10,5.62)--(8.45,5.62); \fill (11.55,4.15) circle(1.8pt);
+  % Q1 also resets FF2 and enters NOR upper input.
+  \draw (11.00,6.95)--(11.00,4.32) arc[start angle=90,end angle=-90,radius=.17]--(11.00,3.55)--(12.92,3.55); \fill (11.00,3.55) circle(1.8pt);
+  \draw (12.92,4.82) circle(.08); \draw (12.92,4.74)--(12.92,3.55);
+
+  % NOR output Z and LED load.
+  \draw (14.10,2.75) rectangle (15.10,4.25); \node at (14.60,3.50) {$\geq1$}; \draw (15.18,3.50) circle(.08);
+  \draw (11.00,3.55)--(13.65,3.55)--(13.65,3.85)--(14.10,3.85); \draw (7.90,4.15)--(13.35,4.15)--(13.35,3.15)--(14.10,3.15);
+  \draw (15.26,3.50)--(16.15,3.50); \fill (15.75,3.50) circle(1.8pt); \node[anchor=west] at (16.25,3.50) {$Z$};
+  \draw (15.75,8.15) node[ocirc]{}--(15.75,7.45); \node[anchor=west] at (15.95,8.2) {$V_{CC}\;+5\,\mathrm V$};
+  \draw (15.45,7.45)--(16.05,7.45)--(15.75,6.90)--cycle; \draw (15.45,6.80)--(16.05,6.80); \node[anchor=west] at (16.65,7.3) {LED};
+  \draw[->] (16.05,7.35)--(16.4,7);\draw[->] (16.15,7.1)--(16.5,6.75);
+  \draw (15.75,6.80) to[R,l=$R$] (15.75,3.50);
+
+  % Given CP and intentionally blank answer axes.
+  \begin{scope}[shift={(1.0,-.20)},line width=.62pt]
+    \node[anchor=east] at (0,1.65) {CP};
+    \draw (.15,1.65) foreach \n in {0,...,6}{--({.70+1.20*\n},1.65)--({.70+1.20*\n},2.25)--({1.25+1.20*\n},2.25)--({1.25+1.20*\n},1.65)}--(9.10,1.65);
+    \foreach \y/\lab in {.90/Q_1,.15/Q_2,-.60/Z}{\node[anchor=east] at (0,\y) {$\lab$};\draw[dashed] (.15,\y)--(9.10,\y);}
+  \end{scope}
+\end{tikzpicture}
+\end{document}

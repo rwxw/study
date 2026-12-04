@@ -1,0 +1,24 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage[european resistors]{circuitikz}
+\usetikzlibrary{circuits.logic.US,arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.75pt,font=\sffamily\large]
+  \draw (1.15,6.80)--(1.85,6.80); \node[anchor=west] at (1.95,6.80) {$V_{DD}$};
+  \draw (1.50,6.80) to[R,l=$R$] (1.50,4.85); \fill (1.50,4.85) circle(1.8pt); \node[anchor=east] at (1.35,4.85) {$v_{i2}$};
+  \node[nand gate US,draw,logic gate inputs=nn,scale=1.2] (g1) at (4.45,4.20) {};
+  \node[below] at (4.45,3.55) {G1};
+  \node[not gate US,draw,scale=1.2] (g2) at (8.10,4.20) {}; \node[below] at (8.10,3.55) {G2};
+  \draw (1.50,4.85)--(g1.input 1); \draw (.55,3.88)--(g1.input 2); \node[anchor=east] at (.45,3.88) {$v_{i1}$};
+  \draw (g1.output)--(g2.input); \node[anchor=south] at (6.05,4.32) {$v_{o1}$};
+  \draw (g2.output)--(10.05,4.20)--(10.05,4.85)--(7.15,4.85);
+  \draw (7.15,4.50)--(7.15,5.20); \draw (6.88,4.50)--(6.88,5.20); \draw (6.88,4.85)--(1.50,4.85); \node[anchor=south] at (7.02,5.28) {$C$};
+
+  \begin{scope}[shift={(1.0,.25)}]
+    \draw[-{Latex[length=2.6mm]}] (.20,1.00)--(9.90,1.00); \node[anchor=west] at (10.02,1.00) {$t$};
+    \draw[-{Latex[length=2.6mm]}] (.80,.72)--(.80,2.70); \node[anchor=east] at (.65,2.55) {$v_{i1}$};
+    \node[anchor=east] at (.65,2.10) {$V_{DD}$}; \node[anchor=east] at (.05,1.00) {0};
+    \draw (.80,2.10)--(2.20,2.10)--(2.20,1.20)--(2.70,1.20)--(2.70,2.10)--(5.75,2.10)--(5.75,1.20)--(6.25,1.20)--(6.25,2.10)--(8.55,2.10);
+  \end{scope}
+\end{tikzpicture}
+\end{document}

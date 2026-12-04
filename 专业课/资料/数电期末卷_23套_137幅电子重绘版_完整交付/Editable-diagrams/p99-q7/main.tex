@@ -1,0 +1,15 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\foreach\sx in{0,11}{\begin{scope}[shift={(\sx,0)}]\draw(0,0)rectangle(8,1);\foreach\x in{1,...,7}{\draw(\x,0)--(\x,1);}\node[left]at(0,.5){IR:};\draw[decorate,decoration={brace,amplitude=4pt}](0,1.2)--(3,1.2)node[midway,above=5pt]{OPCODE};\node[above]at(3.5,1){DR};\end{scope}}
+\node[above]at(4.5,1){SR};\foreach\x in{5.5,6.5,7.5}{\node at(\x,.5){X};}
+\draw[decorate,decoration={brace,mirror,amplitude=4pt}](15,-.2)--(19,-.2)node[midway,below=5pt]{IMMEDIATE DATA};
+
+\end{tikzpicture}
+\end{document}

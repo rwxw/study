@@ -1,0 +1,50 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.gates.logic.US}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.75pt,font=\sffamily]
+  % CMOS monostable circuit.
+  \node[nor gate US,draw,logic gate inputs=nn,minimum width=1.45cm,minimum height=1.20cm] (nor) at (1.65,3.80) {};
+  \draw (-.15,4.18)--(nor.input 1); \node[anchor=east] at (-.22,4.18) {$v_i$};
+  \draw (nor.output)--(3.35,3.80); \node[anchor=south] at (2.95,3.80) {$v_{O1}$};
+  \draw (3.55,3.15)--(3.55,4.45)--(4.62,3.80)--cycle;
+  \draw (4.72,3.80) circle (.10);
+  \draw (3.35,3.80)--(3.55,3.80);
+  \draw (4.82,3.80)--(5.80,3.80); \fill (5.25,3.80) circle (1.8pt);
+  \node[anchor=west] at (5.88,3.80) {$v_O$};
+
+  \coordinate (vr) at (.15,2.10);
+  \draw (vr)--(.15,3.42)--(nor.input 2);
+  \fill (vr) circle (1.8pt);
+  \node[anchor=east] at (.02,2.10) {$v_R$};
+  \draw (vr)--(.15,1.05);
+  \draw (-.08,1.05) rectangle (.38,.10);
+  \node[anchor=east] at (-.20,.58) {$R$};
+  \draw (.15,.10)--(.15,-.15) node[ground] {};
+
+  % The capacitor is in series; no wire bypasses its plates.
+  \draw (vr)--(2.80,2.10);
+  \draw (2.80,1.70)--(2.80,2.50);
+  \draw (3.05,1.70)--(3.05,2.50);
+  \node[anchor=south] at (2.93,2.52) {$C$};
+  \draw (3.05,2.10)--(5.25,2.10)--(5.25,3.80);
+  \draw[-{Latex[length=2.4mm]}] (3.35,1.48)--(2.55,1.48);
+  \node[anchor=north] at (2.95,1.43) {$v_C$};
+
+  % Given input waveform and four deliberately blank answer axes.
+  \begin{scope}[shift={(8.10,.05)}]
+    \node[anchor=east] at (.10,5.20) {$v_i$};
+    \draw (.40,5.20)--(1.28,5.20)--(1.28,4.56)--(2.02,4.56)--(2.02,5.20)--(6.25,5.20);
+    \node[anchor=west] at (6.35,5.20) {$V_{DD}$};
+    \node[anchor=west] at (2.08,4.56) {$\cdots 0\,\mathrm V$};
+    \foreach \yy/\lab in {3.72/{v_{O1}},2.52/{v_R},1.32/{v_C},.12/{v_O}} {
+      \draw[-{Latex[length=2.5mm]}] (.20,\yy)--(6.30,\yy);
+      \draw[-{Latex[length=2.5mm]}] (.55,\yy-.24)--(.55,\yy+.85);
+      \node[anchor=east] at (.05,\yy+.72) {$\lab$};
+      \node[anchor=north east] at (.45,\yy-.12) {$O$};
+      \node[anchor=west] at (6.38,\yy) {$t$};
+    }
+  \end{scope}
+\end{tikzpicture}
+\end{document}

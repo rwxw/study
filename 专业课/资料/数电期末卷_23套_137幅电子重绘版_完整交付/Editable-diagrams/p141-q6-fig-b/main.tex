@@ -1,0 +1,29 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\node[above]at(2,10.6){\textbf{Input Address}};\draw(0,10)rectangle(4.5,10.6);\foreach\x in{1.5,3}{\draw(\x,10)--(\x,10.6);}\node at(.75,10.3){Tag};\node at(2.25,10.3){Index};\node at(3.75,10.3){Offset};
+\draw(5.5,5.8)--(5.5,11.2)--(7,12)--(7,5)--cycle;\node[rotate=90]at(6.2,8.6){\textbf{Decoder}};
+\draw[->](2.25,10)--(2.25,8.8)--(3.6,8.8)arc[start angle=180,end angle=0,radius=.15]--(5.5,8.8);\draw[->](7,10.2)--(8,10.2);
+\draw(8,5.2)rectangle(18.4,12.2);\node[above]at(13.2,12.2){\textbf{Data Memory Array}};\draw(13.2,5.2)--(13.2,12.2);
+\foreach\x in{9.3,10.6,11.9,14.5,15.8,17.1}{\draw[dashed,gray](\x,5.2)--(\x,12.2);}
+\node at(10.6,11.5){Way0};\node at(15.8,11.5){Way1};
+\foreach\sx in{8.3,13.6}{\begin{scope}[shift={(\sx,0)}]\draw(0,4.1)--(4.5,4.1)--(3.8,3)--(.7,3)--cycle;\node at(2.25,3.55){\textbf{MUX}};\foreach\x in{.4,1.6,2.8,4}{\draw[->](\x,5.2)--(\x,4.1);}\end{scope}}
+\draw[->](3.75,10)--(3.75,3.55)--(8.65,3.55);
+\draw[->](3.75,4.8)node[circ]{}--(13.3,4.8)--(13.3,3.55)--(13.95,3.55);
+\draw(10.55,3)--(10.55,1.9);\draw(10.05,1.9)--(11.05,1.9)--(10.55,1.1)--cycle;
+\draw(15.85,3)--(15.85,-.1);\draw(15.35,-.1)--(16.35,-.1)--(15.85,-.9)--cycle;
+\draw[->](10.55,1.1)--(10.55,-2);\draw[->](15.85,-.9)--(15.85,-2);\draw[->](10,-2)--(17,-2)node[right,align=left]{\textbf{Data}\\\textbf{Bus}};
+\draw(2.3,-.5)rectangle(3.1,1);\draw(2.45,-.5)--(2.7,-.2)--(2.95,-.5);\draw[->](1.5,2.1)node[above]{Prediction}--(1.5,.4)--(2.3,.4);
+\draw(3.1,.4)--(4,.4)node[circ]{}--(4,1.6)--(4.6,1.6);\draw(4.6,1)--(4.6,2.2)--(5.6,1.6)--cycle;\draw(5.73,1.6)circle(.13);\draw[->](5.86,1.6)--(10.3,1.6);
+\draw(4,.4)--(4,-.7)--(4.6,-.7);\draw(4.6,-1.3)--(4.6,-.1)--(5.6,-.7)--cycle;\draw[->](5.6,-.7)--(10.4,-.7)arc[start angle=180,end angle=0,radius=.15]--(15.6,-.7);
+\node[align=center,above]at(5.2,2.4){\textbf{Buffer}\\\textbf{Drivers}};\node[align=center]at(13.1,.6){\textbf{Data}\\\textbf{Output}\\\textbf{Drivers}};
+\node at(9,-3){Figure Q6.1-B Data portion of the cache};
+
+\end{tikzpicture}
+\end{document}

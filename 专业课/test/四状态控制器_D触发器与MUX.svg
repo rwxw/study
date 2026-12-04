@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1380" viewBox="0 0 2000 1380"><rect width="100%" height="100%" fill="white"/>
+<text x="65" y="82" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="42" font-weight="700" fill="#15243A">四状态控制器：D 触发器与数据选择器方案</text>
+<text x="70" y="139" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="27" font-weight="400" fill="#5C6C82">状态 S₁S₀：a=00，b=01，c=10，d=11；外部条件输入为 Q。</text>
+<text x="70" y="183" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#2563EB">全部 MUX 的地址端均接 S₁S₀；I₀、I₁、I₂、I₃ 分别在地址 00、01、10、11 被选中。</text>
+<rect x="250" y="280" width="270" height="160" fill="#F3F7FC" stroke="#26344A" stroke-width="3"/>
+<text x="326" y="261" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="700" fill="#176453">产生 D₁</text>
+<text x="335" y="369" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#176453">4选1 MUX</text>
+<line x1="180" y1="300" x2="250" y2="300" stroke="#26344A" stroke-width="3"/>
+<text x="80" y="307" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I0 = 0</text>
+<line x1="180" y1="338" x2="250" y2="338" stroke="#26344A" stroke-width="3"/>
+<text x="80" y="345" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I1 = 1</text>
+<line x1="180" y1="376" x2="250" y2="376" stroke="#26344A" stroke-width="3"/>
+<text x="80" y="383" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I2 = 1</text>
+<line x1="180" y1="414" x2="250" y2="414" stroke="#26344A" stroke-width="3"/>
+<text x="80" y="421" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I3 = 1</text>
+<line x1="385" y1="440" x2="385" y2="485" stroke="#2563EB" stroke-width="3"/>
+<text x="340" y="515" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#2563EB">S₁ S₀</text>
+<rect x="250" y="740" width="270" height="160" fill="#F3F7FC" stroke="#26344A" stroke-width="3"/>
+<text x="326" y="721" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="700" fill="#176453">产生 D₀</text>
+<text x="335" y="829" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#176453">4选1 MUX</text>
+<line x1="180" y1="760" x2="250" y2="760" stroke="#26344A" stroke-width="3"/>
+<text x="80" y="767" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I0 = 1</text>
+<line x1="180" y1="798" x2="250" y2="798" stroke="#26344A" stroke-width="3"/>
+<text x="80" y="805" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I1 = 0</text>
+<line x1="180" y1="836" x2="250" y2="836" stroke="#26344A" stroke-width="3"/>
+<text x="80" y="843" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I2 = Q</text>
+<line x1="180" y1="874" x2="250" y2="874" stroke="#26344A" stroke-width="3"/>
+<text x="80" y="881" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I3 = 1</text>
+<line x1="385" y1="900" x2="385" y2="945" stroke="#2563EB" stroke-width="3"/>
+<text x="340" y="975" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#2563EB">S₁ S₀</text>
+<rect x="820" y="440" width="300" height="300" fill="#EEF7F2" stroke="#26344A" stroke-width="3"/>
+<text x="866" y="494" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="30" font-weight="700" fill="#176453">状态寄存器</text>
+<text x="856" y="534" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#176453">两个上升沿 DFF</text>
+<text x="840" y="581" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="400" fill="#26344A">D₁</text>
+<text x="840" y="673" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="400" fill="#26344A">D₀</text>
+<text x="1060" y="581" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="400" fill="#2563EB">S₁</text>
+<text x="1060" y="673" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="400" fill="#2563EB">S₀</text>
+<line x1="520" y1="360" x2="700" y2="360" stroke="#26344A" stroke-width="3"/>
+<line x1="700" y1="360" x2="700" y2="575" stroke="#26344A" stroke-width="3"/>
+<line x1="700" y1="575" x2="820" y2="575" stroke="#26344A" stroke-width="3"/>
+<line x1="520" y1="820" x2="720" y2="820" stroke="#26344A" stroke-width="3"/>
+<line x1="720" y1="820" x2="720" y2="670" stroke="#26344A" stroke-width="3"/>
+<line x1="720" y1="670" x2="820" y2="670" stroke="#26344A" stroke-width="3"/>
+<line x1="1120" y1="575" x2="1230" y2="575" stroke="#2563EB" stroke-width="3"/>
+<text x="1240" y="583" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="27" font-weight="700" fill="#2563EB">S₁</text>
+<line x1="1120" y1="670" x2="1230" y2="670" stroke="#2563EB" stroke-width="3"/>
+<text x="1240" y="678" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="27" font-weight="700" fill="#2563EB">S₀</text>
+<line x1="915" y1="740" x2="915" y2="825" stroke="#2563EB" stroke-width="3"/>
+<text x="872" y="864" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="700" fill="#2563EB">CP ↑</text>
+<line x1="1040" y1="740" x2="1040" y2="825" stroke="#2563EB" stroke-width="3"/>
+<text x="1000" y="862" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#2563EB">复位 → 00</text>
+<rect x="1510" y="280" width="270" height="160" fill="#F3F7FC" stroke="#26344A" stroke-width="3"/>
+<text x="1586" y="261" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="700" fill="#176453">输出 A</text>
+<text x="1595" y="369" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#176453">4选1 MUX</text>
+<line x1="1440" y1="300" x2="1510" y2="300" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="307" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I0 = 1</text>
+<line x1="1440" y1="338" x2="1510" y2="338" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="345" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I1 = 1</text>
+<line x1="1440" y1="376" x2="1510" y2="376" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="383" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I2 = 1</text>
+<line x1="1440" y1="414" x2="1510" y2="414" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="421" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I3 = 0</text>
+<line x1="1645" y1="440" x2="1645" y2="485" stroke="#2563EB" stroke-width="3"/>
+<text x="1600" y="515" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#2563EB">S₁ S₀</text>
+<rect x="1510" y="650" width="270" height="160" fill="#F3F7FC" stroke="#26344A" stroke-width="3"/>
+<text x="1586" y="631" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="700" fill="#176453">输出 B</text>
+<text x="1595" y="739" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#176453">4选1 MUX</text>
+<line x1="1440" y1="670" x2="1510" y2="670" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="677" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I0 = 0</text>
+<line x1="1440" y1="708" x2="1510" y2="708" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="715" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I1 = 1</text>
+<line x1="1440" y1="746" x2="1510" y2="746" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="753" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I2 = 0</text>
+<line x1="1440" y1="784" x2="1510" y2="784" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="791" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I3 = 0</text>
+<line x1="1645" y1="810" x2="1645" y2="855" stroke="#2563EB" stroke-width="3"/>
+<text x="1600" y="885" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#2563EB">S₁ S₀</text>
+<rect x="1510" y="1020" width="270" height="160" fill="#F3F7FC" stroke="#26344A" stroke-width="3"/>
+<text x="1586" y="1001" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="700" fill="#176453">输出 C</text>
+<text x="1595" y="1109" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#176453">4选1 MUX</text>
+<line x1="1440" y1="1040" x2="1510" y2="1040" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="1047" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I0 = 0</text>
+<line x1="1440" y1="1078" x2="1510" y2="1078" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="1085" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I1 = 0</text>
+<line x1="1440" y1="1116" x2="1510" y2="1116" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="1123" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I2 = 1</text>
+<line x1="1440" y1="1154" x2="1510" y2="1154" stroke="#26344A" stroke-width="3"/>
+<text x="1340" y="1161" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#26344A">I3 = 0</text>
+<line x1="1645" y1="1180" x2="1645" y2="1225" stroke="#2563EB" stroke-width="3"/>
+<text x="1600" y="1255" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="700" fill="#2563EB">S₁ S₀</text>
+<line x1="1780" y1="360" x2="1860" y2="360" stroke="#26344A" stroke-width="3"/>
+<text x="1877" y="371" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="35" font-weight="700" fill="#176453">A</text>
+<line x1="1780" y1="730" x2="1860" y2="730" stroke="#26344A" stroke-width="3"/>
+<text x="1877" y="741" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="35" font-weight="700" fill="#176453">B</text>
+<line x1="1780" y1="1100" x2="1860" y2="1100" stroke="#26344A" stroke-width="3"/>
+<text x="1877" y="1111" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="35" font-weight="700" fill="#176453">C</text>
+<rect x="65" y="1030" width="1220" height="240" fill="#F8FAFD" stroke="#26344A" stroke-width="3"/>
+<text x="95" y="1082" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="28" font-weight="700" fill="#25344B">各状态的行为</text>
+<text x="95" y="1125" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#26344A">00(a)：ABC=100，下一状态 01。</text>
+<text x="95" y="1165" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#26344A">01(b)：ABC=110，下一状态 10。</text>
+<text x="95" y="1205" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#26344A">10(c)：ABC=101；Q=0 回到 10，Q=1 转到 11。</text>
+<text x="95" y="1245" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#26344A">11(d)：ABC=000，保持结束状态；复位后重新开始。</text>
+<text x="70" y="1343" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="23" font-weight="400" fill="#64748B">蓝色同名信号相连；常量 0、1 接对应逻辑电平；未另加输出门电路。</text>
+</svg>

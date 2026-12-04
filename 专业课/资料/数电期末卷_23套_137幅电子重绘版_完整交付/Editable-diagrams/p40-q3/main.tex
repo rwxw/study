@@ -1,0 +1,48 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{circuitikz}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.72pt,font=\sffamily\large]
+  % 74168 body and mode/control pins.
+  \draw (4.35,3.90) rectangle (9.05,9.85); \node at (6.70,9.48) {CTR DIV10};
+  \node[anchor=west,font=\small] at (4.62,8.85) {M1[LOAD]};
+  \node[anchor=west,font=\small] at (4.62,8.30) {M2[COUNT]};
+  \node[anchor=west,font=\small] at (4.62,7.65) {M3[UP]};
+  \node[anchor=west,font=\small] at (4.62,7.00) {M4[DOWN]};
+  \node[anchor=west,font=\small] at (4.62,6.35) {G5}; \node[anchor=west,font=\small] at (4.62,5.80) {G6};
+  \node[anchor=west,font=\small] at (5.05,5.10) {2,3,5,6 +/C7}; \node[anchor=west,font=\small] at (5.05,4.58) {2,4,5,6 -};
+  \draw (4.27,8.85) circle(.08); \draw (3.80,8.85)--(4.19,8.85); \node[anchor=east] at (3.70,8.85) {$\overline{LD}$};
+  \draw (3.80,8.85)--(3.80,8.30)--(4.35,8.30); \fill (3.80,8.85) circle(1.7pt);
+  \draw (4.35,7.65)--(3.20,7.65); \node[anchor=south] at (3.55,7.82) {$U/\overline D$};
+  \draw (4.27,7.00) circle(.08); \draw (3.20,7.00)--(4.19,7.00); \draw (3.20,7.65)--(3.20,7.00);
+  \foreach \y in {6.35,5.80}{\draw (4.27,\y) circle(.08);\draw (3.55,\y)--(4.19,\y);}
+  \draw (3.55,6.35)--(3.55,5.80); \node[anchor=east] at (3.45,6.35) {$\overline{ENT}$}; \node[anchor=east] at (3.45,5.80) {$\overline{ENP}$};
+  \draw (.65,5.15)--(4.35,5.15); \node[anchor=east] at (.55,5.15) {CP}; \draw (4.35,4.90)--(4.62,5.15)--(4.35,5.40);
+  \draw (4.35,4.33)--(4.62,4.58)--(4.35,4.83);\draw (3.25,5.15) node[circ]{}--(3.25,4.58)--(4.35,4.58);\node[right,font=\scriptsize] at (4.65,5.15){2};\node[right,font=\scriptsize] at (4.65,4.58){2};
+
+  % X control and inverter.
+  \draw (.65,7.65)--(4.35,7.65); \node[anchor=east] at (.55,7.65) {$X$}; \fill (1.10,7.65) circle(1.8pt);
+  \draw (1.10,7.65)--(1.10,2.80); \fill (1.10,2.80) circle(1.8pt);\draw (1.10,2.80)--(1.10,-.35);
+  \draw (1.10,2.35) rectangle (2.00,3.25); \node at (1.55,2.80) {1}; \draw (2.08,2.80) circle(.08); \draw (2.16,2.80)--(3.05,2.80); \fill (3.05,2.80) circle(1.8pt);
+
+  % Data-input bank.
+  \draw (4.35,.95) rectangle (9.05,3.90);
+  \foreach \y/\d/\v in {3.35/D_0/{[1]},2.65/D_1/{[2]},1.95/D_2/{[4]},1.25/D_3/{[8]}}{\node[anchor=west,font=\small] at (4.65,\y) {$\d$};\node at (6.75,\y) {$\v$};}
+  \draw (3.55,6.10)--(3.55,3.35)--(4.35,3.35); \fill (3.55,3.35) circle(1.8pt);
+  \draw (3.55,3.35)--(3.55,1.25)--(4.35,1.25); \draw (3.55,1.25)--(3.55,.70) node[ground]{};
+  \draw (3.05,2.80)--(3.75,2.80)--(3.75,2.65)--(4.35,2.65);
+  \draw (3.05,2.80)--(3.05,1.95)--(4.35,1.95);
+
+  % TCbar and Q outputs.
+  \draw (9.05,7.25)--(10.00,7.25); \fill (9.55,7.25) circle(1.8pt); \node[anchor=south] at (9.55,7.42) {$\overline{TC}$};
+  \foreach \y/\q in {3.35/Q_0,2.65/Q_1,1.95/Q_2,1.25/Q_3}{\draw (9.05,\y)--(9.85,\y);\node[anchor=west] at (9.15,\y+.18) {$\q$};}
+
+  % Q1,Q2,X NAND then final AND.
+  \draw (11.00,1.25) rectangle (12.10,3.15); \node at (11.55,2.20) {\&}; \draw (12.18,2.20) circle(.08);
+  \draw (9.85,2.65)--(11.00,2.65); \draw (9.85,1.95)--(11.00,1.95); \draw (1.10,-.35)--(10.65,-.35)--(10.65,1.45)--(11.00,1.45);
+  \draw (12.26,2.20)--(12.80,2.20)--(12.80,5.95)--(13.45,5.95);
+  \draw (13.45,5.55) rectangle (14.55,7.25); \node at (14.00,6.40) {\&};
+  \draw (10.00,7.25)--(13.45,7.00); \draw (14.55,6.40)--(15.30,6.40); \fill (15.00,6.40) circle(1.8pt); \node[anchor=west] at (15.40,6.40) {$Y$};
+  \draw (15.00,6.40)--(15.00,10.35)--(3.10,10.35)--(3.10,8.85)--(3.80,8.85);
+\end{tikzpicture}
+\end{document}

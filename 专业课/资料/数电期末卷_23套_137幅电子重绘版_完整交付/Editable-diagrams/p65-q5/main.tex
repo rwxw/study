@@ -1,0 +1,31 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (0,0) rectangle (1.6,5.7);\node[align=center] at (.8,2.85){控\\制\\器};
+\draw (3.4,4.7) rectangle (6,5.7) node[midway]{寄存器$A$};
+\draw (3.4,0) rectangle (6,1) node[midway]{通路开关};
+\draw (7,4.7) rectangle (9,5.7) node[midway]{寄存器$C$};
+\draw (9,2.1) rectangle (11.8,3.3) node[midway]{寄存器$B$};
+\draw (7.3,1.4)--(8.4,1.8)--(8.4,4.2)--(7.3,4.6)--(7.3,3.25)--(7.5,3)--(7.3,2.75)--cycle;\node[align=center] at (7.9,3){全\\加\\器};
+\draw[->] (1.6,5.2)--node[above]{取数}(3.4,5.2);
+\draw[->] (1.6,4.2)--node[below]{清零}(4.45,4.2) to[crossing] (4.95,4.2)--(6.5,4.2)|-(7,5.2);
+\draw[->] (1.6,.6)--node[above]{加}(3.4,.6);
+\draw[->] (1.6,.2)--(2.7,.2)--(2.7,-.6)--(12.5,-.6)|-(11.8,2.7);\node[below] at (2.1,.1){存数};
+\draw[->,line width=1.5pt] (4.7,6.5) node[above]{数据输入}--(4.7,5.7);
+\draw[->,line width=1.5pt] (4.7,4.7)--(4.7,3.7)--(7.3,3.7);
+\draw[->,line width=1.5pt] (4.7,1)--(4.7,2.3)--(7.3,2.3);
+\draw[->,line width=1.5pt] (8.4,3)--(9,3);
+\draw[->,line width=1.5pt] (10.4,3.3)--(10.4,4.5) node[above]{数据输出};
+\draw[->,line width=1.5pt] (10.4,2.1)--(10.4,.5)--(6,.5);
+\draw[->] (7.9,4.4)--(7.9,4.7);
+\draw[->] (8,5.7)--(8,6.5) node[above]{溢出};
+\node at (6,-1.5){题5图 累加运算器基本框图};
+
+\end{tikzpicture}
+\end{document}
+

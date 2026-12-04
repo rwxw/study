@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450"><rect width="100%" height="100%" fill="white"/><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#334155"/></marker></defs>
+<text x="450.0" y="28" font-family="Microsoft YaHei,Arial,sans-serif" font-size="20" text-anchor="middle" fill="#172554">7-4-3 并联型：两个一阶积分反馈支路</text>
+<text x="40" y="220" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">e(t)</text>
+<path d="M65,215 L110,215" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="110,215 101.0,211.5 101.0,218.5" fill="#334155"/>
+<circle cx="110" cy="215" r="3" fill="#334155"/>
+<path d="M110,215 L110,120 L190,120" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="190,120 181.0,116.5 181.0,123.5" fill="#334155"/>
+<circle cx="207" cy="120" r="17" fill="#fff" stroke="#334155" stroke-width="1.7"/>
+<text x="207" y="125" font-family="Microsoft YaHei,Arial,sans-serif" font-size="18" text-anchor="middle" fill="#172554">Σ</text>
+<path d="M225,120 L300,120" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="300,120 291.0,116.5 291.0,123.5" fill="#334155"/>
+<rect x="300.0" y="100.0" width="70" height="40" rx="3" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+<text x="335" y="125" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">1/s</text>
+<path d="M370,120 L430,120" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="430,120 421.0,116.5 421.0,123.5" fill="#334155"/>
+<circle cx="430" cy="120" r="3" fill="#334155"/>
+<text x="430" y="105" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">v2</text>
+<path d="M430,120 L430,182 L207,182 L207,138" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="207,138 203.5,147.0 210.5,147.0" fill="#334155"/>
+<text x="325" y="174" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">−2</text>
+<path d="M430,120 L540,120" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="540,120 531.0,116.5 531.0,123.5" fill="#334155"/>
+<rect x="540.0" y="100.0" width="70" height="40" rx="3" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+<text x="575" y="125" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">-2</text>
+<path d="M610,120 L700,120 L700,215 L753,215" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="753,215 744.0,211.5 744.0,218.5" fill="#334155"/>
+<path d="M110,215 L110,300 L190,300" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="190,300 181.0,296.5 181.0,303.5" fill="#334155"/>
+<circle cx="207" cy="300" r="17" fill="#fff" stroke="#334155" stroke-width="1.7"/>
+<text x="207" y="305" font-family="Microsoft YaHei,Arial,sans-serif" font-size="18" text-anchor="middle" fill="#172554">Σ</text>
+<path d="M225,300 L300,300" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="300,300 291.0,296.5 291.0,303.5" fill="#334155"/>
+<rect x="300.0" y="280.0" width="70" height="40" rx="3" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+<text x="335" y="305" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">1/s</text>
+<path d="M370,300 L430,300" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="430,300 421.0,296.5 421.0,303.5" fill="#334155"/>
+<circle cx="430" cy="300" r="3" fill="#334155"/>
+<text x="430" y="285" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">v3</text>
+<path d="M430,300 L430,362 L207,362 L207,318" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="207,318 203.5,327.0 210.5,327.0" fill="#334155"/>
+<text x="325" y="354" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">−3</text>
+<path d="M430,300 L540,300" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="540,300 531.0,296.5 531.0,303.5" fill="#334155"/>
+<rect x="540.0" y="280.0" width="70" height="40" rx="3" fill="#eff6ff" stroke="#334155" stroke-width="1.6"/>
+<text x="575" y="305" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">3</text>
+<path d="M610,300 L700,300 L700,215 L753,215" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="753,215 744.0,211.5 744.0,218.5" fill="#334155"/>
+<circle cx="770" cy="215" r="17" fill="#fff" stroke="#334155" stroke-width="1.7"/>
+<text x="770" y="220" font-family="Microsoft YaHei,Arial,sans-serif" font-size="18" text-anchor="middle" fill="#172554">Σ</text>
+<path d="M788,215 L845,215" stroke="#334155" stroke-width="1.8" fill="none"/>
+<polygon points="845,215 836.0,211.5 836.0,218.5" fill="#334155"/>
+<text x="855" y="220" font-family="Microsoft YaHei,Arial,sans-serif" font-size="15" text-anchor="middle" fill="#172554">r(t)</text>
+<text x="450" y="422" font-family="Microsoft YaHei,Arial,sans-serif" font-size="16" text-anchor="middle" fill="#172554">v2′ = e − 2v2，v3′ = e − 3v3；r = −2v2 + 3v3。</text>
+</svg>

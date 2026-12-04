@@ -1,0 +1,46 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\usepackage[european resistors]{circuitikz}
+\begin{document}
+\begin{circuitikz}[line width=.65pt,font=\small]
+\draw (2.5,1) rectangle (4.6,4.3);
+\node at (3.55,3) {555};
+\foreach \xx/\pin in {3.2/4,3.9/8}{
+  \draw (\xx,4.3)--(\xx,5.25) node[circ]{};
+  \node[below] at (\xx,4.24) {\pin};}
+\draw (.7,5.25)--(5.1,5.25) node[circ]{} node[right]{$V_{CC}$};
+\draw (.7,5.25) to[R,l_={$R_1$}] (.7,3.65) node[circ]{} --(2.5,3.65);
+\node[anchor=west] at (2.57,3.65) {7};
+\draw (.7,3.65) to[R,l_={$R_2$}] (.7,1.8) node[circ]{} --(2.5,1.8);
+\draw (1.7,1.8) node[circ]{} --(1.7,2.65)--(2.5,2.65);
+\node[anchor=west] at (2.57,2.65) {2};
+\node[anchor=west] at (2.57,1.8) {6};
+\draw (.7,1.8) to[C] (.7,-.55)--(3.9,-.55) node[ground]{};
+\draw (3.2,1)--(3.2,-.55) node[circ]{};
+\node[above] at (3.2,1.07) {1};
+\node[above] at (3.9,1.07) {5};
+\draw (3.9,1) to[C,l={$C_2=0.1\,\mathrm{\mu F}$}] (3.9,-.55);
+\node[anchor=east] at (4.53,2.5) {3};
+\draw (4.6,2.5)--(5.5,2.5) node[midway,above]{$V_O$};
+\draw (5.5,1.95) rectangle (6.2,3.05);
+\node at (5.85,2.5) {1};
+\draw (6.3,2.5) circle (.1) (6.4,2.5)--(7.15,2.5) coordinate (clock) node[circ]{} --(8.1,2.5);
+\draw (8.2,2.5) circle (.1);
+\draw (8.3,1.15) rectangle (10,4.15);
+\draw (8.3,2.32)--(8.52,2.5)--(8.3,2.68);
+\node[anchor=west] at (8.58,2.5) {C1};
+\node[anchor=west] at (8.43,3.7) {1J};
+\node[anchor=west] at (8.43,1.6) {1K};
+\draw (10,3.7)--(10.7,3.7) coordinate (q) node[circ]{} node[above]{$Q$} --(12.25,3.7);
+\draw (10.1,1.6) circle (.1) (10.2,1.6)--(11.3,1.6) coordinate (qb) node[circ]{} --(12.25,1.6);
+% The two feedback nets cross, but do not join the other signal.
+\draw (qb)--(11.3,3.5) to[crossing] (11.3,3.9)--(11.3,4.85)--(7.65,4.85)--(7.65,3.7)--(8.3,3.7);
+\draw (q)--(10.7,1.8) to[crossing] (10.7,1.4)--(10.7,.6)--(7.85,.6)--(7.85,1.6)--(8.3,1.6);
+\draw (clock)--(7.15,0)--(11.85,0)--(11.85,3.2)--(12.25,3.2);
+\draw (11.85,1.1) node[circ]{} --(12.25,1.1);
+\foreach \yy/\lab in {3.45/1,1.35/2}{
+  \draw (12.25,\yy-.62) rectangle (13.1,\yy+.62);
+  \node at (12.675,\yy) {$\geq 1$};
+  \draw (13.2,\yy) circle (.1) (13.3,\yy)--(13.8,\yy) node[right]{$\mathrm{Clk}\lab$};}
+\end{circuitikz}
+\end{document}

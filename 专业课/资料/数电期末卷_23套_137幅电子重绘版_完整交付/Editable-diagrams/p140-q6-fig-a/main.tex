@@ -1,0 +1,22 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\node[align=left](p)at(4,8){\textbf{Try prediction,}\\\textbf{while checking it}};
+\node[align=left](r)at(0,4.5){\textbf{Return copy}\\\textbf{of data from}\\\textbf{cache}};
+\node[align=left](o)at(8,4.8){\textbf{Look in other way}};
+\node[align=left](m)at(8,0){\textbf{Read \underline{block} of data from}\\\textbf{next level of cache}};
+\draw[blue!65,->](3.6,7.4)--(1.1,5.5);\node[red!65!black]at(1.8,6.7){HIT};
+\draw[blue!65,->](4.5,7.4)--(7,5.5);\node[red!65!black]at(6.4,6.7){MISS};
+\draw[blue!65,->](8,4.1)to[out=-80,in=-110](.4,3.9);
+\node[align=left]at(2.7,.7){\textcolor{red!65!black}{SLOW HIT}\\(change entry in\\prediction table)};
+\draw[blue!65,->](8.5,3.9)--(8.5,1);\node[red!65!black,right]at(8.6,2.8){MISS};
+\node at(4,-1.2){Figure Q6.1-A: Way-prediction FSM};
+
+\end{tikzpicture}
+\end{document}

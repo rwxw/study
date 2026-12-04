@@ -1,0 +1,41 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\usepackage[european resistors]{circuitikz}
+\begin{document}
+\begin{circuitikz}[x=1cm,y=1cm,line width=.65pt,font=\small]
+\draw (0,0) rectangle (2.7,5.2);
+\node at (1.35,4.92) {BIN/OCT};
+\foreach \i in {0,1,2}{
+  \pgfmathsetmacro{\yy}{4.5-\i*.55}
+  \draw (-.6,\yy)--(0,\yy);
+  \node[anchor=west] at (.13,\yy) {$\i$};}
+\foreach \i in {0,...,7}{
+  \pgfmathsetmacro{\yy}{4.5-\i*.55}
+  \node[anchor=east] at (2.57,\yy) {$\i$};
+  \draw (2.8,\yy) circle (.1) (2.9,\yy)--(3.4,\yy);}
+\draw (0,2.12)--(.75,2.12)--(.75,0);
+\node at (.38,1.77) {$\&$};
+\node[anchor=west] at (.85,1.7) {EN};
+\draw (-.6,1.65)--(0,1.65);
+\foreach \yy in {.52,1.08}{\draw (-.1,\yy) circle (.1) (-.6,\yy)--(-.2,\yy);}
+\begin{scope}[xshift=6cm]
+\draw (0,0) rectangle (2.7,5.2);
+\node at (1.35,4.95) {MUX};
+\draw (-.1,4.65) circle (.1) (-.6,4.65)--(-.2,4.65);
+\node[anchor=west] at (.14,4.65) {EN};
+\foreach \i in {0,1,2}{
+  \pgfmathsetmacro{\yy}{4.23-\i*.38}
+  \draw (-.6,\yy)--(0,\yy);
+  \node[anchor=west] at (.14,\yy) {$\i$};}
+\node at (.67,3.85) {$\left.\vphantom{\begin{matrix}0\\1\\2\end{matrix}}\right\}G^{0}_{7}$};
+\foreach \i in {0,...,7}{
+  \pgfmathsetmacro{\yy}{3.08-\i*.38}
+  \draw (-.6,\yy)--(0,\yy);
+  \node[anchor=west] at (.14,\yy) {$\i$};}
+\node[anchor=east] at (2.56,1.93) {14};
+\draw (2.7,1.93)--(3.3,1.93);
+\node[anchor=east] at (2.56,1.17) {15};
+\draw (2.8,1.17) circle (.1) (2.9,1.17)--(3.3,1.17);
+\end{scope}
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,17 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\draw(0,0)rectangle(1.7,3);\node at(.85,2.4){1};\draw(.9,1.9)--(1.4,1.9)--(1.15,1.45)--cycle;
+\draw(-1,1.6)node[left]{A}--(0,1.6);\draw(-.1,.5)circle(.1);\draw(-1,.5)node[left]{C}--(-.2,.5);\node[right]at(0,.5){EN};
+\draw(1.8,1.6)circle(.1)(1.9,1.6)--(3,1.6)node[circ]{}node[above]{$Y_1$}--(3.8,1.6);\draw(3.8,1.6)--(4.5,2.1);\draw(4.7,1.6)--(5.5,1.6);\node[above]at(4.3,2.15){S};
+\draw(5.5,.7)rectangle(6.6,2.5);\node at(6.05,1.6){1};\draw(6.7,1.6)circle(.1)(6.8,1.6)--(7.6,1.6)node[right]{Y};
+\draw(3,1.6)--(3,.6);\draw(3,0)circle(.6);\node at(3,0){V};\draw(3,-.6)--(3,-1.2)node[ground]{};\node[right]at(3.6,.45){$+$};\node[right]at(3.6,-.45){$-$};\node[below right]at(4,-.7){电压表};
+
+\end{tikzpicture}
+\end{document}

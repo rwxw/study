@@ -1,0 +1,19 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\node[and port] (a) at (2,0){};
+\node[or port] (o) at (5,1.7){};
+\draw (-.5,2) node[left]{$W_1$}--(1,2) node[above]{$a$} -| (3.4,2) |- (o.in 1);
+\draw (-.5,0 |- a.in 1) node[left]{$W_2$}--(a.in 1) node[pos=.25,above]{$b$};
+\draw (-.5,0 |- a.in 2) node[left]{$W_3$}--(a.in 2) node[pos=.25,below]{$c$};
+\draw (a.out)--(3.3,0) node[above]{$d$}|-(o.in 2);
+\draw (o.out)--++(.5,0) node[right]{$f$};
+\node at (2.8,-1.1){题9图};
+\end{tikzpicture}
+\end{document}
+

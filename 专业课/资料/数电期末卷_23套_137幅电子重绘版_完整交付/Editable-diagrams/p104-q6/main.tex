@@ -1,0 +1,22 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\foreach\n/\x/\y in{a/0/4,b/4/4,c/0/0,d/4/0}{\node[circle,draw,minimum size=1cm](\n)at(\x,\y){};}
+\node at(a){00};\node at(b){01};\node at(c){10};\node at(d){11};
+\draw[->](a.15)--(b.165)node[midway,above]{$10/0$};\draw[->](b.195)--(a.345);
+\draw[->](a.255)--(c.105);\draw[->](c.75)--(a.285);\node[left]at(-.35,2){$11/0$};\node[right]at(.35,2){$0X/0$};
+\draw[->](b)--(d)node[midway,right]{$10/1$};\draw[->](c)--(d)node[midway,below]{$10/1$};\draw[->](d.140)--(a.320)node[midway,above,sloped]{$0X/0$};
+\draw[->](a.60)to[out=70,in=110,looseness=7](a.120);\node at(0,5.6){$0X/0$};
+\draw[->](b.60)to[out=70,in=110,looseness=7](b.120);\node at(4,5.6){$11/0$};
+\draw[->](c.240)to[out=250,in=290,looseness=7](c.300);\node at(0,-1.6){$11/0$};
+\draw[->](d.240)to[out=250,in=290,looseness=7](d.300);\node at(4,-1.6){$1X/1$};
+\node[circle,draw]at(-3,3){$Q_1Q_0$};\node at(-2.5,4){$X_1X_2/Y$};
+
+\end{tikzpicture}
+\end{document}

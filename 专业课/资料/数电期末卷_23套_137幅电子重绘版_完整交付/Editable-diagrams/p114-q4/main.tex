@@ -1,0 +1,17 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\draw(0,0)rectangle(2.8,7.1);\node[rotate=90]at(1.3,3.6){74HC151};
+\foreach\i in{0,...,7}{\node[right]at(0,.9+.73*\i){$D_\i$};}
+\node[below]at(1.4,7.1){E};\draw(1.4,7.2)circle(.1);
+\node[left]at(2.8,4.9){Y};\node[left]at(2.8,2.4){$\overline Y$};\draw(2.9,2.4)circle(.1);
+\foreach\x/\i in{.65/2,1.4/1,2.15/0}{\node[above]at(\x,0){$A_\i$};}
+
+\end{tikzpicture}
+\end{document}

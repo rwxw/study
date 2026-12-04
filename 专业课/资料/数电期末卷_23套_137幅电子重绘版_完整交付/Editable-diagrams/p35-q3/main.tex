@@ -1,0 +1,69 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.72pt,font=\sffamily\large]
+  % Flip-flop 1: D, positive-edge A clock, active-low set/reset.
+  \draw (1.5,4.0) rectangle (3.2,7.1);
+  \node[anchor=west] at (1.68,6.35) {1D};
+  \node at (2.35,6.82) {S}; \node at (2.35,4.30) {R};
+  \draw (1.5,5.45)--(1.78,5.70)--(1.5,5.95); \node[anchor=west] at (1.82,5.70) {C1};
+  \draw (2.35,7.18) circle(.08); \draw (2.35,7.26)--(2.35,7.72); \node[anchor=south] at (2.35,7.72) {1};
+  \draw (2.35,3.92) circle(.08);
+  \draw (.35,6.35)--(1.5,6.35); \node[anchor=east] at (.28,6.35) {1};
+  \draw (.35,5.70)--(1.5,5.70); \node[anchor=east] at (.28,5.70) {$A$};
+  \draw (3.2,6.35)--(4.05,6.35); \fill (3.65,6.35) circle(1.7pt); \node[anchor=west] at (3.82,6.05) {$Q_1$};
+  \draw (3.28,4.75) circle(.08); \draw (3.36,4.75)--(3.72,4.75);
+
+  % FF2, negative-edge JK; J and K tied to Q3 feedback.
+  \draw (6.15,4.0) rectangle (7.95,6.75);
+  \node[anchor=west] at (6.35,6.20) {1J}; \node[anchor=west] at (6.35,4.48) {1K};
+  \draw (6.07,5.35) circle(.08); \draw (5.68,5.35)--(5.99,5.35);
+  \draw (6.15,5.08)--(6.42,5.35)--(6.15,5.62); \node[anchor=west] at (6.48,5.35) {C1};
+  \draw (7.95,6.20)--(8.72,6.20); \fill (8.38,6.20) circle(1.7pt); \node[anchor=south] at (8.15,6.30) {$Q_2$};
+  \draw (8.03,4.55) circle(.08); \draw (8.11,4.55)--(8.47,4.55);
+  \draw (5.25,6.20)--(6.15,6.20); \draw (5.25,6.20)--(5.25,4.48)--(6.15,4.48);
+
+  % OR of Q1,Q2 feeding J3 and the output OR.
+  \draw (8.75,5.75) rectangle (9.65,6.65); \node at (9.20,6.20) {$\geq1$};
+  \draw (3.65,6.35)--(3.65,7.18)--(8.55,7.18)--(8.55,6.42)--(8.75,6.42);
+  \draw (8.38,6.20)--(8.75,5.98);
+  \draw (9.65,6.20)--(10.20,6.20); \fill (9.92,6.20) circle(1.7pt);
+
+  % FF3, negative-edge JK.
+  \draw (10.20,4.0) rectangle (12.05,6.75);
+  \node[anchor=west] at (10.40,6.20) {1J}; \node[anchor=west] at (10.40,4.48) {1K};
+  \draw (10.12,5.35) circle(.08); \draw (9.75,5.35)--(10.04,5.35);
+  \draw (10.20,5.08)--(10.47,5.35)--(10.20,5.62); \node[anchor=west] at (10.53,5.35) {C1};
+  \draw (9.10,4.48)--(10.20,4.48); \node[anchor=east] at (9.02,4.48) {1};
+  \draw (12.05,6.20)--(12.82,6.20); \fill (12.48,6.20) circle(1.7pt); \node[anchor=south] at (12.33,6.32) {$Q_3$};
+  \draw (12.13,4.55) circle(.08); \draw (12.21,4.55)--(12.57,4.55);
+
+  % Output OR: same upper-OR node and Q3.
+  \draw (13.18,5.75) rectangle (14.08,6.65); \node at (13.63,6.20) {$\geq1$};
+  \draw (9.92,6.20)--(9.92,7.25)--(12.95,7.25)--(12.95,6.42)--(13.18,6.42);
+  \draw (12.48,6.20)--(13.18,5.98);
+  \draw (14.08,6.20)--(14.78,6.20); \node[anchor=west] at (14.88,6.20) {$Y$};
+
+  % Left-facing NOR-like IEC block: Q2,Q3 inputs, bubbled output to FF1 Rbar.
+  \draw (4.05,3.15) rectangle (4.95,4.05); \node at (4.50,3.60) {$\geq1$};
+  \draw (3.97,3.60) circle(.08); \draw (2.35,3.92)--(2.35,3.60)--(3.89,3.60);
+  \draw (4.95,3.82)--(8.38,3.82)--(8.38,6.20);
+  \draw (4.95,3.38)--(12.48,3.38)--(12.48,6.20);
+  \draw (12.48,3.38)--(12.48,2.86)--(5.25,2.86)--(5.25,6.20);
+
+  % Common CP to FF2 and FF3 only.
+  \draw (.35,2.55)--(9.75,2.55)--(9.75,5.35);
+  \draw (5.68,2.55)--(5.68,5.35); \node[anchor=east] at (.25,2.55) {CP};
+
+  % Given input waveforms, no answer traces.
+  \begin{scope}[shift={(1.0,-.35)},line width=.65pt]
+    \node[anchor=east] at (0,1.25) {$A$};
+    \draw (0.15,1.25)--(.65,1.25)--(.65,1.80)--(1.25,1.80)--(1.25,1.25)--(3.35,1.25)--(3.35,1.80)--(3.85,1.80)--(3.85,1.25)--(7.40,1.25)--(7.40,1.80)--(11.25,1.80)--(11.25,1.25)--(11.75,1.25);
+    \node[anchor=east] at (0,.25) {CP};
+    \draw (0.15,.25) foreach \n in {0,...,9} { -- ({.55+1.08*\n},.25) -- ({.55+1.08*\n},.78) -- ({1.02+1.08*\n},.78) -- ({1.02+1.08*\n},.25) } -- (11.75,.25);
+    \foreach \n in {1,...,10} \node[font=\small] at ({.785+1.08*(\n-1)},.52) {\n};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

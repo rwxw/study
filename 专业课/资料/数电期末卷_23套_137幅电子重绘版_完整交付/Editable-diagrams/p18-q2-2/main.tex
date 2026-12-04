@@ -1,0 +1,22 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\begin{document}
+\begin{circuitikz}[line width=.65pt,font=\small]
+\draw (0,0) rectangle (3.2,6.8);
+\node at (1.6,6.47) {$\Sigma$};
+\foreach \yy in {6.05,5.5,4.95,4.4,3.45,2.9,2.35,1.8,.6}{\draw (-.65,\yy)--(0,\yy);}
+\node[anchor=west] at (.14,6.05) {0};
+\node[anchor=west] at (.14,4.4) {3};
+\node at (1.02,5.23) {$\left.\vphantom{\begin{matrix}0\\1\\2\\3\end{matrix}}\right\}P$};
+\node[anchor=west] at (.14,3.45) {0};
+\node[anchor=west] at (.14,1.8) {3};
+\node at (1.02,2.63) {$\left.\vphantom{\begin{matrix}0\\1\\2\\3\end{matrix}}\right\}Q$};
+\node[anchor=west] at (.14,.6) {CI};
+\foreach \yy in {6.05,5.5,4.95,4.4,.6}{\draw (3.2,\yy)--(3.85,\yy);}
+\node[anchor=east] at (3.06,6.05) {0};
+\node[anchor=east] at (3.06,4.4) {3};
+\node at (2.37,5.23) {$\Sigma\left\{\vphantom{\begin{matrix}0\\1\\2\\3\end{matrix}}\right.$};
+\node[anchor=east] at (3.06,.6) {CO};
+\end{circuitikz}
+\end{document}

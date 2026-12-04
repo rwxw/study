@@ -1,0 +1,21 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\foreach\y/\i/\a/\b in{4/1/A/B,2/2/C/D,0/3/E/F}{\node[nor port](g\i)at(2,\y){};\node at(1.85,\y){$\diamond$};\node[above]at(2,\y+.5){$G_\i$};\draw(0,\y+.28)node[left]{$\a$}--(g\i.in 1);\draw(0,\y-.28)node[left]{$\b$}--(g\i.in 2);\draw(g\i.out)--(3.5,\y);}
+\draw(3.5,0)--(3.5,4)node[circ]{}--(4.5,4)node[circ]{}--(6,4)node[circ]{};
+\draw(4.5,4)to[R,l=$R_L$](4.5,6.4)node[vcc]{$V_{CC}$};
+\draw(4,3.6)--(4,4.4)--(4.8,4.4)arc[start angle=90,end angle=-90,radius=.4]--cycle;\node[above]at(5.3,4.1){Y};
+\node[nor port](n)at(8,4){};\node[nand port](a)at(8,2){};\node[not port](i)at(8,0){};
+\node[above]at(8,4.55){$G_4$};\node[above]at(8,2.55){$G_5$};\node[above]at(8,.5){$G_6$};
+\draw(6,4)--(6,0)--(i.in);
+\draw(6,4)--(6,4.28)--(n.in 1);\draw(6,3.72)node[circ]{}--(n.in 2);\draw(6,2.28)node[circ]{}--(a.in 1);\draw(6,1.72)node[circ]{}--(a.in 2);
+\foreach\n in{n,a,i}{\draw(\n.out)--++(.4,0);}
+
+\end{tikzpicture}
+\end{document}

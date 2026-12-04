@@ -1,0 +1,41 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.75pt,font=\sffamily\large]
+  % Positive-edge D flip-flop with active-high reset feedback.
+  \draw (2.10,.60) rectangle (4.65,4.55);
+  \node[anchor=west] at (2.30,3.85) {D};
+  \node[anchor=south,font=\small] at (3.35,4.03) {Rst};
+  \node[anchor=east] at (4.40,3.85) {Q};
+  \draw (2.10,2.15)--(2.43,2.45)--(2.10,2.75);
+  \node[anchor=west] at (2.52,2.45) {C1};
+  \draw (4.74,1.35) circle(.09); \draw (4.83,1.35)--(5.25,1.35);
+
+  \draw (.65,3.85)--(2.10,3.85); \node[anchor=south] at (.65,4.8) {$V_{dd}$};
+  \draw (.65,3.85)--(.65,4.65); \draw (.35,4.65)--(.95,4.65);
+  \draw (.25,2.45)--(2.10,2.45); \node[anchor=east] at (.15,2.45) {$v_i$};
+
+  \draw (4.65,3.85)--(5.45,3.85);
+  \draw (5.45,3.55) rectangle (7.15,4.15); \node at (6.30,3.85) {$R$};
+  \draw (7.15,3.85)--(8.15,3.85); \fill (7.75,3.85) circle (1.8pt);
+  \node[anchor=west] at (8.28,3.85) {$v_o$};
+  \draw (7.75,3.85)--(7.75,2.30);
+  \draw (7.45,2.30)--(8.05,2.30); \draw (7.45,2.03)--(8.05,2.03);
+  \node[anchor=west] at (8.15,2.17) {$C$};
+  \draw (7.75,2.03)--(7.75,1.65) node[ground] {};
+  \draw (7.75,3.85)--(7.75,5.15)--(3.35,5.15)--(3.35,4.55);
+
+  % Given vi pulse and blank Q / vo axes.
+  \begin{scope}[shift={(10.5,.30)}]
+    \draw[-{Latex[length=2.5mm]}] (.20,5.20)--(7.10,5.20); \node[anchor=west] at (7.20,5.20) {$t$};
+    \draw[-{Latex[length=2.5mm]}] (.85,4.90)--(.85,6.65); \node[anchor=east] at (.70,6.48) {$v_i$};
+    \draw (.85,5.20)--(2.25,5.20)--(2.25,6.15)--(3.75,6.15)--(3.75,5.20)--(6.80,5.20);
+    \foreach \yy/\lab in {3.35/Q,1.35/{v_o}} {
+      \draw[-{Latex[length=2.5mm]}] (.20,\yy)--(7.10,\yy); \node[anchor=west] at (7.20,\yy) {$t$};
+      \draw[-{Latex[length=2.5mm]}] (.85,\yy-.35)--(.85,\yy+1.20); \node[anchor=east] at (.70,\yy+1.02) {$\lab$};
+    }
+  \end{scope}
+\end{tikzpicture}
+\end{document}

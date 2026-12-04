@@ -1,0 +1,17 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\foreach\y/\i in{4/0,1.7/1}{\node[nand port](a\i)at(1.5,\y){};\node at(1.35,\y){$\diamond$};\draw(0,\y+.15)--(a\i.in 1);\draw(0,\y-.15)--(a\i.in 2);\draw(a\i.out)--(4,\y);}
+\draw(4,1.7)--(4,4)node[circ]{}--(5.5,4)node[circ]{};\draw(4,4)to[R,l_=$R_p$](4,6.5)node[circ]{};\draw(3.3,6.5)--(5,6.5)node[above]{$V_{DD}$};
+\foreach\y/\i in{5.5/0,3.6/1,1.7/2,-.2/3}{\node[nand port](b\i)at(7.5,\y){};\draw(5.5,\y+.15)node[circ]{}--(b\i.in 1);\draw(5.5,\y-.15)node[circ]{}--(b\i.in 2);\draw(b\i.out)--++(.5,0);}
+\draw(5.5,-.35)--(5.5,5.65);
+\draw(a0.out)--(4,4)--(5.5,4);\draw(4,1.7)--(4,4);
+
+\end{tikzpicture}
+\end{document}

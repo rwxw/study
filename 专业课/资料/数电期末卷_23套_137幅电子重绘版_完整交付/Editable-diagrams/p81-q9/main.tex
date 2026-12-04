@@ -1,0 +1,22 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\foreach \y/\s/\c/\o in {10/a/1000/OUT1,8/b/0100/OUT2,6/c/0010/OUT3,0/d/0001/OUT4}{\draw (-1.1,\y) rectangle (1.1,\y+1);\node at (0,\y+.5){$\o$};\node[above left] at (-1.1,\y+1){$\s$};\node[above right] at (.25,\y+1){$\c$};}
+\node[diamond,draw,aspect=2,minimum width=2.2cm,minimum height=1cm] (x) at (0,4){$X$};
+\node[diamond,draw,aspect=2,minimum width=2.2cm,minimum height=1cm] (y) at (0,-1.7){$Y$};
+\draw[->] (0,11.8)--(0,11); \draw[->] (0,10)--(0,9); \draw[->] (0,8)--(0,7); \draw[->] (0,6)--(x.north);
+\draw[rounded corners=.45cm] (-1.05,2) rectangle (1.05,2.85); \node at (0,2.425){$OUT0$};
+\draw[->] (x.south)--node[right]{1}(0,2.85);
+\draw[->] (0,2)--(0,1); \draw[->] (0,0)--(y.north);
+\draw[->] (x.west)--node[above]{0}(-3.1,4); \draw[->] (y.west)--node[above]{0}(-3.1,-1.7);
+\draw[->] (-3.1,-1.7)--(-3.1,9.5)--(0,9.5);
+\draw[->] (y.east)--node[above]{1}(3.1,-1.7)--(3.1,7.5)--(0,7.5);
+
+\end{tikzpicture}
+\end{document}
+

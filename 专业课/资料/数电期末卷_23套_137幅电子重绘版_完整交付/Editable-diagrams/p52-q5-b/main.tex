@@ -1,0 +1,20 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\foreach \n/\x/\y in {0/2/6,1/2/4,2/2/2,3/2/0,5/0/4}{\node[circle,draw,minimum size=1cm] (s\n) at (\x,\y){$S_\n$};}
+\draw[->] (s0) to[out=145,in=100,looseness=5] node[left]{$\overline a$}(s0);
+\draw[->] (s0)--node[right]{$a$}(s1);
+\draw[->] (s1)--node[above]{$b\overline c$}(s5);
+\draw[->] (s1)--node[right]{$\overline b\,\overline c$}(s2);
+\draw (s1.east)--node[above]{$c$}(3.25,4);
+\draw[->] (s2)--(s3); \draw[->] (3.25,0)--(s3);
+\draw[->] (s3) to[out=135,in=225,looseness=1.4](s1);
+
+\end{tikzpicture}
+\end{document}
+

@@ -1,0 +1,66 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{tikz}
+\begin{document}
+\begin{tikzpicture}[x=.90cm,y=.90cm,line width=.70pt,font=\sffamily\small]
+  \draw (-.55,-.60) rectangle (16.20,7.05);
+  \draw (7.40,-.60)--(7.40,7.05);
+
+  % 74161 IEC-style counter symbol.
+  \node[anchor=west,font=\bfseries\Large] at (-.35,6.72) {74161};
+  \begin{scope}[shift={(1.05,.10)}]
+    \draw (1.45,2.60) rectangle (4.65,6.15);
+    \node[font=\bfseries\small] at (3.05,5.88) {CTRDIV16};
+    \draw (.30,5.52)--(1.37,5.52); \draw (1.44,5.52) circle(.07);
+    \node[anchor=east] at (.22,5.52) {$\overline{CR}$};
+    \node[anchor=west,font=\scriptsize] at (1.64,5.52) {CT=0};
+    \draw (.30,4.95)--(1.37,4.95); \draw (1.44,4.95) circle(.07);
+    \node[anchor=east] at (.22,4.95) {$\overline{LD}$};
+    \fill (.86,4.95) circle (1.8pt); \draw (.86,4.95)--(.86,4.57)--(1.45,4.57);
+    \node[anchor=west,font=\scriptsize] at (1.64,4.95) {M1};
+    \node[anchor=west,font=\scriptsize] at (1.64,4.57) {M2};
+    \draw (.30,4.03)--(1.45,4.03); \node[anchor=east] at (.22,4.03) {P};
+    \node[anchor=west,font=\scriptsize] at (1.64,4.03) {G3};
+    \draw (.30,3.52)--(1.45,3.52); \node[anchor=east] at (.22,3.52) {T};
+    \node[anchor=west,font=\scriptsize] at (1.64,3.52) {G4};
+    \draw (.30,2.92)--(1.25,2.92); \draw (1.25,2.76)--(1.44,2.92)--(1.25,3.08)--cycle;
+    \node[anchor=east] at (.22,2.92) {CP};
+    \node[anchor=west,font=\tiny] at (1.64,2.92) {C5/2,3,4+};
+    \draw (4.65,4.42)--(5.55,4.42);
+    \node[anchor=east,font=\scriptsize] at (4.50,4.42) {3CT=15};
+    \node[anchor=west] at (5.65,4.42) {$Q_C$};
+
+    \draw (1.55,.30) rectangle (4.62,2.32);
+    \foreach \yy in {.80,1.30,1.80}{\draw (1.55,\yy)--(4.62,\yy);}
+    \draw (2.05,2.32)--(2.05,2.60); \draw (4.10,2.32)--(4.10,2.60);
+    \foreach \yy/\in/\out/\w in {.55/D/Q_D/8,1.05/C/Q_C/4,1.55/B/Q_B/2,2.05/A/Q_A/1} {
+      \draw (.50,\yy)--(1.55,\yy); \node[anchor=east] at (.42,\yy) {\in};
+      \draw (4.62,\yy)--(5.55,\yy); \node[anchor=west] at (5.65,\yy) {$\out$};
+      \node[font=\scriptsize] at (3.45,\yy) {[\w]};
+    }
+    \node[font=\scriptsize] at (2.10,2.05) {1,5D};
+  \end{scope}
+
+  % 74151 IEC-style multiplexer symbol. All stubs remain open.
+  \node[anchor=west,font=\bfseries\Large] at (7.65,6.72) {74151};
+  \begin{scope}[shift={(9.20,.20)}]
+    \draw (0,0) rectangle (3.95,5.95);
+    \node[font=\bfseries\Large] at (1.98,5.54) {MUX};
+    \draw (-.65,5.05)--(-.08,5.05); \draw (-.01,5.05) circle(.07);
+    \node[anchor=west,font=\bfseries] at (.30,5.05) {EN};
+    \foreach \yy/\lab in {4.52/0,4.05/1,3.58/2}{
+      \draw (-.65,\yy)--(0,\yy); \node[anchor=west] at (.30,\yy) {\lab};
+    }
+    \node[font=\bfseries] at (1.30,4.05) {$G$};
+    \node[font=\scriptsize] at (1.78,4.32) {0};
+    \node[font=\scriptsize] at (1.78,3.82) {7};
+    \foreach \i in {0,...,7}{
+      \pgfmathsetmacro{\yy}{3.02-.36*\i}
+      \draw (-.65,\yy)--(0,\yy);
+      \node[anchor=west] at (.30,\yy) {\i};
+    }
+    \draw (3.95,2.65)--(4.70,2.65);
+    \draw (4.02,1.85) circle(.07); \draw (4.09,1.85)--(4.70,1.85);
+  \end{scope}
+\end{tikzpicture}
+\end{document}

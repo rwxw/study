@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="780" viewBox="0 0 1080 780">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#20344a"/></marker></defs>
+<rect width="1080" height="780" fill="white"/>
+<g font-family="Microsoft YaHei,SimHei,Arial,sans-serif" font-size="18" fill="#20344a">
+<text x="24" y="32" font-size="23" text-anchor="start" fill="#20344a" font-weight="700">第五题：频谱示意（纵轴统一除以 2000/π）</text>
+<text x="32" y="90" font-size="21" text-anchor="start" fill="#20344a" font-weight="700">X₂</text>
+<polyline points="75,190 1030,190" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="540,198 540,88" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="527" y="96" font-size="16" text-anchor="middle" fill="#20344a">1</text>
+<polyline points="535,98 545,98" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<polyline points="90.0,190 90.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="90.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">-6</text>
+<polyline points="240.0,190 240.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="240.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">-4</text>
+<polyline points="315.0,190 315.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="315.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">-3</text>
+<polyline points="390.0,190 390.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="390.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">-2</text>
+<polyline points="465.0,190 465.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="465.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">-1</text>
+<polyline points="540.0,190 540.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="540.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">0</text>
+<polyline points="615.0,190 615.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="615.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">1</text>
+<polyline points="690.0,190 690.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="690.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">2</text>
+<polyline points="765.0,190 765.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="765.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">3</text>
+<polyline points="840.0,190 840.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="840.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">4</text>
+<polyline points="990.0,190 990.0,195" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="990.0" y="216" font-size="16" text-anchor="middle" fill="#20344a">6</text>
+<polyline points="315.0,190 315.0,98 390.0,190 465.0,98 465.0,190" fill="none" stroke="#17678d" stroke-width="3"/>
+<polyline points="615.0,190 615.0,98 690.0,190 765.0,98 765.0,190" fill="none" stroke="#17678d" stroke-width="3"/>
+<text x="1045" y="216" font-size="16" text-anchor="middle" fill="#20344a">ω/10³</text>
+<text x="32" y="320" font-size="21" text-anchor="start" fill="#20344a" font-weight="700">X₃</text>
+<polyline points="75,420 1030,420" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="540,428 540,318" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="527" y="326" font-size="16" text-anchor="middle" fill="#20344a">1</text>
+<polyline points="535,328 545,328" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<polyline points="90.0,420 90.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="90.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">-6</text>
+<polyline points="165.0,420 165.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="165.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">-5</text>
+<polyline points="240.0,420 240.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="240.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">-4</text>
+<polyline points="315.0,420 315.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="315.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">-3</text>
+<polyline points="390.0,420 390.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="390.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">-2</text>
+<polyline points="465.0,420 465.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="465.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">-1</text>
+<polyline points="540.0,420 540.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="540.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">0</text>
+<polyline points="615.0,420 615.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="615.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">1</text>
+<polyline points="690.0,420 690.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="690.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">2</text>
+<polyline points="765.0,420 765.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="765.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">3</text>
+<polyline points="840.0,420 840.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="840.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">4</text>
+<polyline points="915.0,420 915.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="915.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">5</text>
+<polyline points="990.0,420 990.0,425" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="990.0" y="446" font-size="16" text-anchor="middle" fill="#20344a">6</text>
+<polyline points="165.0,420 165.0,374.0 240.0,420 315.0,374.0 315.0,420" fill="none" stroke="#17678d" stroke-width="3"/>
+<polyline points="465.0,420 465.0,328 540.0,420 615.0,328 615.0,420" fill="none" stroke="#17678d" stroke-width="3"/>
+<polyline points="765.0,420 765.0,374.0 840.0,420 915.0,374.0 915.0,420" fill="none" stroke="#17678d" stroke-width="3"/>
+<text x="1045" y="446" font-size="16" text-anchor="middle" fill="#20344a">ω/10³</text>
+<text x="32" y="550" font-size="21" text-anchor="start" fill="#20344a" font-weight="700">Y</text>
+<polyline points="75,650 1030,650" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="540,658 540,548" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="527" y="556" font-size="16" text-anchor="middle" fill="#20344a">1</text>
+<polyline points="535,558 545,558" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<polyline points="90.0,650 90.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="90.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">-6</text>
+<polyline points="240.0,650 240.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="240.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">-4</text>
+<polyline points="390.0,650 390.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="390.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">-2</text>
+<polyline points="465.0,650 465.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="465.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">-1</text>
+<polyline points="540.0,650 540.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="540.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">0</text>
+<polyline points="615.0,650 615.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="615.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">1</text>
+<polyline points="690.0,650 690.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="690.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">2</text>
+<polyline points="840.0,650 840.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="840.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">4</text>
+<polyline points="990.0,650 990.0,655" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="990.0" y="676" font-size="16" text-anchor="middle" fill="#20344a">6</text>
+<polyline points="465.0,650 465.0,558 540.0,650 615.0,558 615.0,650" fill="none" stroke="#17678d" stroke-width="3"/>
+<text x="1045" y="676" font-size="16" text-anchor="middle" fill="#20344a">ω/10³</text>
+<text x="24" y="754" font-size="17" text-anchor="start" fill="#20344a">只画普通函数部分；竖直线表示频带边缘跳变，不表示冲激。</text>
+</g></svg>

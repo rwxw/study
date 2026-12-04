@@ -1,0 +1,24 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (1,4.3) rectangle (4,7.4); \node at (2.5,6.9){4-1MUX};
+\foreach \i in {0,...,3}{\pgfmathsetmacro{\y}{6.5-.5*\i}\draw (.4,\y)--(1,\y) node[right]{$D_\i$};}
+\draw (4,5.8) node[left]{$Y$}--(4.6,5.8);
+\node[above] at (1.6,4.3){$S$};\draw (1.6,4.24) circle(.06); \draw (1.6,4.18)--(1.6,3.85);
+\foreach \x/\l in {2.5/A_0,3.3/A_1}{\draw (\x,4.3) node[above]{$\l$}--(\x,3.8);}
+\draw (0,0) rectangle (5,2.6); \node at (2.6,1.45){74LS161};
+\foreach \i in {0,...,3}{\pgfmathsetmacro{\x}{1.25+.8*\i}\draw (\x,2.6) node[below]{$Q_\i$}--(\x,3.05); \draw (\x,0) node[above]{$D_\i$}--(\x,-.45);}
+\foreach \y/\l in {2.05/EP,1.55/ET,.65/CLK}{\draw (-.7,\y)--(0,\y);\node[right] at (.2,\y){$\l$};}
+\node[left] at (-.7,.65){$CLK$};\draw (0,.5)--(.2,.65)--(0,.8);
+\draw (5,2.1) node[left]{$C$}--(5.6,2.1);
+\foreach \y/\l in {1.35/LD,.55/R_D}{\node[left] at (5,\y){$\l$};\draw (5.06,\y) circle(.06); \draw (5.12,\y)--(5.65,\y);}
+\node at (2.5,-1.1){题4图};
+
+\end{tikzpicture}
+\end{document}
+

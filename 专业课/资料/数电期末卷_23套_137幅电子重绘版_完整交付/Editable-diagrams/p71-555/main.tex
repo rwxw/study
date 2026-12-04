@@ -1,0 +1,86 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[european resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.5cm}
+
+
+\draw[dashed] (0,1) rectangle (10.2,7.3);
+\coordinate (vb1) at (1.1,5.9);
+\coordinate (vb2) at (1.1,3.6);
+\coordinate (gnd) at (1.1,1.4);
+\foreach \yy in {6.875,4.75,2.5}{\node[left] at (.88,\yy) {$5\,\mathrm{k}\Omega$};}
+\draw (1.1,7.85) node[above]{$V_{CC}$} to[R] (vb1) node[circ]{} to[R] (vb2) node[circ]{} to[R] (gnd) node[circ]{} --(1.1,.7);
+\node[anchor=east] at (1,7.1) {8};
+\node[anchor=east] at (1,1.4) {1};
+\draw (-.7,5.9) node[left]{$V_{CO}$} --(vb1);
+\node[anchor=west] at (.08,5.66) {5};
+\node[above left] at (vb1) {$V_{R1}$};
+\node[below left] at (vb2) {$V_{R2}$};
+% Divider crossings with pins 6, 2 and 7 use visible jumps, not junctions.
+\draw (-.7,5.35) node[left]{$v_{I1}$ (TH)} --(.97,5.35) arc[start angle=180,end angle=0,radius=.13]--(2.05,5.35)--(2.05,5.1)--(2.4,5.1);
+\node[below] at (.4,5.35) {6};
+\draw (-.7,4.2) node[left]{$v_{I2}$ (TR)} --(.97,4.2) arc[start angle=180,end angle=0,radius=.13]--(2.4,4.2);
+\node[above] at (.4,4.2) {2};
+\draw (-.7,2) node[left]{$v'_O$ (DISC)} --(.97,2) arc[start angle=180,end angle=0,radius=.13]--(2.6,2);
+\node[above] at (.4,2) {7};
+\draw (2.4,4.8)--(2.4,6.05)--(3.85,5.425)--cycle;
+\node at (2.95,5.425) {$C_1$};
+\node[anchor=west] at (2.38,5.75) {$+$};
+\node[anchor=west] at (2.38,5.1) {$-$};
+\draw (vb1)--(1.8,5.9)--(1.8,5.75)--(2.4,5.75);
+\draw (2.4,3.25)--(2.4,4.5)--(3.85,3.875)--cycle;
+\node at (2.95,3.875) {$C_2$};
+\node[anchor=west] at (2.38,4.2) {$+$};
+\node[anchor=west] at (2.38,3.55) {$-$};
+\draw (vb2)--(1.8,3.6)--(1.8,3.55)--(2.4,3.55);
+% Upper NAND has THREE inputs: reset, C1 output, lower-latch feedback.
+\draw (4.65,4.88) rectangle (5.35,6.18);
+\node at (5,5.53) {$\&$};
+\node[above] at (5,6.18) {$G_1$};
+\draw (3.85,5.425)--(4.65,5.425) node[midway,above]{$v_{C1}$};
+\draw (5.45,5.53) circle (.1);
+\coordinate (qb) at (5.95,5.53);
+\draw (5.55,5.53)--(qb) node[circ]{} node[above]{$\overline Q$};
+\draw (4.65,3.08) rectangle (5.35,4.38);
+\node at (5,3.73) {$\&$};
+\node[below] at (5,3.08) {$G_2$};
+\draw (3.85,3.875)--(4.65,3.875) node[midway,above]{$v_{C2}$};
+\draw (5.45,3.73) circle (.1);
+\coordinate (q) at (5.95,3.73);
+\draw (5.55,3.73)--(q) node[circ]{} node[below]{$Q$};
+% Latch cross-coupling crosses without a junction.
+\draw (qb)--(5.95,5.05)--(4.3,4.55)--(4.3,4.15)--(4.65,4.15);
+\draw (q)--(6.1,3.73)--(6.1,4.7)--(4.95,4.7) arc[start angle=0,end angle=180,radius=.15]--(4.3,4.7)--(4.3,5.14)--(4.65,5.14);
+\coordinate (reset) at (4.2,6.7);
+\draw (4.2,7.85) node[above]{$\overline{R_D}$} --(reset) node[circ]{} --(4.2,5.93)--(4.65,5.93);
+\node[anchor=east] at (4.1,7.1) {4};
+\draw (6.8,3.75) rectangle (7.55,4.9);
+\node at (7.175,4.325) {$\&$};
+\node[below] at (7.175,3.75) {$G_3$};
+\draw (reset)--(6.35,6.7)--(6.35,4.62)--(6.8,4.62);
+\draw (q)--(6.55,3.73)--(6.55,4.03)--(6.8,4.03);
+\draw (7.65,4.325) circle (.1);
+\coordinate (drive) at (8,4.325);
+\draw (7.75,4.325)--(drive) node[circ]{} --(8.45,4.325);
+\draw (8.45,3.75) rectangle (9.15,4.9);
+\node at (8.8,4.325) {1};
+\node[below] at (8.8,3.75) {$G_4$};
+\draw (9.25,4.325) circle (.1) (9.35,4.325)--(10.75,4.325) node[right]{$v_O$};
+\node[below] at (9.7,4.325) {3};
+% TD is mirrored: collector at left pin7, emitter at pin1, base at right.
+\draw (3.15,1.45)--(3.15,2.55);
+\draw (2.6,2)--(3.15,2.35);
+\draw (3.15,1.65)--(2.6,1.4)--(gnd);
+\draw[->] (2.97,1.57)--(2.68,1.435);
+\node[above] at (3.45,2.55) {$T_D$};
+\draw (3.15,2) to[R] (5.5,2)--(8,2)--(drive);
+
+\draw (1.1,.7) node[ground]{};
+\node at (5,-.2){555 时基电路功能框图};
+\end{tikzpicture}
+\end{document}
+

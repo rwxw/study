@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1950" height="1180" viewBox="0 0 1950 1180"><rect width="100%" height="100%" fill="white"/>
+<text x="65" y="82" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="42" font-weight="700" fill="#15243A">四状态控制器：微程序控制器方案</text>
+<text x="70" y="138" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="400" fill="#5C6C82">微指令共 7 位：ABC（3 位） | Q=0 后继地址 N⁽⁰⁾（2 位） | Q=1 后继地址 N⁽¹⁾（2 位）</text>
+<rect x="170" y="340" width="300" height="230" fill="#EEF7F2" stroke="#26344A" stroke-width="3"/>
+<text x="198" y="400" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="30" font-weight="700" fill="#176453">微地址寄存器</text>
+<text x="228" y="448" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="27" font-weight="400" fill="#176453">μAR（2 位）</text>
+<text x="185" y="496" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="22" font-weight="400" fill="#26344A">下一地址</text>
+<text x="360" y="496" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="22" font-weight="400" fill="#26344A">当前地址</text>
+<line x1="470" y1="450" x2="670" y2="450" stroke="#26344A" stroke-width="3"/>
+<text x="530" y="432" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="23" font-weight="400" fill="#2563EB">2位</text>
+<rect x="670" y="300" width="460" height="330" fill="#F3F7FC" stroke="#26344A" stroke-width="3"/>
+<text x="742" y="358" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="31" font-weight="700" fill="#176453">控制存储器 ROM</text>
+<text x="787" y="410" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="28" font-weight="400" fill="#176453">4 字 × 7 位</text>
+<text x="690" y="487" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="22" font-weight="400" fill="#26344A">地址输入</text>
+<text x="1050" y="380" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#26344A">ABC</text>
+<text x="1045" y="500" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#26344A">N⁽⁰⁾</text>
+<text x="1045" y="575" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="400" fill="#26344A">N⁽¹⁾</text>
+<line x1="1130" y1="375" x2="1450" y2="375" stroke="#26344A" stroke-width="3"/>
+<text x="1240" y="356" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="23" font-weight="400" fill="#2563EB">3位</text>
+<text x="1470" y="384" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#176453">A、B、C</text>
+<line x1="1130" y1="495" x2="1360" y2="495" stroke="#26344A" stroke-width="3"/>
+<line x1="1360" y1="495" x2="1360" y2="605" stroke="#26344A" stroke-width="3"/>
+<line x1="1360" y1="605" x2="1510" y2="605" stroke="#26344A" stroke-width="3"/>
+<line x1="1130" y1="570" x2="1280" y2="570" stroke="#26344A" stroke-width="3"/>
+<line x1="1280" y1="570" x2="1280" y2="695" stroke="#26344A" stroke-width="3"/>
+<line x1="1280" y1="695" x2="1510" y2="695" stroke="#26344A" stroke-width="3"/>
+<rect x="1510" y="560" width="230" height="180" fill="#EFF5FF" stroke="#26344A" stroke-width="3"/>
+<text x="1525" y="613" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="27" font-weight="400" fill="#2563EB">0</text>
+<text x="1525" y="703" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="27" font-weight="400" fill="#2563EB">1</text>
+<text x="1562" y="658" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="700" fill="#2563EB">2选1 MUX</text>
+<text x="1520" y="537" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="23" font-weight="400" fill="#5C6C82">2位总线选择</text>
+<line x1="1625" y1="740" x2="1625" y2="810" stroke="#2563EB" stroke-width="3"/>
+<text x="1555" y="848" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="25" font-weight="700" fill="#2563EB">外部输入 Q</text>
+<line x1="1740" y1="650" x2="1830" y2="650" stroke="#26344A" stroke-width="3"/>
+<line x1="1830" y1="650" x2="1830" y2="945" stroke="#26344A" stroke-width="3"/>
+<line x1="1830" y1="945" x2="90" y2="945" stroke="#26344A" stroke-width="3"/>
+<line x1="90" y1="945" x2="90" y2="500" stroke="#26344A" stroke-width="3"/>
+<line x1="90" y1="500" x2="170" y2="500" stroke="#26344A" stroke-width="3"/>
+<text x="820" y="930" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#2563EB">所选后继地址（2位）</text>
+<line x1="270" y1="570" x2="270" y2="640" stroke="#2563EB" stroke-width="3"/>
+<text x="226" y="677" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="700" fill="#2563EB">CP ↑</text>
+<line x1="395" y1="570" x2="395" y2="640" stroke="#2563EB" stroke-width="3"/>
+<text x="350" y="675" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="24" font-weight="400" fill="#2563EB">复位 → 00</text>
+<rect x="65" y="1000" width="1800" height="112" fill="#F8FAFD" stroke="#26344A" stroke-width="3"/>
+<text x="90" y="1042" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="400" fill="#26344A">Q=0：选微指令中的 N⁽⁰⁾；Q=1：选 N⁽¹⁾。下一个时钟上升沿将所选地址装入 μAR。</text>
+<text x="90" y="1088" font-family="Microsoft YaHei,Segoe UI,sans-serif" font-size="26" font-weight="400" fill="#176453">a、b、d 的两种后继地址相同；只有 c 的两种地址不同，因此只在 c 按 Q 分支。</text>
+</svg>

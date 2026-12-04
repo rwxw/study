@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#20344a"/></marker></defs>
+<rect width="1000" height="650" fill="white"/>
+<g font-family="Microsoft YaHei,SimHei,Arial,sans-serif" font-size="18" fill="#20344a">
+<text x="24" y="32" font-size="23" text-anchor="start" fill="#20344a" font-weight="700">第六题：8 选 1 数据选择器</text>
+<rect x="470" y="85" width="240" height="420" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="590.0" y="301.0" font-size="20" text-anchor="middle" fill="#20344a"></text>
+<text x="590" y="120" font-size="23" text-anchor="middle" fill="#20344a" font-weight="700">8 → 1 MUX</text>
+<polyline points="355,155 470,155" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="450" y="146" font-size="16" text-anchor="middle" fill="#20344a">I0</text>
+<text x="335" y="161" font-size="20" text-anchor="end" fill="#20344a">0</text>
+<polyline points="355,200 470,200" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="450" y="191" font-size="16" text-anchor="middle" fill="#20344a">I1</text>
+<text x="335" y="206" font-size="20" text-anchor="end" fill="#20344a">E</text>
+<polyline points="355,245 470,245" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="450" y="236" font-size="16" text-anchor="middle" fill="#20344a">I2</text>
+<text x="335" y="251" font-size="20" text-anchor="end" fill="#20344a">D</text>
+<polyline points="355,290 470,290" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="450" y="281" font-size="16" text-anchor="middle" fill="#20344a">I3</text>
+<text x="335" y="296" font-size="20" text-anchor="end" fill="#20344a">D</text>
+<polyline points="355,335 470,335" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="450" y="326" font-size="16" text-anchor="middle" fill="#20344a">I4</text>
+<text x="335" y="341" font-size="20" text-anchor="end" fill="#20344a">D̅E</text>
+<polyline points="355,380 470,380" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="450" y="371" font-size="16" text-anchor="middle" fill="#20344a">I5</text>
+<text x="335" y="386" font-size="20" text-anchor="end" fill="#20344a">E</text>
+<polyline points="355,425 470,425" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="450" y="416" font-size="16" text-anchor="middle" fill="#20344a">I6</text>
+<text x="335" y="431" font-size="20" text-anchor="end" fill="#20344a">1</text>
+<polyline points="355,470 470,470" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="450" y="461" font-size="16" text-anchor="middle" fill="#20344a">I7</text>
+<text x="335" y="476" font-size="20" text-anchor="end" fill="#20344a">D̅E</text>
+<polyline points="710,290 870,290" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="900" y="296" font-size="24" text-anchor="middle" fill="#20344a">F</text>
+<text x="590" y="485" font-size="16" text-anchor="middle" fill="#20344a">使能端：置有效电平</text>
+<polyline points="520,565 520,505" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="520" y="596" font-size="18" text-anchor="middle" fill="#20344a">S₂=A</text>
+<polyline points="590,565 590,505" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="590" y="596" font-size="18" text-anchor="middle" fill="#20344a">S₁=B</text>
+<polyline points="660,565 660,505" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="660" y="596" font-size="18" text-anchor="middle" fill="#20344a">S₀=C</text>
+<rect x="52" y="394" width="80" height="50" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="92.0" y="425.0" font-size="18" text-anchor="middle" fill="#20344a">NOT</text>
+<text x="25" y="426" font-size="18" text-anchor="middle" fill="#20344a">D</text>
+<polyline points="40,419 52,419" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="132,419 168,419 168,482 195,482" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="154" y="403" font-size="18" text-anchor="middle" fill="#20344a">D̅</text>
+<rect x="195" y="461" width="80" height="65" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="235.0" y="499.5" font-size="18" text-anchor="middle" fill="#20344a">AND</text>
+<polyline points="95,511 195,511" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="70" y="518" font-size="20" text-anchor="middle" fill="#20344a">E</text>
+<polyline points="275,493 310,493 310,549" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<text x="220" y="576" font-size="18" text-anchor="middle" fill="#20344a">D̅E → I₄、I₇</text>
+<text x="24" y="625" font-size="17" text-anchor="start" fill="#20344a">左侧产生的 D̅E 同时接至 I₄ 和 I₇；其他数据端按表连接。</text>
+</g></svg>

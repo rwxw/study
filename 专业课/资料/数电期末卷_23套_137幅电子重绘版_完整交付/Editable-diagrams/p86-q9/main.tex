@@ -1,0 +1,64 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.72pt,font=\sffamily\large,flow/.style={-{Latex[length=2.4mm,width=1.7mm]}}]
+  % Stack.
+  \draw (1.20,8.20) rectangle (5.70,11.45); \node[font=\Large] at (3.45,9.75) {Stack};
+  \node[anchor=west] at (1.45,9.05) {Din}; \node[anchor=east] at (5.45,9.05) {Dout};
+  \node[anchor=north] at (2.05,11.30) {PUSH}; \node[anchor=north] at (4.65,11.30) {EN};
+  \draw (3.05,11.45)--(3.30,11.12)--(3.55,11.45);
+  \draw[flow] (2.05,12.25)--(2.05,11.45); \node[anchor=west] at (2.17,12.05) {push};
+  \draw[flow] (4.65,12.25)--(4.65,11.45); \node[anchor=west] at (4.77,12.05) {en};
+
+  % A and B registers: source shows clock triangles but no external clock wires.
+  \draw (7.75,10.10) rectangle (8.85,11.55); \draw (8.02,11.55)--(8.30,11.22)--(8.58,11.55);
+  \draw (7.75,7.85) rectangle (8.85,9.30); \draw (8.02,9.30)--(8.30,8.97)--(8.58,9.30);
+  \draw[flow] (8.30,9.55)--(8.30,10.10); \node[anchor=west] at (8.45,9.60) {enA};
+  \draw[flow] (8.30,7.30)--(8.30,7.85); \node[anchor=west] at (8.45,7.35) {enB};
+
+  % ALU.
+  \draw (11.15,7.75)--(11.15,9.05)--(11.78,9.50)--(11.15,9.95)--(11.15,11.65)--(14.20,10.55)--(14.20,8.85)--cycle;
+  \node[font=\Large] at (12.85,9.65) {ALU};
+  \node[anchor=west] at (11.35,10.70) {A}; \node[anchor=west] at (11.35,8.55) {B}; \node[anchor=east] at (13.90,10.35) {sel};
+  \draw[flow] (13.10,12.25)--(13.10,10.947); \node[anchor=west] at (13.22,12.05) {sel};
+  \node[anchor=west,font=\normalsize,align=left] at (14.45,11.30) {add: sel = 00\\sub: sel = 01\\pass A: sel = 10\\pass B: sel = 11};
+
+  % Stack Dout fanout to both registers.
+  \draw (5.70,9.05)--(6.85,9.05); \fill (6.85,9.05) circle(1.8pt);
+  \draw[flow] (6.85,9.05)--(6.85,10.82)--(7.75,10.82);
+  \draw[flow] (6.85,9.05)--(6.85,8.58)--(7.75,8.58);
+  \draw[flow] (8.85,10.82)--(11.15,10.82);
+  \draw[flow] (8.85,8.58)--(11.15,8.58);
+
+  % Four-input source mux; inputs enter from the right, output returns to Stack Din.
+  \draw (1.65,4.55)--(2.80,4.90)--(2.80,7.45)--(1.65,7.80)--cycle;
+  \foreach \y/\lab in {7.15/00,6.50/01,5.85/10,5.20/11}{\node[anchor=west] at (1.88,\y) {\lab};}
+  \draw[flow] (1.65,6.18)--(.60,6.18)--(.60,9.05)--(1.20,9.05);
+  \draw[flow] (1.95,3.55)--(1.95,4.65); \node[anchor=east] at (1.80,3.75) {src};
+  % Immediate to mux input 00.
+  \draw[flow] (6.00,7.15)--(2.80,7.15); \node[anchor=south,font=\small] at (4.80,7.25) {Sign-Extended Immediate};
+  % Stack Dout branches to mux input 01 and DMem address A.
+  \draw (6.85,9.05)--(6.85,6.50)--(2.80,6.50); \fill (3.35,6.50) circle(1.8pt); \draw[flow] (3.35,6.50)--(2.80,6.50);
+
+  % Data memory.
+  \draw (4.25,.85) rectangle (8.85,4.30); \node[font=\Large] at (6.55,2.45) {DMem};
+  \draw (6.15,4.30)--(6.40,3.97)--(6.65,4.30);
+  \node[anchor=west] at (4.55,3.55) {A}; \node[anchor=west] at (4.55,1.65) {Din};
+  \node[anchor=east] at (8.55,2.55) {Dout}; \node[anchor=north] at (7.2,4.15) {WE};
+  \draw[flow] (7.20,4.95)--(7.20,4.30); \node[anchor=west] at (7.32,4.85) {we};
+  \draw[flow] (3.35,6.50)--(3.35,3.55)--(4.25,3.55);
+
+  % B register also drives DMem Din. This vertical path is not joined to ALUout.
+  \draw (9.55,8.58)--(9.55,.35)--(3.70,.35)--(3.70,1.65)--(4.25,1.65); \fill (9.55,8.58) circle(1.8pt); \draw[flow] (3.70,1.65)--(4.25,1.65);
+
+  % ALU output to mux input 10, with a bridge over the unrelated B-to-DMem path.
+  \draw (14.20,9.45)--(15.10,9.45)--(15.10,5.85)--(9.78,5.85);
+  \draw (9.78,5.85) arc[start angle=0,end angle=180,x radius=.23,y radius=.16];
+  \draw[flow] (9.32,5.85)--(3.5,5.85) arc[start angle=0,end angle=180,radius=.15]--(2.80,5.85);
+  % DMem Dout to mux input 11.
+  \draw[flow] (8.85,2.55)--(9.10,2.55)--(9.10,5.20)--(3.5,5.20) arc[start angle=0,end angle=180,radius=.15]--(2.80,5.20);
+  \node at (8,-.3){题9图 堆栈机的数据通路};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,26 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\draw(0,3.3)rectangle(2.5,9.5);\node[right]at(0,9){$E_1$};\node[right]at(0,8.3){$E_2$};\node[right]at(0,7.6){$E_3$};\draw(-.1,8.3)circle(.1)(-.1,7.6)circle(.1);\draw(-.7,8.3)--(-.2,8.3);\draw(-.7,8.3)--(-.7,7)--(-.2,7);\draw(-.7,7.6)--(-.2,7.6);\draw(-.7,7)node[ground]{};\draw(-.5,9)node[left]{$v_I$}--(0,9);
+\foreach\i in{0,...,7}{\pgfmathsetmacro{\yy}{9-.7*\i}\node[left]at(2.5,\yy){\i};\draw(2.6,\yy)circle(.1)(2.7,\yy)--(3,\yy);}
+\draw(4.5,6.2)rectangle(5.4,8.5);\node at(4.95,7.35){\&};\draw(5.5,7.35)circle(.1)(5.6,7.35)--(6.1,7.35)node[right]{F};
+\foreach\i/\x/\gy in{0/3.8/8.2,1/3.5/7.65,4/3.4/7.05,6/3.8/6.5}{\draw(3,9-.7*\i)--(\x,9-.7*\i)--(\x,\gy)--(4.5,\gy);}
+\foreach\x/\i in{.5/2,1.25/1,2/0}{\node[above]at(\x,3.3){$A_\i$};\draw(\x,3.3)--(\x,2.7);}
+\draw(-.7,0)rectangle(3,2.7);\node at(1.15,1.4){74LS161};
+\foreach\x/\q in{-.1/D,.5/C,1.25/B,2/A}{\node[below]at(\x,2.7){$Q_\q$};}\draw(-.1,2.7)--(-.1,3.1);
+\foreach\y/\l in{2.2/ET,1.75/EP,1.2/R_D,.5/CP}{\node[right]at(-.7,\y){$\l$};}
+\draw(-1.5,2.2)node[left]{1}--(-.7,2.2);\draw(-1.3,2.2)node[circ]{}--(-1.3,1.75)--(-.7,1.75);\draw(-.8,1.2)circle(.1)(-1.3,1.75)node[circ]{}--(-1.3,1.2)--(-.9,1.2);
+\draw(-1.5,.5)node[left]{CP}--(-.7,.5);\draw(-.7,.3)--(-.45,.5)--(-.7,.7);
+\foreach\x/\l in{0/A,.7/B,1.4/C,2.2/D}{\node[above]at(\x,0){\l};\draw(\x,0)--(\x,-.5);}
+\draw(0,-.5)--(1.4,-.5);\draw(.7,-.5)node[ground]{};\node[below]at(2.2,-.5){1};
+\node[left]at(3,2){$O_C$};\draw(3,2)--(3.6,2)--(3.6,1.4);\draw(3.3,.8)rectangle(3.9,1.4);\node at(3.6,1.1){1};\draw(3.6,.7)circle(.1)(3.6,.6)--(3.6,-.7)--(2.7,-.7)--(2.7,-.2);\draw(2.7,-.1)circle(.1);\node[right]at(2.7,0){LD};
+\node[align=center,anchor=north]at(11,8.2){74LS161 功能表\\[5pt]$\begin{array}{c|cc|cc|l}CLK&\overline{R_D}&\overline{LD}&EP&ET&\text{工作状态}\\\hline X&0&X&X&X&\text{置0（异步）}\\\uparrow&1&0&X&X&\text{预置数（同步）}\\X&1&1&0&1&\text{保持（包括C）}\\X&1&1&X&0&\text{保持（C=0）}\\\uparrow&1&1&1&1&\text{计数}\end{array}$};
+
+\end{tikzpicture}
+\end{document}

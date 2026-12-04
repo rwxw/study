@@ -1,0 +1,22 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\draw(0,0)rectangle(3,4.5);\node at(1.5,2.9){555};
+\foreach\y/\n/\s in{3.6/7/DIS,2.4/6/THR,1.2/2/TRIG}{\node[left]at(-.05,\y){\n};\node[right]at(0,\y){\s};}
+\node[left]at(3,2.2){OUT};\draw(3,2.2)--(7,2.2);\node[below right]at(3,2.2){3};
+\draw(.8,4.5)--(.8,5.5)node[circ]{};\draw(2,4.5)--(2,5.5)node[circ]{};\node[below]at(.8,4.5){4};\node[below]at(2,4.5){8};\node[below]at(.8,4.15){RESET};\node[below]at(2.2,4.15){Vcc};
+\draw(-2,5.5)node[ocirc]{}node[left]{$+5\,\mathrm V$}--(2,5.5);
+\draw(-1.5,5.5)node[circ]{}to[R,l_=$R_A$](-1.5,3.6)node[circ]{}--(0,3.6);\draw(-1.5,3.6)to[R,l_=$R_B$](-1.5,1.2)node[circ]{}--(0,1.2);\draw(-.7,1.2)node[circ]{}--(-.7,2.4)--(0,2.4);
+\draw(-1.5,1.2)to[C,l_=$C_0$](-1.5,-.8)node[ground]{};\draw(.8,0)--(.8,-.8)node[ground]{};\node[above]at(.8,0){GND};\node[below]at(.8,0){1};\draw(2,0)--(2,-.8)node[ocirc]{};\node[above]at(2,0){CTRL};\node[below]at(2,0){5};\node[below]at(2,-.85){No connect};
+\node[and port](a)at(5.2,4.8){};\node[or port](o)at(7,3.9){};\node[and port](f)at(9.5,2.7){};
+\draw(3.6,4.95)node[ocirc]{}node[left]{A}--(a.in 1);\draw(3.6,4.65)node[ocirc]{}node[left]{B}--(a.in 2);\draw(a.out)-|(o.in 1);
+\draw(4,3.75)node[ocirc]{}node[left]{C}--(o.in 2);\draw(o.out)-|(f.in 1);\draw(7,2.2)-|(f.in 2);\draw(f.out)--(10.5,2.7)node[ocirc]{}node[right]{$V_{alarm}$};
+
+\end{tikzpicture}
+\end{document}

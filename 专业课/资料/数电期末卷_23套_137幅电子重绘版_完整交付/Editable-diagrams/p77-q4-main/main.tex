@@ -1,0 +1,43 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[european resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (0,5.1) rectangle (9,7.4);
+\foreach \i in {0,...,7}{\pgfmathsetmacro{\x}{7.8-.65*\i}\node[below] at (\x,7.4){$D_\i$};}
+\foreach \i in {0,...,3}{\pgfmathsetmacro{\x}{7.8-.65*\i}\pgfmathsetmacro{\y}{8+.3*\i}\draw (\x,7.4)--(\x,\y)--(10,\y);}
+\node[right] at (10,8.4){输出二进制码};
+\foreach \i in {0,...,10}{\pgfmathsetmacro{\x}{7.8-.65*\i}\node[above] at (\x,5.1){$A_{\i}$};}
+\foreach \y/\l in {6.8/PG,5.95/CS}{\draw (-.6,\y)--(0,\y) node[right]{$\l$};}
+\draw (-.6,6.8)--(-.6,4.5)--(5.85,4.5)--(5.85,5.1);
+\foreach \i in {4,...,10}{\pgfmathsetmacro{\x}{7.8-.65*\i}\draw (\x,5.1)--(\x,4.5) node[circ]{};}
+\draw (1.3,4.5)--(1.3,4) node[ground]{};
+\draw (5,0) rectangle (9,3.2); \node at (7,1.7){74LS161};
+\foreach \i in {0,...,3}{\pgfmathsetmacro{\x}{7.8-.65*\i}\node[below] at (\x,3.2){$Q_\i$};\draw (\x,0) node[above]{$D_\i$}--(\x,-.6);}
+\foreach \i in {0,...,2}{\pgfmathsetmacro{\x}{7.8-.65*\i}\draw (\x,3.2)--(\x,5.1);}
+\draw (5.85,3.2)--(5.85,3.75);
+\foreach \y/\l in {2.5/EP,1.9/ET}{\draw (4.4,\y)--(5,\y) node[right]{$\l$};}
+\draw (5,.42)--(5.22,.62)--(5,.82); \draw (4,.62) node[above]{$CP$}--(5,.62);
+\draw (9,2.65) node[left]{$C$}--(9.6,2.65);
+\foreach \y/\l in {1.75/\overline{LD},.85/\overline{RD}}{\node[left] at (9,\y){$\l$};\draw (9.06,\y) circle(.06);\draw (9.12,\y)--(9.6,\y);}
+\foreach \x/\l in {-.5/G_1,.7/G_2,3/G_n}{
+\draw (\x,.2) rectangle (\x+.55,1.05);\node at (\x+.275,.625){1};\node[above] at (\x+.275,1.05){$\l$};\draw (\x+.61,.625) circle(.06);}
+\draw (.17,.625)--(.7,.625); \draw (1.37,.625)--(1.6,.625);
+\draw[dashed] (1.6,.625)--(2.6,.625); \draw (2.6,.625)--(3,.625); \draw (3.67,.625)--(4,.625) node[circ]{};
+\draw (4,.625)--(4,2)--(-1,2)--(-1,.625)--(-.5,.625);
+\node at (4,-1.25){题4图};
+\node[anchor=west] at (10.3,4.5){\begin{tabular}{|c|c|c|c|c|c|}\multicolumn{6}{c}{74LS161 功能表}\\\hline
+CLK&RD'&LD'&EP&ET&工作状态\\\hline
+X&0&X&X&X&置零\\\hline
+$\uparrow$&1&0&X&X&预置数\\\hline
+X&1&1&0&1&保持\\\hline
+X&1&1&X&0&\begin{tabular}{c}保持\\（但C=0）\end{tabular}\\\hline
+$\uparrow$&1&1&1&1&计数\\\hline
+\end{tabular}};
+
+\end{tikzpicture}
+\end{document}
+

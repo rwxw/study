@@ -1,0 +1,57 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{calc}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.8pt,font=\sffamily]
+  % 74161 counter, redrawn from the printed IEC-style block.
+  \draw (2,2.15) rectangle (7.35,8.2);
+  \node[font=\bfseries\large] at (4.68,7.82) {CTRDIV16};
+
+  % left-side control terminals
+  \draw (1.05,7.12) -- (1.78,7.12);
+  \draw (1.9,7.12) circle (.12);
+  \draw (2.02,7.12) -- (2.32,7.12);
+  \node[anchor=west,font=\bfseries] at (2.38,7.12) {CT=0};
+
+  \coordinate (mjoin) at (1.30,6.36);
+  \fill (mjoin) circle (2.5pt);
+  \draw (mjoin) -- (1.78,6.36);
+  \draw (1.9,6.36) circle (.12);
+  \draw (2.02,6.36) -- (2.32,6.36);
+  \node[anchor=west,font=\bfseries] at (2.38,6.36) {M1};
+  \draw (mjoin) -- (1.30,5.72) -- (2.32,5.72);
+  \node[anchor=west,font=\bfseries] at (2.38,5.72) {M2};
+
+  \draw (1.05,4.82) -- (2.32,4.82);
+  \node[anchor=west,font=\bfseries] at (2.38,4.82) {G3};
+  \draw (1.05,4.12) -- (2.32,4.12);
+  \node[anchor=west,font=\bfseries] at (2.38,4.12) {G4};
+  \draw (1.05,3.24) -- (1.96,3.24);
+  \draw (1.96,3.02) -- (2.28,3.24) -- (1.96,3.46) -- cycle;
+  \node[anchor=west,font=\bfseries] at (2.38,3.24) {C5/2,3,4+};
+
+  % terminal-count output
+  \node[anchor=east,font=\bfseries] at (6.98,5.20) {3CT=15};
+  \draw (7.35,5.20) -- (8.35,5.20);
+
+  % four weighted outputs and their IEC weight table
+  \draw (2.72,2.15) -- (2.72,1.58);
+  \draw (6.43,2.15) -- (6.43,1.58);
+  \draw (2.02,1.58) rectangle (7.35,-2.02);
+  \foreach \yy in {0.68,-0.22,-1.12} {\draw (2.02,\yy) -- (7.35,\yy);}
+  \draw (2.02,1.13) -- (1.05,1.13);
+  \draw (7.35,1.13) -- (8.35,1.13);
+  \draw (2.02,.23) -- (1.05,.23);
+  \draw (7.35,.23) -- (8.35,.23);
+  \draw (2.02,-.67) -- (1.05,-.67);
+  \draw (7.35,-.67) -- (8.35,-.67);
+  \draw (2.02,-1.57) -- (1.05,-1.57);
+  \draw (7.35,-1.57) -- (8.35,-1.57);
+  \node[font=\bfseries] at (3.03,1.14) {1,5D};
+  \node[font=\bfseries] at (5.18,1.14) {[1]};
+  \node[font=\bfseries] at (5.18,.23) {[2]};
+  \node[font=\bfseries] at (5.18,-.67) {[4]};
+  \node[font=\bfseries] at (5.18,-1.57) {[8]};
+\end{tikzpicture}
+\end{document}

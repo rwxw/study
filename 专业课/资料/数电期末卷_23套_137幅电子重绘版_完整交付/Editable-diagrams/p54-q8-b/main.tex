@@ -1,0 +1,21 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw[->] (0,0)--(4.5,0) node[below]{$V_A(\mathrm V)$};
+\draw[->] (0,0)--(0,4.4) node[above]{$V_B(\mathrm V)$};
+\node[below left] at (0,0){0};
+\draw (0,.45) node[left]{$0.3$}--(4.1,.45);
+\draw[->] (0,3.6) node[left]{$3.6$}--(2.9,3.6);
+\draw[->] (1.45,0)--(1.45,3.6);
+\draw[->] (2.9,3.6)--(2.9,.45);
+\draw[->] (2.9,.45)--(1.45,.45);
+\node[below] at (1.45,0){$0.9$};\node[below] at (2.9,0){$1.8$};
+
+\end{tikzpicture}
+\end{document}
+

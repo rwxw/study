@@ -1,0 +1,21 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\node[nor port] (g1) at (2,2){};
+\node[nor port] (g2) at (5,0){};
+\node[font=\tiny] at (1.45,2){NOR}; \node[font=\tiny] at (4.45,0){NOR};
+\draw (-.5,0 |- g1.in 1) node[left]{$W_1$}--(g1.in 1) node[pos=.4,above]{$a$};
+\draw (-.5,0 |- g1.in 2) node[left]{$W_2$}--(g1.in 2) node[pos=.4,below]{$b$};
+\draw (g1.out)--(3.5,2)|-(g2.in 1) node[pos=.75,left]{$d$};
+\draw (2,0 |- g2.in 2) node[left]{$W_3$}--(g2.in 2) node[pos=.6,above]{$c$};
+\draw (g2.out)--++(.8,0) node[right]{$F1$} node[midway,above]{$f$};
+\node at (2.8,-1.2){题6图};
+
+\end{tikzpicture}
+\end{document}
+

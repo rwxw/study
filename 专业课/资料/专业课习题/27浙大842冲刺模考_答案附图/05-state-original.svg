@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="680" viewBox="0 0 1060 680">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#20344a"/></marker></defs>
+<rect width="1060" height="680" fill="white"/>
+<g font-family="Microsoft YaHei,SimHei,Arial,sans-serif" font-size="18" fill="#20344a">
+<text x="24" y="32" font-size="23" text-anchor="start" fill="#20344a" font-weight="700">第九题：原电路完整状态转换图</text>
+<polyline points="569.6799052638838,189.01328793894433 730.3200947361162,265.9867120610557" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="770.0,329.0 770.0,446.0" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="728.8015161869621,505.4494314298892 571.1984838130379,564.5505685701107" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="488.80151618696203,564.5505685701107 331.19848381303797,505.4494314298892" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="290.0,446.0 290.0,329.0" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="329.6799052638838,265.9867120610557 490.3200947361162,189.01328793894433" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<circle cx="530" cy="170" r="43" fill="#eef6fa" stroke="#20344a" stroke-width="2"/>
+<text x="530" y="174" font-size="22" text-anchor="middle" fill="#20344a" font-weight="700">001</text>
+<text x="530" y="196" font-size="14" text-anchor="middle" fill="#20344a">L=1</text>
+<circle cx="770" cy="285" r="43" fill="#eef6fa" stroke="#20344a" stroke-width="2"/>
+<text x="770" y="289" font-size="22" text-anchor="middle" fill="#20344a" font-weight="700">011</text>
+<text x="770" y="311" font-size="14" text-anchor="middle" fill="#20344a">L=0</text>
+<circle cx="770" cy="490" r="43" fill="#eef6fa" stroke="#20344a" stroke-width="2"/>
+<text x="770" y="494" font-size="22" text-anchor="middle" fill="#20344a" font-weight="700">110</text>
+<text x="770" y="516" font-size="14" text-anchor="middle" fill="#20344a">L=0</text>
+<circle cx="530" cy="580" r="43" fill="#eef6fa" stroke="#20344a" stroke-width="2"/>
+<text x="530" y="584" font-size="22" text-anchor="middle" fill="#20344a" font-weight="700">101</text>
+<text x="530" y="606" font-size="14" text-anchor="middle" fill="#20344a">L=0</text>
+<circle cx="290" cy="490" r="43" fill="#eef6fa" stroke="#20344a" stroke-width="2"/>
+<text x="290" y="494" font-size="22" text-anchor="middle" fill="#20344a" font-weight="700">010</text>
+<text x="290" y="516" font-size="14" text-anchor="middle" fill="#20344a">L=0</text>
+<circle cx="290" cy="285" r="43" fill="#eef6fa" stroke="#20344a" stroke-width="2"/>
+<text x="290" y="289" font-size="22" text-anchor="middle" fill="#20344a" font-weight="700">100</text>
+<text x="290" y="311" font-size="14" text-anchor="middle" fill="#20344a">L=0</text>
+<circle cx="155" cy="125" r="37" fill="#fff3ec" stroke="#a94332" stroke-width="2"/>
+<text x="155" y="132" font-size="21" text-anchor="middle" fill="#20344a">000</text>
+<polyline points="130,96 107,67 203,67 180,96" fill="none" stroke="#a94332" stroke-width="1.8" marker-end="url(#arrow)"/>
+<circle cx="930" cy="125" r="37" fill="#fff3ec" stroke="#a94332" stroke-width="2"/>
+<text x="930" y="132" font-size="21" text-anchor="middle" fill="#20344a">111</text>
+<polyline points="905,96 882,67 978,67 955,96" fill="none" stroke="#a94332" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="928" y="200" font-size="16" text-anchor="middle" fill="#a94332">两态各自锁定</text>
+<text x="24" y="656" font-size="17" text-anchor="start" fill="#20344a">状态位序为 Q₂Q₁Q₀；节点内的 L 为现态输出。</text>
+</g></svg>

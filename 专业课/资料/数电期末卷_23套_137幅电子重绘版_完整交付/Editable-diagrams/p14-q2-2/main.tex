@@ -1,0 +1,72 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[scheme=plain,fontset=fandol]{ctex}
+\usepackage{amsmath}
+\usepackage[european resistors]{circuitikz}
+\begin{document}
+\begin{circuitikz}[line width=.65pt,font=\small]
+\ctikzset{bipoles/length=.8cm}
+% (A) OC TTL wired outputs and resistor-loaded inputs.
+\draw (0,3.1) node[left]{$A$} --(.7,3.1);
+\draw (.7,2.05) rectangle (1.5,3.55);
+\node at (1.1,2.8) {$=1$};
+\draw (0,1) node[ground]{} to[R] (0,2.35)--(.7,2.35);
+\node[left] at (0,1.68) {$10\,\mathrm{k}\Omega$};
+\draw (1.5,2.8) to[R] (3.2,2.8);
+\node[above] at (2.35,2.9) {$100\,\mathrm{k}\Omega$};
+\draw (3.2,1.9) rectangle (4.05,3.1);
+\node at (3.625,2.65) {$\&$};
+\node at (3.625,2.2) {$\underline{\diamond}$};
+\draw (2.5,2.15) node[left]{$B$} --(3.2,2.15);
+\draw (4.15,2.5) circle (.1);
+\draw (4.25,2.5)--(4.65,2.5) coordinate (y1) node[circ]{} --(5.2,2.5) node[right]{$Y_1$};
+\draw (y1) to[R] (4.65,4.15) node[ocirc]{} node[above]{$V_{CC}$};
+\draw (1.8,.95) node[left]{$C$} to[R] (3.2,.95);
+\node[above] at (2.5,1.05) {$330\,\Omega$};
+\draw (3.2,.05) rectangle (4.05,1.25);
+\node at (3.625,.8) {$\&$};
+\node at (3.625,.35) {$\underline{\diamond}$};
+\draw (2.5,.3) node[left]{$D$} --(3.2,.3);
+\draw (4.15,.65) circle (.1) (4.25,.65)--(4.65,.65)--(y1);
+\node at (2.5,-.6) {(A) TTL};
+% (B) Two independent tri-state inverters with wired outputs.
+\begin{scope}[xshift=6.8cm]
+\foreach \yy/\in/\en in {2.9/A/B,.9/C/D}{
+  \draw (.7,\yy-.7) rectangle (1.6,\yy+.6);
+  \node[anchor=west] at (.82,\yy+.25) {1};
+  \node[anchor=west] at (.82,\yy-.4) {EN};
+  \draw (1.24,\yy+.03)--(1.38,\yy-.22)--(1.52,\yy+.03)--cycle;
+  \draw (0,\yy+.25) node[left]{$\in$} --(.7,\yy+.25);
+  \draw (0,\yy-.4) node[left]{$\en$} --(.7,\yy-.4);
+  \draw (1.7,\yy) circle (.1) (1.8,\yy)--(2.35,\yy);}
+\draw (2.35,.9)--(2.35,2.9) node[circ]{} --(2.8,2.9) node[right]{$Y_2$};
+\node at (1.3,-.6) {(B) TTL三态门};
+\end{scope}
+% (C) CMOS XOR/TG, one resistor-loaded downstream XOR input.
+\begin{scope}[xshift=11cm]
+\draw (1.7,2.35) rectangle (2.55,3.65);
+\node at (2.125,3) {$=1$};
+\draw (.2,3.35) node[left]{$A$} --(1.7,3.35);
+\draw (.2,2.65) node[left]{$B$} to[R] (1.7,2.65);
+\node[below] at (.95,2.45) {$100\,\mathrm{k}\Omega$};
+\draw (3.7,1.6) rectangle (5.1,3);
+\node at (4.4,2.3) {TG};
+\draw (2.55,3)--(3.1,3)--(3.1,2.3)--(3.12,2.3) to[crossing] (3.38,2.3)--(3.7,2.3);
+\draw (4.4,3.1) circle (.1);
+\draw (.2,.65) node[left]{$C$} --(1.1,.65) coordinate (c) node[circ]{} --(1.7,.65);
+\draw (1.7,.05) rectangle (2.55,1.25);
+\node at (2.125,.65) {1};
+\draw (2.65,.65) circle (.1) (2.75,.65)--(3.25,.65) node[midway,below]{$\overline C$} --(3.25,3.6)--(4.4,3.6)--(4.4,3.2);
+\draw (c)--(1.1,-.1)--(4.4,-.1)--(4.4,1.6);
+\draw (5.1,2.3)--(5.65,2.3) coordinate (load) node[circ]{} --(6.3,2.3);
+\draw (load) to[R] (5.65,4.25) node[ocirc]{} node[above]{$+V_{DD}$};
+\node[left] at (5.48,3.4) {$100\,\mathrm{k}\Omega$};
+\draw (load) to[R] (5.65,-.1) node[ground]{};
+\node[right] at (5.82,.95) {$500\,\Omega$};
+\draw (6.3,1.7) rectangle (7.15,2.9);
+\node at (6.725,2.3) {$=1$};
+\node[above] at (6.725,2.9) {异或门};
+\draw (7.15,2.3)--(7.7,2.3) node[right]{$Y_3$};
+\node at (3.7,-.6) {(C) CMOS};
+\end{scope}
+\end{circuitikz}
+\end{document}

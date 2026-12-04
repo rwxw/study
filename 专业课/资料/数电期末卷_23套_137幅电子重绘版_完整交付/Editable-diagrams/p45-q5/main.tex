@@ -1,0 +1,32 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (0,0) rectangle (1.3,2.4); \node[align=center,font=\scriptsize] at (.35,1.2){计\\数\\器};
+\draw (-.8,1.9) node[left]{$CP$}--(0,1.9);
+\draw (-.8,.45)--(-.08,.45); \draw (-.04,.45) circle (.04); \node[above] at (-.5,.45){$\overline{R_D}$};
+\draw (3,2.6) rectangle (8.7,4.4); \node at (5.9,3.7){8选1数据选择器};
+\draw (3,-1.3) rectangle (8.7,.5); \node at (5.9,-.6){ROM};
+\foreach \i in {0,1,2}{
+ \pgfmathsetmacro{\y}{1.95-.7*\i}\pgfmathsetmacro{\x}{1.85+.4*\i}\pgfmathsetmacro{\yt}{4.05-.45*\i}\pgfmathsetmacro{\yb}{-1+.45*\i}
+ \draw (1.3,\y) node[left]{$Q_\i$}--(\x,\y) node[circ]{}--(\x,\yt)--(3,\yt) node[right]{$A_\i$};
+ \draw (\x,\y)--(\x,\yb)--(3,\yb) node[right]{$A_\i$};
+}
+\foreach \i in {0,...,7}{\pgfmathsetmacro{\x}{8.2-.59*\i}
+ \draw (\x,.5) node[below]{$D_\i$}--(\x,2.6) node[above]{$I_\i$};}
+\draw (5.9,4.4) node[below]{$Y$}--(5.9,5.2) node[ocirc]{} node[right]{$F$};
+\draw (8.7,3.6) node[left]{$\overline S$}--(8.78,3.6);
+\draw (8.82,3.6) circle(.04); \draw (8.86,3.6)--(9.3,3.6)--(9.3,2.6) node[ground]{};
+\begin{scope}[shift={(10.7,0)}]
+\node[left] at (0,4.1){$CP$};\draw (0,3.6)--(.6,3.6);
+\foreach \i in {1,...,7}{\pgfmathsetmacro{\x}{.6+.9*(\i-1)}\draw (\x,3.6)--(\x,4.5)--(\x+.45,4.5)--(\x+.45,3.6)--(\x+.9,3.6);\node at (\x+.23,3.85){\i};}
+\node[left] at (0,2){$\overline{R_D}$};\draw (0,2.3)--(.2,2.3)--(.2,1.4)--(.65,1.4)--(.65,2.3)--(7.1,2.3);
+\node[left] at (0,0){$F$};\draw[dashed] (0,0)--(7.1,0);
+\end{scope}
+\end{tikzpicture}
+\end{document}
+

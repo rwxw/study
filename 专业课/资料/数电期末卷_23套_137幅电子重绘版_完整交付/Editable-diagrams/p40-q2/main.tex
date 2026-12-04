@@ -1,0 +1,17 @@
+\documentclass[border=8pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{tikz}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.72pt,font=\sffamily\large]
+  \draw (.8,1.0) rectangle (6.8,4.65); \node at (3.8,2.95) {74LS148(2)};
+  \foreach \i in {0,...,7}{\pgfmathsetmacro{\xx}{1.25+.70*\i}\draw (\xx,4.73) circle(.08);\draw (\xx,4.81)--(\xx,5.45);\node[anchor=north,font=\small] at (\xx,4.55) {$\overline I_{\number\numexpr7-\i\relax}$};}
+  \draw (.72,3.02) circle(.08); \draw (.12,3.02)--(.64,3.02); \node[anchor=west] at (.98,3.02) {$\overline S$};
+  \draw (6.88,3.02) circle(.08); \draw (6.96,3.02)--(7.48,3.02); \node[anchor=east] at (6.60,3.02) {$\overline Y_S$};
+  \foreach \x/\lab in {1.70/{\overline Y_{EX}},3.15/{\overline Y_2},4.60/{\overline Y_1},6.05/{\overline Y_0}}{\draw (\x,.92) circle(.08);\draw (\x,.84)--(\x,.25);\node[anchor=south,font=\small] at (\x,1.12) {$\lab$};}
+
+  \draw (9.2,1.0) rectangle (15.6,4.65); \node at (12.4,2.95) {74LS138};
+  \foreach \x/\lab in {9.75/A_0,10.75/A_1,11.75/A_2,13.15/S_1}{\draw (\x,4.65)--(\x,5.40);\node[anchor=north,font=\small] at (\x,4.48) {$\lab$};}
+  \foreach \x/\lab in {14.15/{\overline S_2},15.10/{\overline S_3}}{\draw (\x,4.73) circle(.08);\draw (\x,4.81)--(\x,5.40);\node[anchor=north,font=\small] at (\x,4.48) {$\lab$};}
+  \foreach \i in {0,...,7}{\pgfmathsetmacro{\xx}{9.55+.82*\i}\draw (\xx,.92) circle(.08);\draw (\xx,.84)--(\xx,.20);\node[anchor=south,font=\small] at (\xx,1.10) {$\overline Y_{\i}$};}
+\end{tikzpicture}
+\end{document}

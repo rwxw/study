@@ -1,0 +1,16 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\draw(-4,-3.3)rectangle(4,3.8);\draw[dashed](0,0)circle(2.6);\node at(0,0){机器人俯视图};\node at(0,2.6){前};\node at(0,-2.6){后};
+\draw[dashed](-3.1,-.7)rectangle(-2.5,.7);\draw[dashed](2.5,-.7)rectangle(3.1,.7);\node[align=center]at(-2.8,0){左\\轮};\node[align=center]at(2.8,0){右\\轮};
+\draw[dashed](-.35,2.6)rectangle(.35,3.15);\draw(-2,3.1)--(-.4,3);\node[align=center]at(-2.6,3){障碍感知\\传感器};
+\draw(1.5,2.9)--(.35,1.7);\node[align=center]at(2.4,3){光强感知\\传感器};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,17 @@
+\documentclass[border=8pt]{standalone}
+\usepackage{tikz}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.75pt,font=\sffamily\large]
+  \draw (2.2,.25) rectangle (6.3,7.8);
+  \node[font=\bfseries\Huge] at (4.25,7.15) {$\Sigma$};
+  \foreach \dy in {0,-2.95}{\draw (3,6.4+\dy) to[out=0,in=90](3.2,6.2+\dy)--(3.2,5.8+\dy) to[out=270,in=180](3.35,5.55+\dy) to[out=180,in=90](3.2,5.3+\dy)--(3.2,4.9+\dy) to[out=270,in=0](3,4.66+\dy);}
+  \node at (2.65,6.40) {0}; \node at (2.65,4.70) {3};
+  \node at (2.65,3.45) {0}; \node at (2.65,1.75) {3};
+  \foreach \yy/\lab in {6.40/A_0,5.82/A_1,5.24/A_2,4.66/A_3,3.45/B_0,2.87/B_1,2.29/B_2,1.71/B_3,.70/C_0}{
+    \draw (.55,\yy)--(2.2,\yy); \node[anchor=east] at (.45,\yy) {$\lab$};
+  }
+  \foreach \yy/\lab in {5.90/S_0,5.20/S_1,4.50/S_2,3.80/S_3,2.55/C_4}{
+    \draw (6.3,\yy)--(7.55,\yy); \node[anchor=west] at (7.65,\yy) {$\lab$};
+  }
+\end{tikzpicture}
+\end{document}

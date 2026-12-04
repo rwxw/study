@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="430" viewBox="0 0 1060 430">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#20344a"/></marker></defs>
+<rect width="1060" height="430" fill="white"/>
+<g font-family="Microsoft YaHei,SimHei,Arial,sans-serif" font-size="18" fill="#20344a">
+<text x="24" y="32" font-size="23" text-anchor="start" fill="#20344a" font-weight="700">第二题：连续系统直接Ⅱ型</text>
+<text x="30" y="187" font-size="18" text-anchor="start" fill="#20344a">x(t)</text>
+<polyline points="85,180 152,180" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<circle cx="170" cy="180" r="18" fill="white" stroke="#20344a" stroke-width="1.8"/>
+<text x="170" y="187" font-size="24" text-anchor="middle" fill="#20344a">+</text>
+<polyline points="188,180 300,180" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="240" y="164" font-size="18" text-anchor="middle" fill="#20344a">v₀</text>
+<rect x="300" y="155" width="80" height="50" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="340.0" y="186.0" font-size="18" text-anchor="middle" fill="#20344a">1/s</text>
+<rect x="540" y="155" width="80" height="50" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="580.0" y="186.0" font-size="18" text-anchor="middle" fill="#20344a">1/s</text>
+<polyline points="380,180 540,180" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="620,180 790,180" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<circle cx="450" cy="180" r="3.3" fill="#20344a"/>
+<text x="450" y="164" font-size="18" text-anchor="middle" fill="#20344a">v₁</text>
+<circle cx="710" cy="180" r="3.3" fill="#20344a"/>
+<text x="710" y="164" font-size="18" text-anchor="middle" fill="#20344a">v₂</text>
+<polyline points="450,180 450,285 350,285" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<rect x="250" y="266" width="100" height="38" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="300.0" y="291.0" font-size="18" text-anchor="middle" fill="#20344a">−4</text>
+<polyline points="250,285 125,285 125,220 170,220 170,198" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="710,180 710,355 350,355" fill="none" stroke="#20344a" stroke-width="1.8"/>
+<rect x="250" y="336" width="100" height="38" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="300.0" y="361.0" font-size="18" text-anchor="middle" fill="#20344a">−3</text>
+<polyline points="250,355 105,355 105,220 170,220 170,198" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="790" y="155" width="95" height="50" rx="5" fill="#eef6fa" stroke="#20344a" stroke-width="1.7"/>
+<text x="837.5" y="186.0" font-size="18" text-anchor="middle" fill="#20344a">2</text>
+<polyline points="885,180 1010,180" fill="none" stroke="#20344a" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="1015" y="162" font-size="18" text-anchor="middle" fill="#20344a">y(t)</text>
+<text x="24" y="410" font-size="17" text-anchor="start" fill="#20344a">反馈增益已含负号；两只积分器由分母与分子共用。</text>
+</g></svg>

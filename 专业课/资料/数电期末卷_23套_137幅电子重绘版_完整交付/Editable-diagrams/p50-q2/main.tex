@@ -1,0 +1,16 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (0,0) rectangle (2.8,5);
+\foreach \i in {0,...,7}{\pgfmathsetmacro{\y}{4.6-.5*\i}\draw (-.6,\y)--(0,\y) node[right]{$D_\i$};}
+\draw (2.8,2.8) node[left]{$Y$}--(3.4,2.8);
+\foreach \i in {0,1,2}{\pgfmathsetmacro{\x}{2.1-.8*\i}\draw (\x,0) node[above]{$A_\i$}--(\x,-.6);}
+
+\end{tikzpicture}
+\end{document}
+

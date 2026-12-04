@@ -1,0 +1,17 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\node[and port](a)at(2,2){};\node[and port](b)at(2,0){};\node[nor port](n)at(6,1){};
+\draw(0,2.28)node[left]{$V_{CC}$}--(a.in 1);\draw(0,1.72)node[left]{$V_{IL}$}--(a.in 2);
+\draw(0,.28)--(b.in 1);\draw(0,-.28)--(b.in 2);\node[left,align=center]at(-.1,0){悬\\空};
+\draw(a.out)--(4,2)-|(n.in 1);\draw(b.out)--(4,0)node[circ]{}to[R,l_={$100\,\mathrm{k}\Omega$}](7,0)node[ground,rotate=90]{};
+\draw(4,0)|-(n.in 2);\draw(n.out)--(7.8,1)node[right]{Y};
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,17 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (0,0) rectangle (3,5);
+\foreach \i in {0,...,7}{\pgfmathsetmacro{\y}{4.4-.52*\i}\draw (-.7,\y)--(0,\y) node[right]{$D_\i$};}
+\foreach \i in {0,1,2}{\pgfmathsetmacro{\x}{.8+.7*\i}\draw (\x,5) node[below]{$A_\i$}--(\x,5.7);}
+\node[align=center] at (1.55,2.5){7\\4\\L\\S\\1\\5\\1};
+\draw (3,2.5) node[left]{$Y$}--(3.7,2.5);
+
+\end{tikzpicture}
+\end{document}
+

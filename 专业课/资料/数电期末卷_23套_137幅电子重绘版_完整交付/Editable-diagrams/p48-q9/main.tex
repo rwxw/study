@@ -1,0 +1,23 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\node at (-.5,3.7){$X_1X_2/Y$};
+\foreach \n/\x/\y in {0/4/3,1/9/3,2/9/0,3/4/0,4/0/0}{\node[circle,draw,minimum size=1cm] (s\n) at (\x,\y){$S_\n$};}
+\draw[->] (s0) to[out=140,in=100,looseness=6] node[left]{$0X/0$} (s0);
+\draw[->] (s0) to[bend left=18] node[above]{$10/0$} (s1);
+\draw[->] (s1) to[bend left=17] node[below]{$0X/0$} (s0);
+\draw[->] (s1)--node[right]{$10/0$}(s2);
+\draw[->] (s2)--node[above,sloped]{$0X/0$}(s0);
+\draw[->] (s2)--node[above]{$10/0$}(s3);
+\draw[->] (s3)--node[left,align=right]{$00/0$\\$01/1$}(s0);
+\draw[->] (s3)--node[above]{$10/0$}(s4);
+\draw[->] (s4) to[out=155,in=105,looseness=6] node[left]{$10/0$} (s4);
+\draw[->] (s4)--node[above,sloped]{$0X/0$}(s0);
+\end{tikzpicture}
+\end{document}
+

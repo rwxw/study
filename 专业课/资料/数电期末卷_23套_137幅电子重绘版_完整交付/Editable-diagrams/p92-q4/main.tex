@@ -1,0 +1,19 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\node[and port] (a) at (3,0) {};\node[or port] (o) at (7,1.6) {};
+\draw (0,3)--(2.8,3);\draw (0,3)--(0,-1.1)--(9,-1.1)--(9,3);
+\draw (.8,2.25) node[left]{$w_1$}--(4.8,2.25) node[midway,above]{$a$}-|(o.in 1);
+\draw (.8,.28) node[left]{$w_2$}--(a.in 1);\node[above] at (1.4,.28){$b$};
+\draw (.8,-.28) node[left]{$w_3$}--(a.in 2);\node[above] at (1.4,-.28){$c$};
+\draw(a.out)--(5,0) node[midway,above]{$d$}-|(o.in 2);\draw(o.out)--(8.2,1.6) node[right]{$f$};
+\node at (4,-1.5){题4图};
+
+\end{tikzpicture}
+\end{document}

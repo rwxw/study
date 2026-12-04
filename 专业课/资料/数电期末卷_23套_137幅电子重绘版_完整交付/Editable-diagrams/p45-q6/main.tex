@@ -1,0 +1,18 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (0,0) rectangle (5,3.1);
+\foreach \i in {0,...,3}{\pgfmathsetmacro{\x}{1.1+.85*\i}
+ \draw (\x,3.1) node[below]{$D_\i$}--(\x,3.7); \draw (\x,0) node[above]{$Q_\i$}--(\x,-.6);}
+\foreach \y/\l in {2.4/EP,1.65/ET,.85/CP}{\draw (-.65,\y)--(0,\y);\node[right] at (.22,\y){$\l$};}
+\draw (0,.72)--(.2,.85)--(0,.98);
+\draw (5,2.4) node[left]{$C$}--(5.65,2.4);
+\foreach \y/\l in {1.65/L_D',.85/R_D'}{\node[left] at (5,\y){$\l$};\draw (5.06,\y) circle(.06);\draw (5.12,\y)--(5.65,\y);}
+\end{tikzpicture}
+\end{document}
+

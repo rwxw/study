@@ -1,0 +1,16 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\node[anchor=west] at (-1.4,3.2) {$Q_CQ_BQ_A$};\draw[->] (.4,3.2)--(1.2,3.2);
+\foreach \name/\xx/\yy in {001/0/2.1,011/2.4/2.1,010/4.8/2.1,110/4.8/0,100/2.4/0,101/0/0}{\node[circle,draw,minimum size=1cm] (s\name) at (\xx,\yy) {\name};}
+\foreach \a/\b in {001/011,011/010,010/110,110/100,100/101,101/001}{\draw[->] (s\a)--(s\b);}
+\node at (2.4,-1){题4图 状态转换图};
+
+\end{tikzpicture}
+\end{document}
+

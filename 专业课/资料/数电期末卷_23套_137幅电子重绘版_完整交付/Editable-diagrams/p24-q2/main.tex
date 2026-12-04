@@ -1,0 +1,57 @@
+\documentclass[border=8pt]{standalone}
+\usepackage{amsmath}
+\usepackage[european resistors]{circuitikz}
+\begin{document}
+\begin{circuitikz}[line width=.7pt,font=\small,>=latex]
+\ctikzset{bipoles/length=.85cm}
+\draw (3,9)--(11,9) node[right]{$V_{CC}$};
+\draw (3,9) to[R] (3,7.3);
+% Source multi-emitter NPN T1, base horizontal, two emitter arrows outward.
+\draw (2.4,7.3)--(3.6,7.3);
+\draw (2.7,7.3)--(2,6.7)--(-.2,6.7) node[left]{A};
+\draw (3,7.3)--(2.5,6.65)--(2.5,6.1)--(-.2,6.1) node[left]{B};
+\draw[->] (2.48,7.11)--(2.15,6.83);
+\draw[->] (2.86,7.11)--(2.59,6.77);
+\draw (3.2,7.3)--(3.9,6.7);
+\node at (3.3,6.65) {$T_1$};
+% Lower unnamed base resistor has VCC feed; no connection at upper collector crossing.
+\draw (4.3,9) node[circ]{} --(4.3,6.9) to[crossing] (4.3,6.5)--(4.3,5.8)--(3,5.8) to[R] (3,3.9);
+\draw (2.4,3.9)--(3.6,3.9);
+\draw (2.7,3.9)--(2,3.3)--(-.2,3.3) node[left]{C};
+\draw (3,3.9)--(2.5,3.25)--(2.5,2.7)--(-.2,2.7) node[left]{D};
+\draw[->] (2.48,3.71)--(2.15,3.43);
+\draw[->] (2.86,3.71)--(2.59,3.37);
+\draw (3.2,3.9)--(3.9,3.3);
+\node at (3.3,3.25) {$T'_1$};
+% Four clamps, anodes at ground and cathodes at respective inputs.
+\draw (.5,4.85) node[ground]{} to[D] (.5,5.85)--(.5,5.9) to[crossing] (.5,6.3)--(.5,6.7) node[circ]{};
+\draw (.5,4.85)--(1.4,4.85) to[D] (1.4,6.1) node[circ]{};
+\draw (.5,1.45) node[ground]{} to[D] (.5,2.45)--(.5,2.5) to[crossing] (.5,2.9)--(.5,3.3) node[circ]{};
+\draw (.5,1.45)--(1.4,1.45) to[D] (1.4,2.7) node[circ]{};
+\node[npn] (T2p) at (5.8,6.7) {};
+\node[npn] (T2) at (5.8,3.3) {};
+\draw (3.9,6.7)--(T2p.B) (3.9,3.3)--(T2.B);
+\node[above left] at (5.6,7.15) {$T'_2$};
+\node[above left] at (5.6,3.75) {$T_2$};
+\coordinate (U) at (7.3,5.9);
+\coordinate (L) at (8,2.8);
+\draw (T2p.C)--(T2p.C |- 0,7.9)--(7.3,7.9)--(U) node[circ]{} --(7.3,4.9)--(T2.C |- 0,4.9)--(T2.C);
+\draw (T2p.E)--(T2p.E |- 0,5.1)--(7.1,5.1) to[crossing] (7.5,5.1)--(8,5.1)--(L) node[circ]{};
+\draw (T2.E)--(T2.E |- 0,2.5)--(7.6,2.5)--(7.6,2.8)--(L);
+\draw (8.3,9) node[circ]{} to[R] (8.3,5.9) node[circ]{};
+\node[right] at (8.5,7.6) {$R_2$};
+\draw (L) to[R] (8,.7);
+\node[left] at (7.8,1.6) {$R_3$};
+\node[npn] (T4) at (10,5.9) {};
+\node[npn] (T5) at (10,2.8) {};
+\draw (U)--(T4.B) (L)--(T5.B);
+\draw (T4.C)--(T4.C |- 0,7.0) to[R] (T4.C |- 0,9) node[circ]{};
+\node[right] at (10.6,8.05) {$R_4$};
+\coordinate (Y) at (T4.E |- 0,4.0);
+\draw (T4.E) to[D] (Y) node[circ]{} --(11.25,4) node[right]{Y};
+\draw (T5.C)--(Y);
+\draw (T5.E)--(T5.E |- 0,.7) node[ground]{} --(8,.7);
+\node[right] at (10.6,5.9) {$T_4$};
+\node[right] at (10.6,2.8) {$T_5$};
+\end{circuitikz}
+\end{document}

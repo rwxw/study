@@ -1,0 +1,16 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+
+\draw (0,0) rectangle (3.6,3.4); \node at (1.9,1.7){全加器};
+\foreach \y/\w/\l/\p in {2.8/1/a/A,1.7/2/b/B,.6/3/c/C_i}{\draw (-1.5,\y) node[left]{$W_\w$}--(0,\y) node[right]{$\p$};\node[above] at (-.65,\y){$\l$};}
+\foreach \y/\p/\l in {2.45/S/d,1/C_o/e}{\draw (3.6,\y) node[left]{$\p$}--(4.8,\y);\node[above] at (4.1,\y){$\l$};}
+\node at (1.7,-.7){题6图 全加器示意图};
+
+\end{tikzpicture}
+\end{document}
+

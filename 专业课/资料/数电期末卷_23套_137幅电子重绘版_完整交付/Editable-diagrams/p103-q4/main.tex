@@ -1,0 +1,26 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage[american resistors]{circuitikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,calc,decorations.pathreplacing}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\ctikzset{bipoles/length=.65cm}
+
+\draw(0,1.3)rectangle(3.4,4.8);\node[align=center]at(1.3,4){$4\times4$\\ROM};
+\foreach\y/\l in{3.4/A_1,2.7/A_0}{\draw(-.35,\y)--(0,\y)node[right]{$\l$};}
+\foreach\y/\l in{3.7/D_3,3/D_2,2.3/D_1,1.6/D_0}{\node[left]at(3.4,\y){$\l$};}
+\draw(6,1)rectangle(10,7.2);\node at(8,6.6){CTR 4};
+\draw(6,6.4)--(6.35,6.1)--(6,5.8);\draw(3.8,6.1)node[left]{CLK}--(6,6.1);
+\draw(5.87,5.25)circle(.13);\node[right]at(6,5.25){Clear};\draw(3.4,3.7)--(4.2,3.7)--(4.2,5.25)--(5.74,5.25);
+\node[right]at(6,4.45){$\overline{\mathrm{Load}}/\mathrm{Count}$};\draw(3.4,3)--(4.7,3)--(4.7,4.45)--(6,4.45);
+\foreach\y/\i in{3.7/0,3/1,2.3/2,1.6/3}{\node[right]at(6,\y){$D_\i$};}
+\draw(5.2,3.7)node[above]{1}--(6,3.7);\draw(3.4,2.3)--(6,2.3);\draw(5,2.3)node[circ]{}--(5,3)--(6,3);\draw(3.4,1.6)--(6,1.6);
+\node[left]at(10,4.45){CO};
+\foreach\y/\i in{3.7/0,3/1,2.3/2,1.6/3}{\node[left]at(10,\y){$Q_\i$};}
+\draw(10,3)--(11,3);\draw(10,1.6)--(11,1.6);
+\draw(10,3.7)--(12,3.7)--(12,-.5)--(-.4,-.5);
+\draw(10,2.3)--(11.5,2.3)--(11.5,0)--(-.4,0);
+
+\end{tikzpicture}
+\end{document}

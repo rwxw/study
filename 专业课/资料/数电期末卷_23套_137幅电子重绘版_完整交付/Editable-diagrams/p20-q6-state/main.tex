@@ -1,0 +1,24 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[UTF8,fontset=fandol,scheme=plain]{ctex}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[line width=.65pt,font=\small,>=Stealth]
+\node[anchor=west] at (-.5,4.9) {输入$m$/输出$y$};
+\foreach \i/\xx/\yy in {0/0/2,1/2.4/2,2/4.8/2,3/7.2/2,4/7.2/-1,5/4.8/-1,6/2.4/-1,7/0/-1}{\node[circle,draw,minimum size=1.1cm] (s\i) at (\xx,\yy) {$S_\i$};}
+\draw[->] (s0)--node[above]{$X/0$}(s1);
+\draw[->] (s1)--node[above]{$0/0$}(s2);
+\draw[->] (s2)--node[above]{$1/1$}(s3);
+\draw[->] (s3)--node[right]{$0/0$}(s4);
+\draw[->] (s4)--node[below]{$X/0$}(s5);
+\draw[->] (s5)--node[below]{$0/1$}(s6);
+\draw[->] (s6)--node[below,align=center]{$0/0$\\$1/1$}(s7);
+\draw[->] (s7)--node[left]{$1/1$}(s0);
+\draw[->] (s2.north west) to[out=115,in=65,looseness=6] node[above]{$0/0$}(s2.north east);
+\draw[->] (s7.south east) to[out=-65,in=-140,looseness=6] node[below]{$0/0$}(s7.south west);
+\draw[->] (s3.north) .. controls (5.9,5) and (1.8,5) .. node[above]{$1/1$}(s0.north);
+\draw[->] (s1.south east) to[out=-25,in=145] node[below]{$1/0$}(s4.north west);
+\draw[->] (s5.south east) to[out=-40,in=-140] node[below]{$1/0$}(s4.south);
+\end{tikzpicture}
+\end{document}

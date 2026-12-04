@@ -1,0 +1,77 @@
+\documentclass[tikz,border=5pt]{standalone}
+\usepackage{amsmath}
+\usepackage{circuitikz}
+\begin{document}
+\begin{tikzpicture}[x=.92cm,y=.92cm,line width=.8pt,font=\sffamily]
+  \tikzset{gate/.style={draw,minimum width=.78cm,minimum height=1.05cm,font=\bfseries\large}}
+  \node[anchor=east,font=\bfseries\large] at (0,7.8) {$X$};
+  \draw (0,7.8) -- (11.37,7.8);
+  \fill (1.55,7.8) circle (2.3pt);
+  \fill (6.60,7.8) circle (2.3pt);
+
+  \node[gate] (A1) at (2.20,6.85) {\&};
+  \draw (1.55,7.8) -- (1.55,7.12) -- (A1.west |- 0,7.12);
+  \draw (1.55,4.10) -- (1.55,6.58) -- (A1.west |- 0,6.58);
+  \draw (A1.east) -- (3.28,6.85);
+  \draw (3.28,5.75) rectangle (4.88,7.28);
+  \node[anchor=west,font=\bfseries] at (3.43,6.86) {D};
+  \node[anchor=east,font=\bfseries] at (4.73,6.86) {$Q_1$};
+  \draw (4.88,6.86) -- (5.55,6.86);
+  \draw (4.88,6.10) circle (.10);
+  \draw (4.98,6.10) -- (5.36,6.10) -- (5.36,4.90) -- (10.35,4.90) -- (10.35,4.34) -- (9.82,4.34);
+  \draw (3.28,5.92) -- (3.52,6.05) -- (3.28,6.18) -- cycle;
+  \draw (3.17,6.05) circle (.10);
+  \node[anchor=west,font=\bfseries] at (3.58,6.05) {C1};
+
+  \node[gate] (A2) at (7.25,6.85) {\&};
+  \draw (6.60,7.8) -- (6.60,7.12) -- (A2.west |- 0,7.12);
+  \draw (6.60,4.10) -- (6.60,6.58) -- (A2.west |- 0,6.58);
+  \draw (A2.east) -- (8.33,6.85);
+  \draw (8.33,5.75) rectangle (9.93,7.28);
+  \node[anchor=west,font=\bfseries] at (8.48,6.86) {D};
+  \node[anchor=east,font=\bfseries] at (9.78,6.86) {$Q_2$};
+  \draw (9.93,6.86) -- (10.65,6.86);
+  \draw (9.93,6.10) circle (.10);
+  \draw (10.03,6.10) -- (10.55,6.10) -- (10.55,3.86) -- (9.82,3.86);
+  \draw (8.33,5.92) -- (8.57,6.05) -- (8.33,6.18) -- cycle;
+  \draw (8.22,6.05) circle (.10);
+  \node[anchor=west,font=\bfseries] at (8.63,6.05) {C1};
+
+  % Both lower blocks are right-to-left. A3 is a NAND of Q1bar and Q2bar.
+  \node[gate] (A3) at (9.35,4.10) {\&};
+  \draw (8.88,4.10) circle (.10);
+  \draw (9.82,4.34) -- (10.35,4.34);
+  \draw (9.82,3.86) -- (10.55,3.86);
+  \draw (8.78,4.10) -- (4.93,4.10);
+  \fill (6.60,4.10) circle (2.3pt);
+  \node[gate] (N1) at (4.50,4.10) {1};
+  \draw (4.02,4.10) circle (.10);
+  \draw (1.55,4.10) -- (3.92,4.10);
+
+  % Common clock reaches both input bubbles: the flip-flops are falling-edge triggered.
+  \node[anchor=east,font=\bfseries\large] at (0,2.95) {CP};
+  \draw (0,2.95) -- (8.0,2.95) -- (8.0,6.05)--(8.12,6.05);
+  \draw (3.07,6.05)--(2.95,6.05)--(2.95,2.95);
+  \fill (2.95,2.95) circle (2.3pt);
+
+  \node[gate] (AY) at (11.85,7.10) {\&};
+  \draw (11.37,7.8) -- (11.37,7.38) -- (AY.west |- 0,7.38);
+  \draw (10.65,6.86) -- (AY.west |- 0,6.86);
+  \draw (AY.east) -- (13.05,7.10);
+  \node[anchor=west,font=\bfseries\large] at (13.12,7.10) {$Y$};
+
+  \node[anchor=east,font=\bfseries\large] at (1.0,1.40) {CP};
+  \draw (1.15,1.15) -- (1.75,1.15)
+    -- (1.75,1.85) -- (2.25,1.85) -- (2.25,1.15)
+    -- (2.85,1.15) -- (2.85,1.85) -- (3.35,1.85) -- (3.35,1.15)
+    -- (3.95,1.15) -- (3.95,1.85) -- (4.45,1.85) -- (4.45,1.15)
+    -- (5.05,1.15) -- (5.05,1.85) -- (5.55,1.85) -- (5.55,1.15)
+    -- (6.15,1.15) -- (6.15,1.85) -- (6.65,1.85) -- (6.65,1.15)
+    -- (7.25,1.15) -- (7.25,1.85) -- (7.75,1.85) -- (7.75,1.15)
+    -- (8.35,1.15) -- (8.35,1.85) -- (8.85,1.85) -- (8.85,1.15) -- (9.20,1.15);
+  \node[anchor=east,font=\bfseries\large] at (1.0,.25) {$X$};
+  \draw (1.15,0) -- (1.85,0) -- (1.85,.65) -- (4.25,.65) -- (4.25,0)
+    -- (6.15,0) -- (6.15,.65) -- (7.35,.65) -- (7.35,0)
+    -- (8.05,0) -- (8.05,.65) -- (9.20,.65);
+\end{tikzpicture}
+\end{document}
